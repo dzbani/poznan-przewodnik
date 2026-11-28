@@ -134,7 +134,7 @@ ATTRACTIONS = [
     ),
     dict(
         slug="fara", cat="koscioly", name="Fara Poznańska",
-        img="fara", img_pos="0% center", img_alt="Barokowa fasada Fary Poznańskiej widoczna z wąskiej, brukowanej ulicy",
+        img="fara", og_pos="center top", img_alt="Barokowa fasada Fary Poznańskiej widoczna z wąskiej, brukowanej ulicy",
         short="Barokowy kościół farny z organami Ladegasta. Koncerty w każdą sobotę o 12:15.",
         badge="Wstęp wolny",
         status=None,
@@ -1529,7 +1529,7 @@ for _a in ATTRACTIONS:
     if _a["slug"] == "muzeum-komunikacji-mpk":
         _a["checked"] = "26.11.2026"
 
-# Fara: nowe zdjęcie fasady z ulicy Świętosławskiej (fot. Claudio Ciardi), 28.11.2026.
+# Fara: przywrócone poprzednie zdjęcie (fot. Egor Komarov), 28.11.2026.
 for _a in ATTRACTIONS:
     if _a["slug"] == "fara":
         _a["checked"] = "28.11.2026"

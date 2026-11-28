@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
-"date": "2026-11-28",
-"hash": "d01d865543e3973d9e7d9c2aeeb731d7"
+"date": "2026-11-25",
+"hash": "e1650da85bc76f574441729bddee35f2"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2026-11-17",
@@ -57,7 +57,7 @@
 },
 "atrakcje/fara.html": {
 "date": "2026-11-28",
-"hash": "44a3fbfeb59db7ea0388eb2015d013ca"
+"hash": "19e0b11299767b6e53689494596a9f1b"
 },
 "atrakcje/fiedler.html": {
 "date": "2026-11-03",
@@ -164,76 +164,76 @@
 "hash": "6dee51a96377f576d18782150bffb9b7"
 },
 "atrakcje/kosciol-bernardynow.html": {
-"date": "2026-11-28",
-"hash": "1537b375d49effcd02dae0c534d392a4"
+"date": "2026-11-01",
+"hash": "34442ae325b2f50b316db8acbd694406"
 },
 "atrakcje/kosciol-bozego-ciala.html": {
-"date": "2026-11-28",
-"hash": "624d06834f3780b48f1597bd5f8dcbc3"
+"date": "2026-11-01",
+"hash": "4c852d7108a70234423b2c8c2b1a1056"
 },
 "atrakcje/kosciol-dominikanow.html": {
-"date": "2026-11-28",
-"hash": "9eb82d982550c7753da7e1151c0c4d7e"
+"date": "2026-11-01",
+"hash": "1cc5b667b2dfa980203f0f3fa657380a"
 },
 "atrakcje/kosciol-jana-jerozolimskiego.html": {
-"date": "2026-11-28",
-"hash": "c2668009e759797c1d272b7e7e05b170"
+"date": "2026-11-01",
+"hash": "87c7e13f31ef5fe410e577513d03a7dc"
 },
 "atrakcje/kosciol-jana-vianneya.html": {
-"date": "2026-11-28",
-"hash": "e577e972f51e36c1bc740357ebe44b2a"
+"date": "2026-11-01",
+"hash": "137a575e55f6778b25d30eb746f62a83"
 },
 "atrakcje/kosciol-maryi-krolowej.html": {
-"date": "2026-11-28",
-"hash": "bf388127f90de57e5930274a32126e93"
+"date": "2026-11-01",
+"hash": "8083ef71081ced1647f2dbac6de98966"
 },
 "atrakcje/kosciol-mb-bolesnej.html": {
-"date": "2026-11-28",
-"hash": "9efe2cad7ef7599977d24a55a1b4aa92"
+"date": "2026-11-01",
+"hash": "ad065767cd2104d7c72402e6c04d774c"
 },
 "atrakcje/kosciol-najsw-krwi.html": {
-"date": "2026-11-28",
-"hash": "6d3f9ef577ef7f513fe283d8805cdbf5"
+"date": "2026-11-01",
+"hash": "f22708635365891cabbeb6296f2c8b51"
 },
 "atrakcje/kosciol-nmp-in-summo.html": {
-"date": "2026-11-28",
-"hash": "2167f31eabb1882aba51cfc6308e78cb"
+"date": "2026-11-10",
+"hash": "b21cd01b81e635619366b121925ac37f"
 },
 "atrakcje/kosciol-sw-anny.html": {
-"date": "2026-11-28",
-"hash": "689bb8b275d05bdecf1fc9f28bee172a"
+"date": "2026-11-01",
+"hash": "1d74677d37771de0ce3e21b9bd798250"
 },
 "atrakcje/kosciol-sw-antoniego.html": {
-"date": "2026-11-28",
-"hash": "f08e5bf1a060d0af9dae0fb5cefd3608"
+"date": "2026-11-01",
+"hash": "d7487741b63863df06e640db22e446b2"
 },
 "atrakcje/kosciol-sw-jozefa.html": {
-"date": "2026-11-28",
-"hash": "d19a521c25464a1322f8059093be527b"
+"date": "2026-11-01",
+"hash": "c7a9ce91620fdd6b33da2782b7899f9d"
 },
 "atrakcje/kosciol-sw-malgorzaty.html": {
-"date": "2026-11-28",
-"hash": "545c2fd667221b4a17b028c30bce81e0"
+"date": "2026-11-01",
+"hash": "503577ee1c27d2f7f677b5f7878d4223"
 },
 "atrakcje/kosciol-sw-marcina.html": {
-"date": "2026-11-28",
-"hash": "2292b954f3ada2ef23c65727b1944c61"
+"date": "2026-11-01",
+"hash": "332a8a4b963e800948330ec32d3110ba"
 },
 "atrakcje/kosciol-wspomozenia-wiernych.html": {
-"date": "2026-11-28",
-"hash": "3a52b1b553fa3e9ec945c81062658b2a"
+"date": "2026-11-01",
+"hash": "854bc367d5ac13155ba7890f06e23f19"
 },
 "atrakcje/kosciol-wszystkich-swietych.html": {
-"date": "2026-11-28",
-"hash": "c11459341ee0e2dd15443bfd85b6094c"
+"date": "2026-11-01",
+"hash": "9bd13b936b5584c1f32192facbce29bf"
 },
 "atrakcje/kosciol-zbawiciela.html": {
-"date": "2026-11-28",
-"hash": "ef10b69b8b0a0d986397bcb07be9591e"
+"date": "2026-11-01",
+"hash": "38b63bb01753b8297e54cf6f4e2878a6"
 },
 "atrakcje/kosciol-zmartwychwstania.html": {
-"date": "2026-11-28",
-"hash": "dfded2c00db72addc5ad188b8e60520a"
+"date": "2026-11-01",
+"hash": "afa624d64c3fe0443fb9fc547c9651ce"
 },
 "atrakcje/lasek-katynski.html": {
 "date": "2026-11-17",
@@ -692,8 +692,8 @@
 "hash": "820b2c20194b25c8660cb8d765a39a8d"
 },
 "en/attractions.html": {
-"date": "2026-11-28",
-"hash": "9920980bd3c58d329a3d96dde4c2deac"
+"date": "2026-11-25",
+"hash": "f947a99c8d0e83f5e634ca9765f3c5ee"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2026-11-17",
@@ -749,7 +749,7 @@
 },
 "en/attractions/fara.html": {
 "date": "2026-11-28",
-"hash": "65ea985667e1677dd3c8f28e843881fc"
+"hash": "149fa7c7c28f003e3fe9429e27072a1b"
 },
 "en/attractions/fiedler.html": {
 "date": "2026-11-03",
@@ -856,76 +856,76 @@
 "hash": "17ab02288bfacbf740b047dcffe116a4"
 },
 "en/attractions/kosciol-bernardynow.html": {
-"date": "2026-11-28",
-"hash": "d13dcb77723cd7ca2f786c38018ae9da"
+"date": "2026-11-01",
+"hash": "3f9f5f2c1840a3dbfc31e75666254e6e"
 },
 "en/attractions/kosciol-bozego-ciala.html": {
-"date": "2026-11-28",
-"hash": "bc5e62bbc66beb07738c3d90a28d436c"
+"date": "2026-11-01",
+"hash": "6586501a6e2a332ebeea64a0e3c5940a"
 },
 "en/attractions/kosciol-dominikanow.html": {
-"date": "2026-11-28",
-"hash": "eeac08feede2cfdfc24b1a1d943bfd7f"
+"date": "2026-11-01",
+"hash": "a33b92fe5b4f345c9ed99ea8205dd84a"
 },
 "en/attractions/kosciol-jana-jerozolimskiego.html": {
-"date": "2026-11-28",
-"hash": "d0dc013889bf99864672fe9cb953dc0c"
+"date": "2026-11-01",
+"hash": "0a8d783b8d398b4bdda022da06c142de"
 },
 "en/attractions/kosciol-jana-vianneya.html": {
-"date": "2026-11-28",
-"hash": "7538db1c761e60e65c3f3caf8007d6ac"
+"date": "2026-11-01",
+"hash": "76145c938c2872ce6aa75e505926bc1d"
 },
 "en/attractions/kosciol-maryi-krolowej.html": {
-"date": "2026-11-28",
-"hash": "20cad2178df269312dd851af9aa25784"
+"date": "2026-11-01",
+"hash": "c3f83caa9f58b77a0b5a69254c4ec4ea"
 },
 "en/attractions/kosciol-mb-bolesnej.html": {
-"date": "2026-11-28",
-"hash": "4e9aba98fe086ae07b2225ce1b4baa4c"
+"date": "2026-11-01",
+"hash": "60a91b73f5b8225c956159e9561c86fa"
 },
 "en/attractions/kosciol-najsw-krwi.html": {
-"date": "2026-11-28",
-"hash": "63a1bb60ad7288880da7c34a665cc1e9"
+"date": "2026-11-01",
+"hash": "2c5abea13463476ebd31b6775eb361ce"
 },
 "en/attractions/kosciol-nmp-in-summo.html": {
-"date": "2026-11-28",
-"hash": "6611d6f43fe80aca4438c6c745e54902"
+"date": "2026-11-10",
+"hash": "836f6c1f2d8571a054da0aea2eb76871"
 },
 "en/attractions/kosciol-sw-anny.html": {
-"date": "2026-11-28",
-"hash": "fd415b806e567a9031197cc5629d1990"
+"date": "2026-11-01",
+"hash": "585b2a2ef4b713cdc9142c56495257e2"
 },
 "en/attractions/kosciol-sw-antoniego.html": {
-"date": "2026-11-28",
-"hash": "4c640387e91fdc7c4e3ed93a50ffa623"
+"date": "2026-11-01",
+"hash": "5addaa59f0f3e668f7a47ab6b827a3e1"
 },
 "en/attractions/kosciol-sw-jozefa.html": {
-"date": "2026-11-28",
-"hash": "c64e8f99cefe908686e72cf69f3986e9"
+"date": "2026-11-01",
+"hash": "15a4664a5d840ba29aefb0c30772ffab"
 },
 "en/attractions/kosciol-sw-malgorzaty.html": {
-"date": "2026-11-28",
-"hash": "6e4383bc162daf0e0ae26f84baa9b579"
+"date": "2026-11-01",
+"hash": "ff41a3222ab6c73301b6a6fcba652815"
 },
 "en/attractions/kosciol-sw-marcina.html": {
-"date": "2026-11-28",
-"hash": "c2e71d73bca79e2506747746351e34ed"
+"date": "2026-11-01",
+"hash": "ce2efeb076c8ac71d326345446d297b3"
 },
 "en/attractions/kosciol-wspomozenia-wiernych.html": {
-"date": "2026-11-28",
-"hash": "4d07f88ae9161d269c322ff0d3a301ae"
+"date": "2026-11-01",
+"hash": "bb6b94b14a89c2821f4d804b7cb64696"
 },
 "en/attractions/kosciol-wszystkich-swietych.html": {
-"date": "2026-11-28",
-"hash": "441d2ff1e58cd3d67903ab0e5cce1354"
+"date": "2026-11-01",
+"hash": "6c2c4c78b3e2d2d972ce23d1f224dd8c"
 },
 "en/attractions/kosciol-zbawiciela.html": {
-"date": "2026-11-28",
-"hash": "d4821bd6e49e7c3d26794115bd7487a6"
+"date": "2026-11-01",
+"hash": "56893e6617605fdd22c3fe94a4bae220"
 },
 "en/attractions/kosciol-zmartwychwstania.html": {
-"date": "2026-11-28",
-"hash": "dde49b869569d20bdaaeb949f1e44b7a"
+"date": "2026-11-01",
+"hash": "658ed4e6d970d3f0b3cc42fb12004bb3"
 },
 "en/attractions/lasek-katynski.html": {
 "date": "2026-11-17",
@@ -1392,8 +1392,8 @@
 "hash": "984ec6e01232115591f7d68e46971013"
 },
 "en/index.html": {
-"date": "2026-11-28",
-"hash": "7e9e145b66e2d4f8f9f2677cb7476c4b"
+"date": "2026-11-26",
+"hash": "8a62fcaf6d2110cf2ea532a9e3aedefa"
 },
 "en/map.html": {
 "date": "2026-11-25",
@@ -1404,12 +1404,12 @@
 "hash": "525b80100eab8ef28308a7654b9a092d"
 },
 "en/photo-credits.html": {
-"date": "2026-11-28",
-"hash": "a4b964d5ed477e80e68ae801b1c37d6a"
+"date": "2026-11-25",
+"hash": "39e0a145578fc72d6f6ce21a633191f7"
 },
 "en/plans.html": {
-"date": "2026-11-28",
-"hash": "692fd1dd8da4d7ecf899210facb2f424"
+"date": "2026-11-24",
+"hash": "2875c11aa4037d607804e999ed0d1453"
 },
 "en/practical.html": {
 "date": "2026-10-31",
@@ -1428,8 +1428,8 @@
 "hash": "cf6039c312956de814b60b277ef7ad42"
 },
 "index.html": {
-"date": "2026-11-28",
-"hash": "f591ce51fe45c645f99784f87d95d0f4"
+"date": "2026-11-23",
+"hash": "18b820dbd856c1ae4b0c080429e0f380"
 },
 "informacje.html": {
 "date": "2026-11-06",
@@ -1456,8 +1456,8 @@
 "hash": "dacaaefd7aa15d8f8880db7f18949749"
 },
 "plany.html": {
-"date": "2026-11-28",
-"hash": "70f9842468855d8370a78511acaa6b8d"
+"date": "2026-11-24",
+"hash": "7cd70b311903372907905f8504908e98"
 },
 "prywatnosc.html": {
 "date": "2026-10-23",
@@ -1472,8 +1472,8 @@
 "hash": "2b321a1953600ca6668e56d197b86414"
 },
 "zdjecia.html": {
-"date": "2026-11-28",
-"hash": "3028f60f6a8c6baa21069aee7920618f"
+"date": "2026-11-25",
+"hash": "dc47067af6f920d1e3f1ac2011ed80d5"
 },
 "zmiany.html": {
 "date": "2026-11-26",
