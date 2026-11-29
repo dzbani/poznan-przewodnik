@@ -54,7 +54,7 @@ GAPS2 = [
     ),
     dict(
         slug="most-biskupa-jordana", cat="zabytki", name="Most Biskupa Jordana",
-        img="most-biskupa-jordana", img_alt="Most Biskupa Jordana z widokiem na Katedrę Poznańską",
+        img="most-biskupa-jordana", img_alt="Most Biskupa Jordana z widokiem na Katedrę Poznańską", og_pos="center 65%",
         short="Kładka dla pieszych nad Cybiną między Śródką a Ostrowem Tumskim, zbudowana ze starego przęsła mostu św. Rocha na miejscu przeprawy z X wieku.",
         badge="Bezpłatnie",
         status=None,

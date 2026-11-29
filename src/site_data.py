@@ -1538,3 +1538,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "srodka":
         _a["checked"] = "29.11.2026"
+
+# Most Biskupa Jordana: nowe zdjęcie mostu z katedrą (fot. Claudio Ciardi, za zgodą), 29.11.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "most-biskupa-jordana":
+        _a["checked"] = "29.11.2026"
