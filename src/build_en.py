@@ -848,11 +848,14 @@ def build_photo_credits_en():
         lic = escape(CREDIT_LICENSE_EN.get(c["license"], c["license"]))
         if c.get("licurl"):
             lic = f'<a href="{escape(c["licurl"])}" target="_blank" rel="noopener">{lic}</a>'
+        artist = escape(c['artist'])
+        if c.get("artist_url"):
+            artist = f'<a href="{escape(c["artist_url"])}" target="_blank" rel="noopener">{artist}</a>'
         changes = escape(CREDIT_CHANGES_EN[c.get("modified", "pomniejszono i skompresowano")])
         title = escape(CREDIT_TITLE_EN.get(c["slug"], c["title"]))
         rows.append(f"<tr id=\"foto-{c['slug']}\"><td><img src=\"../img/{c.get('file', c['slug'] + '.jpg')}?v={img_v(c.get('file', c['slug'] + '.jpg')[:-4])}\" alt=\"\" loading=\"lazy\"></td>"
                     f"<td><a href=\"{escape(c['page'])}\" target=\"_blank\" rel=\"noopener\">{title}</a></td>"
-                    f"<td>{escape(c['artist'])}</td><td>{lic}</td><td>{changes}</td></tr>")
+                    f"<td>{artist}</td><td>{lic}</td><td>{changes}</td></tr>")
     body = f"""
 <header class="wrap page-head">
   <p class="kicker">Sources</p>
