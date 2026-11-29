@@ -1119,7 +1119,8 @@ def build_credits():
             lic = f'<a href="{escape(c["licurl"])}" target="_blank" rel="noopener">{lic}</a>'
         artist = escape(c['artist'])
         if c.get("artist_url"):
-            artist = f'<a href="{escape(c["artist_url"])}" target="_blank" rel="noopener">{artist}</a>'
+            ext = "" if c["artist_url"].startswith("mailto:") else ' target="_blank" rel="noopener"'
+            artist = f'<a href="{escape(c["artist_url"])}"{ext}>{artist}</a>'
         changes = escape(c.get("modified", "pomniejszono i skompresowano"))
         rows.append(f"<tr id=\"foto-{c['slug']}\"><td><img src=\"img/{c.get('file', c['slug'] + '.jpg')}?v={img_v(c.get('file', c['slug'] + '.jpg')[:-4])}\" alt=\"\" loading=\"lazy\"></td>"
                     f"<td><a href=\"{escape(c['page'])}\" target=\"_blank\" rel=\"noopener\">{escape(c['title'])}</a></td>"

@@ -850,7 +850,8 @@ def build_photo_credits_en():
             lic = f'<a href="{escape(c["licurl"])}" target="_blank" rel="noopener">{lic}</a>'
         artist = escape(c['artist'])
         if c.get("artist_url"):
-            artist = f'<a href="{escape(c["artist_url"])}" target="_blank" rel="noopener">{artist}</a>'
+            ext = "" if c["artist_url"].startswith("mailto:") else ' target="_blank" rel="noopener"'
+            artist = f'<a href="{escape(c["artist_url"])}"{ext}>{artist}</a>'
         changes = escape(CREDIT_CHANGES_EN[c.get("modified", "pomniejszono i skompresowano")])
         title = escape(CREDIT_TITLE_EN.get(c["slug"], c["title"]))
         rows.append(f"<tr id=\"foto-{c['slug']}\"><td><img src=\"../img/{c.get('file', c['slug'] + '.jpg')}?v={img_v(c.get('file', c['slug'] + '.jpg')[:-4])}\" alt=\"\" loading=\"lazy\"></td>"
