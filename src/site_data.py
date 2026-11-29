@@ -737,7 +737,7 @@ ATTRACTIONS = [
     ),
     dict(
         slug="srodka", cat="wspolczesny", name="Śródka i mural 3D",
-        img="srodka", img_alt="Trójwymiarowy mural na Śródce: kamienice z trębaczem na dachu i kotem w tle", og_pos="center 15%",
+        img="srodka", img_alt="Trójwymiarowy mural na Śródce: kamienice z trębaczem na dachu i kotem w tle", og_pos="center 10%",
         short="Trójwymiarowy mural z trębaczem na dachu i kotem w tle, na rogu ulic Śródka i Rynek Śródecki.",
         badge="Bezpłatnie",
         status=None,
@@ -1533,3 +1533,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "fara":
         _a["checked"] = "28.11.2026"
+
+# Śródka i mural 3D: nowe zdjęcie muralu (fot. Claudio Ciardi, za zgodą), 29.11.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "srodka":
+        _a["checked"] = "29.11.2026"

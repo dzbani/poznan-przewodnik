@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
-"date": "2026-11-25",
-"hash": "e1650da85bc76f574441729bddee35f2"
+"date": "2026-11-29",
+"hash": "01a0a1b7a45ad7b79a6b42813ea45e6f"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2026-11-17",
@@ -148,8 +148,8 @@
 "hash": "ea835cd2f6ccc1e8922b119b2c7595ba"
 },
 "atrakcje/jezyce.html": {
-"date": "2026-11-17",
-"hash": "385ca5b233637bcb7ceceb6676d962de"
+"date": "2026-11-29",
+"hash": "6c03343eafd6e1818e7c987bdea21411"
 },
 "atrakcje/katedra-gniezno.html": {
 "date": "2026-11-03",
@@ -400,8 +400,8 @@
 "hash": "c1dd04f92d981425d285c332f8daa170"
 },
 "atrakcje/okraglak.html": {
-"date": "2026-11-12",
-"hash": "5f52163ff9b03d5a07b122ca298e2139"
+"date": "2026-11-29",
+"hash": "615c0f2ae1c6c3b2aafb30a49dd2dff3"
 },
 "atrakcje/ostrow-lednicki.html": {
 "date": "2026-11-04",
@@ -596,12 +596,12 @@
 "hash": "d437a86f9ef0673fda20545fc441c040"
 },
 "atrakcje/srodka.html": {
-"date": "2026-11-12",
-"hash": "19fd0355e72c81cc4dfe68ef8d5eaa34"
+"date": "2026-11-29",
+"hash": "edfa6a09c0b1a19df73f5ccd0f86db25"
 },
 "atrakcje/stadion.html": {
-"date": "2026-11-12",
-"hash": "e8328083733af475b2bfbb353fc4f786"
+"date": "2026-11-29",
+"hash": "bd822a370f74559eeb6831669efd678f"
 },
 "atrakcje/stare-koryto-warty.html": {
 "date": "2026-11-12",
@@ -612,8 +612,8 @@
 "hash": "7fd34bab227e7bc94cbbda4662143a5e"
 },
 "atrakcje/stary-browar.html": {
-"date": "2026-11-17",
-"hash": "2733d5edbef22d35e5ee8cda7d713234"
+"date": "2026-11-29",
+"hash": "dfea94966aadd82c884afbd38d435574"
 },
 "atrakcje/stary-rynek.html": {
 "date": "2026-11-11",
@@ -636,8 +636,8 @@
 "hash": "cfb180ec47e2025797d422ad41555c3a"
 },
 "atrakcje/taras-widokowy-collegium-altum.html": {
-"date": "2026-11-12",
-"hash": "da7eca6680a7a0e29f70971ce93793db"
+"date": "2026-11-29",
+"hash": "547676b9b359b3daf57aabdcfd89e42b"
 },
 "atrakcje/teatr-wielki.html": {
 "date": "2026-11-15",
@@ -692,8 +692,8 @@
 "hash": "820b2c20194b25c8660cb8d765a39a8d"
 },
 "en/attractions.html": {
-"date": "2026-11-25",
-"hash": "f947a99c8d0e83f5e634ca9765f3c5ee"
+"date": "2026-11-29",
+"hash": "46d881842dfe65dcb73019d6ea3a40b6"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2026-11-17",
@@ -840,8 +840,8 @@
 "hash": "b3a3edc28087e128ad045dd230ef3472"
 },
 "en/attractions/jezyce.html": {
-"date": "2026-11-17",
-"hash": "c58238592b834677cacb7d0372ab78e3"
+"date": "2026-11-29",
+"hash": "2f0a6cc74053c6fd697f0e5757e79c62"
 },
 "en/attractions/katedra-gniezno.html": {
 "date": "2026-11-03",
@@ -1092,8 +1092,8 @@
 "hash": "b6e2782b12e746f69fd0db8db3caefcf"
 },
 "en/attractions/okraglak.html": {
-"date": "2026-11-12",
-"hash": "df79df1279b0a7a85b99eb658463b51a"
+"date": "2026-11-29",
+"hash": "d9221a0f429439fc7658de682a3660c4"
 },
 "en/attractions/ostrow-lednicki.html": {
 "date": "2026-11-04",
@@ -1288,12 +1288,12 @@
 "hash": "e6ab176b5883702a9c2b0cb41bd7c3f8"
 },
 "en/attractions/srodka.html": {
-"date": "2026-11-12",
-"hash": "90a468c811ff4928a38ac923c73018a0"
+"date": "2026-11-29",
+"hash": "d1d286db9f7376fc55fa9cbe32747d89"
 },
 "en/attractions/stadion.html": {
-"date": "2026-11-12",
-"hash": "b1239bed4da17d0a0f93545e6013b965"
+"date": "2026-11-29",
+"hash": "e21b37ecae3b5ec59c4c88ed01819a42"
 },
 "en/attractions/stare-koryto-warty.html": {
 "date": "2026-11-12",
@@ -1304,8 +1304,8 @@
 "hash": "61d4c595a21df9d4e1b946b98db1534c"
 },
 "en/attractions/stary-browar.html": {
-"date": "2026-11-17",
-"hash": "e6729947a5297e3df1c85873b7250c91"
+"date": "2026-11-29",
+"hash": "b695ede59d9bc1a9b1269f965a6ec8b8"
 },
 "en/attractions/stary-rynek.html": {
 "date": "2026-11-11",
@@ -1328,8 +1328,8 @@
 "hash": "20892a070a942a949baa7bd06c12368d"
 },
 "en/attractions/taras-widokowy-collegium-altum.html": {
-"date": "2026-11-12",
-"hash": "5be08875ebc3f199f41a50d56cbe8edc"
+"date": "2026-11-29",
+"hash": "08436883281519ecad710e8bfa69e521"
 },
 "en/attractions/teatr-wielki.html": {
 "date": "2026-11-15",
@@ -1388,12 +1388,12 @@
 "hash": "8af166a9c14a6758b441d58454808914"
 },
 "en/how-we-verify.html": {
-"date": "2026-11-28",
-"hash": "984ec6e01232115591f7d68e46971013"
+"date": "2026-11-29",
+"hash": "f4bb4ebaf3d5d6757596799d79e03b72"
 },
 "en/index.html": {
-"date": "2026-11-26",
-"hash": "8a62fcaf6d2110cf2ea532a9e3aedefa"
+"date": "2026-11-29",
+"hash": "2c0877bad88f2c0dcef38e1b2007bf5d"
 },
 "en/map.html": {
 "date": "2026-11-25",
@@ -1404,12 +1404,12 @@
 "hash": "525b80100eab8ef28308a7654b9a092d"
 },
 "en/photo-credits.html": {
-"date": "2026-11-25",
-"hash": "39e0a145578fc72d6f6ce21a633191f7"
+"date": "2026-11-29",
+"hash": "b5b3eed96ca4f083f28afd18be03119b"
 },
 "en/plans.html": {
-"date": "2026-11-24",
-"hash": "2875c11aa4037d607804e999ed0d1453"
+"date": "2026-11-29",
+"hash": "a4f4de592f56f1e4320695d0b57e481b"
 },
 "en/practical.html": {
 "date": "2026-10-31",
@@ -1428,16 +1428,16 @@
 "hash": "cf6039c312956de814b60b277ef7ad42"
 },
 "index.html": {
-"date": "2026-11-23",
-"hash": "18b820dbd856c1ae4b0c080429e0f380"
+"date": "2026-11-29",
+"hash": "53ef4a5ef908373ddeead834e377036e"
 },
 "informacje.html": {
 "date": "2026-11-06",
 "hash": "55efba16a644104c022d76f79a6c60c0"
 },
 "jak-weryfikujemy.html": {
-"date": "2026-11-28",
-"hash": "446acb9c769139d25887967d0736c35a"
+"date": "2026-11-29",
+"hash": "7019e596cf001a9ef12496320efee62f"
 },
 "kalendarz.html": {
 "date": "2026-11-23",
@@ -1456,8 +1456,8 @@
 "hash": "dacaaefd7aa15d8f8880db7f18949749"
 },
 "plany.html": {
-"date": "2026-11-24",
-"hash": "7cd70b311903372907905f8504908e98"
+"date": "2026-11-29",
+"hash": "8c7e5ee3c48102e101099f5c4da79adb"
 },
 "prywatnosc.html": {
 "date": "2026-10-23",
@@ -1472,8 +1472,8 @@
 "hash": "2b321a1953600ca6668e56d197b86414"
 },
 "zdjecia.html": {
-"date": "2026-11-25",
-"hash": "dc47067af6f920d1e3f1ac2011ed80d5"
+"date": "2026-11-29",
+"hash": "4e89c18eb39795b9d223ae07e38d1a82"
 },
 "zmiany.html": {
 "date": "2026-11-26",
