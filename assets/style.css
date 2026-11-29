@@ -311,7 +311,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text
   .grid-fit thead th { font-size: 0.68rem; letter-spacing: 0.04em; }
 }
 .grid .big { font-family: var(--serif); font-size: 1.4rem; font-weight: 700; color: var(--gold-2); }
-.credits img { width: 72px; height: 54px; object-fit: cover; border-radius: 6px; }
+.credits img { width: 72px; min-width: 72px; height: 54px; object-fit: cover; border-radius: 6px; }
 
 /* ─── Wyszukiwarka i filtry ─── */
 .search { position: relative; max-width: 560px; }
