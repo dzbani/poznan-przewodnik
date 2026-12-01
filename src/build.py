@@ -1589,11 +1589,14 @@ def clean_links(html):
 OG_W, OG_H = 1200, 630
 
 
+def og_pos_tekst(name):
+    return next((a.get("og_pos") or a.get("img_pos") for a in ATTRACTIONS if a.get("img") == name and (a.get("og_pos") or a.get("img_pos"))), "") or ""
+
+
 def og_pozycja(name, im):
     """Gdzie ciąć zdjęcie do miniatury 1200×630: (fx, fy) w zakresie 0–1, z „og_pos” albo „img_pos” atrakcji (np. „42% center”, „center 60%”).
     Bez img_pos: zdjęcie pionowe od góry, poziome pośrodku."""
-    pos = next((a.get("og_pos") or a.get("img_pos") for a in ATTRACTIONS if a.get("img") == name and (a.get("og_pos") or a.get("img_pos"))), "") or ""
-    t = pos.split()
+    t = og_pos_tekst(name).split()
 
     def frac(tok, domyslnie):
         if tok.endswith("%"):
@@ -1603,11 +1606,18 @@ def og_pozycja(name, im):
     return (frac(t[0], 0.5) if len(t) > 0 else 0.5), (frac(t[1], fy0) if len(t) > 1 else fy0)
 
 
+# Z czego powstała każda miniatura img/og/ (skrót zdjęcia i kadr); po podmianie zdjęcia lub zmianie kadru build robi ją od nowa.
+OG_SRC_FILE = os.path.join(ROOT, "src", "og_src.json")
+OG_SRC = json.load(open(OG_SRC_FILE, encoding="utf-8")) if os.path.exists(OG_SRC_FILE) else {}
+
+
 def og_image(name):
-    """Zdjęcie 1200×630 do podglądu linku (Open Graph); tworzone z img/<name>.jpg przy pierwszym buildzie."""
+    """Zdjęcie 1200×630 do podglądu linku (Open Graph); tworzone z img/<name>.jpg, gdy go brak albo zdjęcie lub kadr się zmieniły."""
     out_dir = os.path.join(ROOT, "img", "og")
     dst = os.path.join(out_dir, name + ".jpg")
-    if not os.path.exists(dst):
+    stamp = f"{img_v(name)} {og_pos_tekst(name)}".strip()
+    # Miniatura bez wpisu w og_src.json (sprzed jego wprowadzenia) zostaje i dostaje wpis.
+    if not os.path.exists(dst) or OG_SRC.get(name, stamp) != stamp:
         from PIL import Image
         os.makedirs(out_dir, exist_ok=True)
         im = Image.open(os.path.join(ROOT, "img", name + ".jpg")).convert("RGB")
@@ -1616,6 +1626,7 @@ def og_image(name):
         fx, fy = og_pozycja(name, im)
         x, y = round((im.width - OG_W) * fx), round((im.height - OG_H) * fy)  # kadr wg img_pos
         im.crop((x, y, x + OG_W, y + OG_H)).save(dst, "JPEG", quality=70, optimize=True, progressive=True)
+    OG_SRC[name] = stamp
     with open(dst, "rb") as f:
         ver = hashlib.md5(f.read()).hexdigest()[:8]  # po podmianie zdjęcia adres się zmienia (Google i serwisy pobierają nową miniaturę)
     return f"{SITE_URL}img/og/{name}.jpg?v={ver}"
@@ -1710,6 +1721,8 @@ def main():
             f.write(final)
     with open(lastmod_file, "w", encoding="utf-8", newline="\n") as f:
         json.dump(lastmod, f, indent=0, sort_keys=True)
+    with open(OG_SRC_FILE, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(OG_SRC, f, indent=0, sort_keys=True)
     # Strona błędu: bez canonical i poza mapą strony.
     with open(os.path.join(ROOT, "404.html"), "w", encoding="utf-8", newline="\n") as f:
         f.write(clean_links(build_404()))
