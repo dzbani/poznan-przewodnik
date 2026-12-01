@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "23.11.2026"
+CAL_CHECKED = "01.12.2026"
 
 CALENDAR = [
     dict(
