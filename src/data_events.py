@@ -22,7 +22,7 @@ CALENDAR = [
     dict(
         id="polmaraton", month=4, name="Poznań Półmaraton", place="Ulice Poznania",
         when="Co roku w kwietniu, w niedzielę",
-        dates=("2027-04-18", "2027-04-18"), note="Termin edycji 2027 podał organizator.",
+        dates=("2027-04-11", "2027-04-11"), note="Termin edycji 2027 podał organizator.",
         desc=["Bieg na 21,097 km ulicami miasta. W 2026 roku metę minęło 13 505 osób.",
               "W dniu biegu w centrum są duże utrudnienia w ruchu i zmiany tras komunikacji miejskiej."],
         link=("halfmarathon.poznan.pl", "https://halfmarathon.poznan.pl/"),
@@ -48,10 +48,11 @@ CALENDAR = [
     dict(
         id="ethno-port", month=6, name="Festiwal Ethno Port", place="Centrum Kultury Zamek, ul. Święty Marcin 80/82",
         when="Co roku w czerwcu",
-        dates=("2026-06-11", "2026-06-14"), note="Termin na 2027 rok nie jest jeszcze ogłoszony.",
-        desc=["Festiwal muzyki świata: artyści z wielu krajów oraz polscy wykonawcy muzyki tradycyjnej. W 2026 roku odbyła się 19. edycja."],
-        link=("ckzamek.pl", "https://ckzamek.pl/wydarzenia/13969-ethno-port-poznan-2026/"),
-        sources=[("CK Zamek: Ethno Port Poznań 2026", "https://ckzamek.pl/wydarzenia/13969-ethno-port-poznan-2026/"),
+        dates=("2027-06-10", "2027-06-13"), note="Termin 20. edycji (2027) podał organizator.",
+        desc=["Festiwal muzyki świata: artyści z wielu krajów oraz polscy wykonawcy muzyki tradycyjnej. W 2027 roku odbędzie się jubileuszowa, 20. edycja."],
+        link=("ethnoport.pl", "https://ethnoport.pl/"),
+        sources=[("Ethno Port (organizator): termin 2027", "https://ethnoport.pl/"),
+                 ("CK Zamek: Ethno Port Poznań 2026", "https://ckzamek.pl/wydarzenia/13969-ethno-port-poznan-2026/"),
                  ("CK Zamek: plany na 2026 rok", "https://ckzamek.pl/artykuly/13944-sprawdz-co-planujemy-w-2026-roku/")],
     ),
     dict(
@@ -75,11 +76,12 @@ CALENDAR = [
     dict(
         id="maraton", month=10, name="Poznań Maraton", place="Ulice Poznania",
         when="Co roku w październiku, w niedzielę",
-        dates=("2026-10-04", "2026-10-04"), note="W 2026 roku 25., jubileuszowa edycja.",
+        dates=("2027-10-24", "2027-10-24"), note="Termin edycji 2027, ogłoszony przez organizatora, podał serwis Biegowe.pl.",
         desc=["Bieg maratoński ulicami miasta, nazwany imieniem Macieja Frankiewicza, byłego zastępcy prezydenta Poznania.",
               "W dniu biegu w wielu częściach miasta są utrudnienia w ruchu i zmiany tras komunikacji miejskiej."],
         link=("marathon.poznan.pl", "https://marathon.poznan.pl/"),
-        sources=[("Poznań Maraton (organizator)", "https://marathon.poznan.pl/")],
+        sources=[("Poznań Maraton (organizator)", "https://marathon.poznan.pl/"),
+                 ("Biegowe.pl: Poznań Maraton 2027", "https://biegowe.pl/2026/10/poznan-maraton-w-2027-roku-wciaz-na-jesieni-ale-pozniej.html")],
     ),
     dict(
         id="wieniawski", month=10, name="Międzynarodowy Konkurs Skrzypcowy im. Henryka Wieniawskiego", place="Poznań",
@@ -107,10 +109,10 @@ CALENDAR = [
         sources=[("Poznań Game Arena: jubileuszowa edycja już w październiku", "https://gamearena.pl/pl/aktualnosci/jubileuszowa-edycja-juz-w-pazdzierniku/")],
     ),
     dict(
-        id="bieg-niepodleglosci", month=11, name="Bieg Niepodległości RUNPOLAND", place="ul. Grunwaldzka (start i meta w centrum miasta)",
+        id="bieg-niepodleglosci", month=11, name="Bieg Niepodległości RUNPOLAND", place="Centrum Poznania (start i meta)",
         when="Co roku 11 listopada",
-        dates=("2026-11-11", "2026-11-11"), note="Start o 11:11. Termin edycji 2026 podał organizator.",
-        desc=["Bieg uliczny na 10 km, jedna pętla z atestem PZLA, organizowany w Narodowe Święto Niepodległości. Start o 11:11 na ul. Grunwaldzkiej, tuż przed ul. Śniadeckich, meta także na ul. Grunwaldzkiej.",
+        dates=("2027-11-11", "2027-11-11"), note="Start o 11:11. Termin edycji 2027 podał organizator.",
+        desc=["Bieg uliczny na 10 km, jedna pętla z atestem PZLA, organizowany w Narodowe Święto Niepodległości. Start o 11:11, start i meta są w centrum miasta. W 2026 roku biegacze startowali na ul. Grunwaldzkiej, tuż przed ul. Śniadeckich, i tam też była meta.",
               "W dniu biegu ulice na trasie są czasowo zamknięte, zwykle w godzinach przedpołudniowych. Organizator nie podaje dokładnych godzin ani listy ulic."],
         link=("biegniepodleglosci.pl", "https://biegniepodleglosci.pl/"),
         sources=[("Bieg Niepodległości RUNPOLAND (organizator)", "https://biegniepodleglosci.pl/"),

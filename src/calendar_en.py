@@ -37,8 +37,8 @@ CAL_EN = {
         name="Ethno Port Festival",
         place="Zamek Culture Centre, ul. Święty Marcin 80/82",
         when="Every year in June",
-        note="The date for 2027 has not been announced yet.",
-        desc=["A world music festival: artists from many countries and Polish performers of traditional music. In 2026 the 19th edition took place."],
+        note="The date of the 20th edition (2027) was given by the organiser.",
+        desc=["A world music festival: artists from many countries and Polish performers of traditional music. The 20th, anniversary edition takes place in 2027."],
     ),
     "pyrkon": dict(
         name="Pyrkon – Fantasy Festival",
@@ -58,7 +58,7 @@ CAL_EN = {
         name="Poznań Marathon",
         place="Streets of Poznań",
         when="Every year in October, on a Sunday",
-        note="In 2026 the 25th, jubilee edition.",
+        note="The date of the 2027 edition, announced by the organiser, was reported by Biegowe.pl.",
         desc=["A marathon run through the streets of the city, named after Maciej Frankiewicz, a former deputy mayor of Poznań.",
               "On the day of the race there is disruption to traffic in many parts of the city and public transport routes are changed."],
     ),
@@ -86,10 +86,10 @@ CAL_EN = {
     ),
     "bieg-niepodleglosci": dict(
         name="Independence Run RUNPOLAND (Bieg Niepodległości)",
-        place="ul. Grunwaldzka (start and finish in the city centre)",
+        place="Central Poznań (start and finish)",
         when="Every year on 11 November",
-        note="Start at 11:11. The date of the 2026 edition was given by the organiser.",
-        desc=["A 10 km street run, a single loop on a PZLA-certified course, held on the Polish National Independence Day. The start is at 11:11 on ul. Grunwaldzka, just before ul. Śniadeckich, and the finish is also on ul. Grunwaldzka.",
+        note="Start at 11:11. The date of the 2027 edition was given by the organiser.",
+        desc=["A 10 km street run, a single loop on a PZLA-certified course, held on the Polish National Independence Day. The start is at 11:11, and both the start and the finish are in the city centre. In 2026 runners started on ul. Grunwaldzka, just before ul. Śniadeckich, and finished there too.",
               "On the day of the run the streets along the course are temporarily closed, usually in the hours before noon. The organiser does not give exact times or a list of streets."],
     ),
     "imieniny-sw-marcin": dict(
