@@ -945,9 +945,10 @@ MORE = [
         address="ul. Święty Marcin 80/82 (Zamek Cesarski), 61-809 Poznań",
         hours=[("Godziny otwarcia", "potwierdź telefonicznie przed wizytą")],
         tickets=[("Normalny", "15 zł"), ("Ulgowy", "10 zł"), ("Niedziela", "wstęp wolny")],
-        phone="+48 61 852 94 64", www=None,
+        phone="+48 61 852 94 64", www=("muzeum-czerwiec1956.pl", "https://muzeum-czerwiec1956.pl/"),
         credit="muzeum-czerwca-1956",
-        sources=[("WMN: ponowne otwarcie muzeum (1.02.2026)", "https://www.wmn.poznan.pl/moje-aktualnosci/muzeum-powstania-poznanskiego-czerwiec-1956-w-poznaniu-ponownie-otwiera-sie-dla-zwiedzajacych/"),
+        sources=[("Muzeum Powstania Poznańskiego – Czerwiec 1956: strona muzeum", "https://muzeum-czerwiec1956.pl/"),
+                 ("WMN: ponowne otwarcie muzeum (1.02.2026)", "https://www.wmn.poznan.pl/moje-aktualnosci/muzeum-powstania-poznanskiego-czerwiec-1956-w-poznaniu-ponownie-otwiera-sie-dla-zwiedzajacych/"),
                  ("WMN: Muzeum Powstania Poznańskiego – Czerwiec 1956", "https://www.wmn.poznan.pl/lokalizacja_wystaw/muzeum-powstania-poznanskiego/"),
                  ("Visit Poznań: Muzeum Powstania Poznańskiego", "https://visitpoznan.pl/muzeum-powstania-poznanskiego-czerwiec-1956")],
     ),
@@ -1557,3 +1558,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "most-biskupa-jordana":
         _a["checked"] = "29.11.2026"
+
+# Muzeum Czerwca 1956: dodana oficjalna strona muzeum (muzeum-czerwiec1956.pl) w boksie Kontakt i w źródłach, 02.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "muzeum-czerwca-1956":
+        _a["checked"] = "02.12.2026"
