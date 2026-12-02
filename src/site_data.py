@@ -1568,3 +1568,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "schron-przeciwatomowy":
         _a["checked"] = "02.12.2026"
+
+# Stary Browar: własny opis meta z godzinami (generator nie mieści długiej listy godzin; zapytania GSC prawie wyłącznie o godziny otwarcia), 02.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "stary-browar":
+        _a["desc"] = "Stary Browar: pn–sob 9:00–21:00, niedziele handlowe 10:00–20:00 (w inne niedziele tylko wybrane lokale). Wstęp bezpłatny. Półwiejska 42, Poznań."
