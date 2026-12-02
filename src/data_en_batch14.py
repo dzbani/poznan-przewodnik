@@ -33,7 +33,7 @@ EN_BATCH14 = {
                  ("Senior, Mondays", "PLN 5 per hour"),
                  ("10-hour pass", "reduced PLN 140, standard PLN 200"),
                  ("40-hour pass", "reduced PLN 500, standard PLN 700"),
-                 ("Skating lessons (60 min)", "from PLN 140; POSiR's pages give different amounts, so confirm by phone"),
+                 ("Skating lessons (60 min)", "price list: PLN 150 (1 person), PLN 200 (2 people), PLN 240 (3 people), group PLN 300; the lessons page gives PLN 140, PLN 190 and PLN 300, so confirm by phone"),
                  ("Skate hire", "PLN 18"), ("Helmet hire", "PLN 9"), ("Skating aid for beginners", "PLN 20"),
                  ("Skate sharpening", "PLN 24"), ("Locker", "PLN 6")],
         see_also=["Lake Malta", "Malta Ski: slope, summer toboggan run, roller coaster", "Malta Thermal Baths"],

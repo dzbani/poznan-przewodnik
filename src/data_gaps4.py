@@ -37,7 +37,7 @@ GAPS4 = [
                  ("Senior, poniedziałki", "5 zł za godzinę"),
                  ("Karnet 10-godzinny", "ulgowy 140 zł, normalny 200 zł"),
                  ("Karnet 40-godzinny", "ulgowy 500 zł, normalny 700 zł"),
-                 ("Nauka jazdy (60 min)", "od 140 zł, strony POSiR podają różne kwoty, potwierdź telefonicznie"),
+                 ("Nauka jazdy (60 min)", "cennik: 150 zł (1 os.), 200 zł (2 os.), 240 zł (3 os.), grupa 300 zł; podstrona o nauce podaje 140 zł, 190 zł i 300 zł, potwierdź telefonicznie"),
                  ("Wypożyczenie łyżew", "18 zł"), ("Wypożyczenie kasku", "9 zł"), ("Jeździk dla początkujących", "20 zł"),
                  ("Ostrzenie łyżew", "24 zł"), ("Szafka", "6 zł")],
         phone="+48 502 859 940", www=("posir.poznan.pl", POSIR + "obiekty/malta/lodowisko"),
@@ -50,6 +50,6 @@ GAPS4 = [
         see_also=[("Jezioro Maltańskie", "atrakcje/jezioro-maltanskie"),
                   ("Malta Ski: stok, tor saneczkowy, kolejka górska", "atrakcje/malta-ski"),
                   ("Termy Maltańskie", "atrakcje/termy-maltanskie")],
-        checked="31.10.2026",
+        checked="02.12.2026",
     ),
 ]
