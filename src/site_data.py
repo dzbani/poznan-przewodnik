@@ -660,22 +660,36 @@ ATTRACTIONS = [
         lead="Malta Ski to całoroczny ośrodek nad Jeziorem Maltańskim. Zimą działa sztuczny stok narciarski, a latem letni tor saneczkowy i inne atrakcje.",
         sections=[
             ("Co tu jest", [
-                "Sztuczny stok narciarski o długości około 150 metrów.",
-                "Letni tor saneczkowy o długości 560 metrów.",
-                "Całoroczną kolejkę górską Adrenaline, minigolf i plac zabaw.",
+                "Zimą (sezon zimowy 17.10–31.03): sztuczny stok narciarski o długości około 150 metrów, wyciągi i wypożyczalnia sprzętu, lekcje z instruktorem narciarstwa i snowboardu oraz bar Fyrtel Bar.",
+                "Latem (sezon letni 1.04–31.10): letni tor saneczkowy o długości 560 metrów, kolejka górska Adrenaline, karuzela łańcuchowa, szkoła małego kierowcy, minigolf, plac zabaw i restauracja Malta Yacht Club.",
+                "Kolejka górska, tor saneczkowy, karuzela i szkoła małego kierowcy są w sezonie zimowym nieczynne. Według maltaski.pl obiekt zaprasza na nie od marca 2027 roku.",
             ]),
             ("Warto wiedzieć", [
-                "Godziny otwarcia zależą od pogody i zmieniają się w ciągu roku. Aktualne godziny i cennik podaje strona maltaski.pl.",
-                "Kolejka górska i tor saneczkowy są partnerami Poznańskiej Karty Turystycznej.",
+                "Stok i kasa: obiekt jest czynny codziennie 9:00–21:00, kasa (recepcja) do 20:00. Godziny mogą się zmieniać w ciągu roku, więc przed wizytą sprawdź maltaski.pl.",
+                "Do każdego biletu na stok sprzęt narciarski jest za darmo. Sprzęt snowboardowy wypożyczany jest tylko w ramach dostępności rozmiarów (ograniczona liczba).",
+                "Visit Poznań opisuje kolejkę Adrenaline jako całoroczną, ale cennik letni na maltaski.pl podaje, że jest nieczynna w sezonie zimowym. Wiążące są informacje obiektu.",
+                "Kolejka górska i tor saneczkowy są partnerami Poznańskiej Karty Turystycznej. Według Visit Poznań karta daje 25% rabatu na kolejkę Adrenaline lub letni tor saneczkowy (strona zaktualizowana 31.12.2025).",
             ]),
         ],
         address="ul. Wiankowa 2, 61-131 Poznań",
-        hours=[("Godziny", "zależne od pogody, na maltaski.pl"), ("Sezony wg maltaski.pl", "zimowy 17.10–31.03, letni 1.04–31.10")],
-        tickets=[("Cennik", "na maltaski.pl")],
-        phone=None, www=("maltaski.pl", "https://maltaski.pl/"),
+        hours=[("Stok i obiekt", "codziennie 9:00–21:00, kasa do 20:00"), ("Sezony wg maltaski.pl", "zimowy 17.10–31.03, letni 1.04–31.10")],
+        tickets=[("Stok, 1 godzina (ulgowy / normalny)", "50 zł / 60 zł"), ("Stok, 2 godziny", "65 zł / 75 zł"), ("Stok, 3 godziny", "85 zł / 95 zł"),
+                 ("Stok, bilet całodniowy", "175 zł / 219 zł"),
+                 ("Bilet rodzinny na stok", "min. 3 osoby (w tym dorosły i dziecko), ulgowy dla każdego"),
+                 ("Lekcja z instruktorem (50 min)", "209 zł, każda kolejna osoba 45 zł"),
+                 ("Latem: kolejka Adrenaline, 1 osoba w wózku", "15 zł (1 zjazd), 25 zł (2), 35 zł (3)"),
+                 ("Latem: kolejka Adrenaline, 2 osoby w wózku", "25 zł (1 zjazd), 35 zł (2), 45 zł (3)"),
+                 ("Latem: letni tor saneczkowy", "15 zł (1 zjazd), 35 zł (3)"),
+                 ("Latem: karuzela", "15 zł"), ("Latem: szkoła małego kierowcy (10 min)", "15 zł"),
+                 ("Latem: minigolf", "ulgowy 25 zł, normalny 30 zł")],
+        phone="+48 501 355 153", www=("maltaski.pl", "https://maltaski.pl/"),
         credit="malta-ski",
-        sources=[("Visit Poznań: Malta Ski", "https://visitpoznan.pl/centrum-sportowo-rekreacyjne-malta-ski"),
-                 ("Malta Ski", "https://maltaski.pl/")],
+        sources=[("Malta Ski: strona obiektu", "https://maltaski.pl/"),
+                 ("Malta Ski: cennik zimowy", "https://maltaski.pl/cennik-zimowy_055.html"),
+                 ("Malta Ski: cennik letni", "https://maltaski.pl/cennikletni.html"),
+                 ("Malta Ski: kontakt", "https://maltaski.pl/kontakt.html"),
+                 ("Visit Poznań: Malta Ski", "https://visitpoznan.pl/centrum-sportowo-rekreacyjne-malta-ski"),
+                 ("Poznan.pl: Malta Ski", "https://www.poznan.pl/mim/main/inne-atrakcje,poi,3391/malta-ski-centrum-sportowo-rekreacyjne,58865.html")],
         see_also=[("Lodowisko Malta: sezonowe lodowisko", "atrakcje/lodowisko-malta"),
                   ("Jezioro Maltańskie", "atrakcje/jezioro-maltanskie"),
                   ("Termy Maltańskie", "atrakcje/termy-maltanskie")],
@@ -1311,7 +1325,7 @@ for _a in ATTRACTIONS:
     if _a["slug"] == "ostrow-tumski":
         _a["checked"] = "26.10.2026"
     if _a["slug"] == "malta-ski":
-        _a["checked"] = "19.10.2026"   # sezony zimowy 17.10–31.03 i letni 1.04–31.10 wg maltaski.pl
+        _a["checked"] = "02.12.2026"   # karta porównana z maltaski.pl (cenniki, kontakt, sezony), poznan.pl i Visit Poznań 2.12.2026
 
 # Przegląd sezonowy 24.10.2026: godziny i ceny porównane ze stronami obiektów (biskupin.pl, grodpobiedziska.pl,
 # wzgorzelecha.pl, bkpan.poznan.pl, muzeum-szreniawa.pl). Poprawione: zamek w Kórniku (godziny sezonu niskiego,
