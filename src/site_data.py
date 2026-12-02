@@ -682,7 +682,7 @@ ATTRACTIONS = [
                  ("Latem: letni tor saneczkowy", "15 zł (1 zjazd), 35 zł (3)"),
                  ("Latem: karuzela", "15 zł"), ("Latem: szkoła małego kierowcy (10 min)", "15 zł"),
                  ("Latem: minigolf", "ulgowy 25 zł, normalny 30 zł")],
-        phone="+48 501 355 153", www=("maltaski.pl", "https://maltaski.pl/"),
+        phone="+48 501 355 153", email="recepcja@maltaski.pl", www=("maltaski.pl", "https://maltaski.pl/"),
         credit="malta-ski",
         sources=[("Malta Ski: strona obiektu", "https://maltaski.pl/"),
                  ("Malta Ski: cennik zimowy", "https://maltaski.pl/cennik-zimowy_055.html"),

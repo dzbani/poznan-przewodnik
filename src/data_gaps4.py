@@ -40,7 +40,7 @@ GAPS4 = [
                  ("Nauka jazdy (60 min)", "cennik: 150 zł (1 os.), 200 zł (2 os.), 240 zł (3 os.), grupa 300 zł; podstrona o nauce podaje 140 zł, 190 zł i 300 zł, potwierdź telefonicznie"),
                  ("Wypożyczenie łyżew", "18 zł"), ("Wypożyczenie kasku", "9 zł"), ("Jeździk dla początkujących", "20 zł"),
                  ("Ostrzenie łyżew", "24 zł"), ("Szafka", "6 zł")],
-        phone="+48 502 859 940", www=("posir.poznan.pl", POSIR + "obiekty/malta/lodowisko"),
+        phone="+48 502 859 940", email="lodowisko@malta.poznan.pl", www=("posir.poznan.pl", POSIR + "obiekty/malta/lodowisko"),
         credit="lodowisko-malta",
         sources=[
             ("POSiR Poznań: Lodowisko Malta", POSIR + "obiekty/malta/lodowisko"),
