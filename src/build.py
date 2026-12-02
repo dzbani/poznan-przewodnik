@@ -791,7 +791,7 @@ def build_info():
 {info_extra()}
 </div>
 """
-    return page("Informacje praktyczne – Odkrywaj Poznań", body, desc="Dojazd, komunikacja miejska, karta turystyczna, informacja turystyczna, zdrowie, toalety, taksówki, parkowanie i numery alarmowe w Poznaniu.", active="info")
+    return page("Informacje praktyczne: przechowalnia bagażu, dojazd, komunikacja", body, desc="Dojazd, komunikacja miejska, skrytki i przechowalnia bagażu na dworcu Poznań Główny, karta turystyczna, informacja turystyczna, zdrowie, toalety, taksówki, parkowanie i numery alarmowe.", active="info")
 
 
 def info_extra():

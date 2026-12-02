@@ -48,7 +48,7 @@ def _always_open(a):
 # Tytuły ręczne dla stron z największym ruchem z wyszukiwarki (Search Console 31.10.2026): krótsze, bez końcówki marki.
 TITLE_OVERRIDE = {
     "zamek-kornik": "Zamek w Kórniku – godziny otwarcia i bilety",
-    "lodowisko-malta": "Lodowisko Malta – godziny, bilety, dojazd",
+    "lodowisko-malta": "Lodowisko Malta – cennik, godziny, bilety",
     "zamek-goluchow": "Zamek w Gołuchowie – bilety, godziny, dojazd z Poznania",
 }
 
