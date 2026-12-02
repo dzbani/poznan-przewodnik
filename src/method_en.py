@@ -34,7 +34,6 @@ def body(n_attractions, first_date, last_date, practical_date, links_date):
   <p>We do not choose by eye. In such a situation we do one of two things: we give only what all the sources confirm and describe the discrepancy with the names of the sources, or we leave the information out and refer you to the venue.</p>
   <ul>
     <li><a href="attractions/fort-iii.html">Fort III</a>: two official portals give different days and entry times. We wrote what is certain and described the discrepancy openly.</li>
-    <li><a href="attractions/muzeum-czerwca-1956.html">Museum of the Poznań June 1956</a>: we could not confirm the hours in any current source, so we do not give them and ask you to contact the museum.</li>
     <li><a href="attractions/niewidzialna-ulica.html">Invisible Street</a>: sources give different prices, so we refer you to the venue's website instead of entering one of them.</li>
   </ul>
 </section>

@@ -943,7 +943,7 @@ MORE = [
             ]),
         ],
         address="ul. Święty Marcin 80/82 (Zamek Cesarski), 61-809 Poznań",
-        hours=[("Godziny otwarcia", "potwierdź telefonicznie przed wizytą")],
+        hours=[("Poniedziałek", "nieczynne"), ("Marzec–październik", "wtorek–sobota 10:00–17:00, niedziela 10:00–16:00"), ("Listopad–luty", "wtorek–niedziela 10:00–16:00"), ("Ostatnie wejście", "30 minut przed zamknięciem")],
         tickets=[("Normalny", "15 zł"), ("Ulgowy", "10 zł"), ("Niedziela", "wstęp wolny")],
         phone="+48 61 852 94 64", www=("muzeum-czerwiec1956.pl", "https://muzeum-czerwiec1956.pl/"),
         credit="muzeum-czerwca-1956",

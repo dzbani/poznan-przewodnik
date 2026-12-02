@@ -383,7 +383,7 @@ EN_BATCH3 = {
                 "Group bookings are handled at zwiedzanie@muzeum-czerwiec1956.pl. The current price list is available at the ticket desk.",
             ]),
         ],
-        hours=[("Opening hours", "confirm by phone before your visit")],
+        hours=[("Monday", "closed"), ("March–October", "Tue–Sat 10:00–17:00, Sunday 10:00–16:00"), ("November–February", "Tue–Sun 10:00–16:00"), ("Last entry", "30 minutes before closing")],
         tickets=[("Standard", "PLN 15"), ("Reduced", "PLN 10"), ("Sunday", "free admission")],
     ),
     "fort-vii": dict(

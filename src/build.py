@@ -1240,7 +1240,6 @@ def build_method():
   <p>Nie wybieramy „na oko”. W takiej sytuacji robimy jedną z dwóch rzeczy: podajemy tylko to, co potwierdzają wszystkie źródła, i opisujemy rozbieżność z nazwami źródeł, albo pomijamy daną informację i odsyłamy do obiektu.</p>
   <ul>
     <li><a href="atrakcje/fort-iii.html">Fort III</a>: dwa oficjalne portale różnie podają dni i godziny wejść. Napisaliśmy, co jest pewne, a rozbieżność opisaliśmy wprost.</li>
-    <li><a href="atrakcje/muzeum-czerwca-1956.html">Muzeum Poznańskiego Czerwca 1956</a>: godzin nie udało się potwierdzić w żadnym aktualnym źródle, więc ich nie podajemy i prosimy o kontakt z muzeum.</li>
     <li><a href="atrakcje/niewidzialna-ulica.html">Niewidzialna Ulica</a>: źródła podają różne ceny, więc odsyłamy do strony obiektu zamiast wpisywać jedną z nich.</li>
   </ul>
 </section>
