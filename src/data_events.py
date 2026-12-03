@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "01.12.2026"
+CAL_CHECKED = "03.12.2026"
 
 CALENDAR = [
     dict(
@@ -306,6 +306,33 @@ CALENDAR = [
         link=("bittersweetfestival.pl", "https://bittersweetfestival.pl/"),
         sources=[("BitterSweet Festival (organizator)", "https://bittersweetfestival.pl/"),
                  ("eBilet NOW: Bittersweet Festival ogłosił datę przyszłorocznej edycji", "https://www.ebilet.pl/now/bittersweet-festival-oglosil-date-przyszlorocznej-edycji/")],
+    ),
+    dict(
+        id="festiwal-prezentow", month=12, name="Festiwal Prezentów", place="Międzynarodowe Targi Poznańskie, Poznań Congress Center (wejście A)",
+        when="Co roku na początku grudnia",
+        dates=("2026-12-04", "2026-12-06"), note="Godziny podał organizator: piątek 14:00–20:00, sobota 11:00–20:00, niedziela 11:00–18:00.",
+        desc=["Targi świątecznych prezentów organizowane przez Grupę MTP. Artyści, rzemieślnicy i projektanci mody sprzedają ręcznie robione przedmioty: biżuterię, ceramikę, szkło, galanterię skórzaną, ozdoby świąteczne, zabawki, rzeźby i obrazy.",
+              "Według organizatora w programie są też strefa mody oraz strefa materiałów dla twórców, a także warsztaty, na których można samemu wykonać prezent. Informacje o biletach sprawdź u organizatora."],
+        link=("festiwalprezentow.pl", "https://festiwalprezentow.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/"),
+        sources=[("Festiwal Prezentów (organizator): co, gdzie, kiedy", "https://festiwalprezentow.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/")],
+    ),
+    dict(
+        id="bieg-mikolajkowy", month=12, name="XIII Bieg Mikołajkowy Poznań", place="Jezioro Rusałka (polana od strony ul. Botanicznej)",
+        when="Co roku na początku grudnia",
+        dates=("2026-12-05", "2026-12-05"), note="W 2026 roku organizator przeniósł bieg nad Rusałkę z powodu remontu mostku nad Strzeszynką. Termin i godziny startów bez zmian.",
+        desc=["Bieg charytatywny na dystansach 5 km i 10 km, z konkurencją Nordic Walking 5 km oraz biegami dzieci i młodzieży. Starty zaczynają się o 9:00 biegami dzieci, Nordic Walking startuje o 10:30, a biegi główne o 12:00 (start falowy).",
+              "Pakiety startowe można odebrać 3 i 4 grudnia w godzinach 16:30–19:00 w Zespole Szkolno-Przedszkolnym nr 2 (ul. Łozowa 77), a w dniu zawodów w godzinach 8:30–11:15 w biurze zawodów nad Rusałką. Zapisy i opłaty są na stronie organizatora."],
+        link=("biegmikolajkowypoznan.pl", "https://biegmikolajkowypoznan.pl/program"),
+        sources=[("Bieg Mikołajkowy Poznań (organizator): program", "https://biegmikolajkowypoznan.pl/program")],
+    ),
+    dict(
+        id="koledowanie", month=12, name="XIX Poznańskie Kolędowanie", place="Kościoły i inne miejsca w Poznaniu",
+        when="Co roku od grudnia do połowy stycznia",
+        dates=("2026-12-08", "2027-01-17"), note="W 2026 roku 19. edycja Bożonarodzeniowego Festiwalu Muzycznego.",
+        desc=["Festiwal kolęd, w którym występują poznańskie chóry i zespoły: Poznański Chór Chłopięcy, chóry dziewczęce, Chór Kameralny UAM i inne. Według organizatorów w programie jest ponad 20 koncertów.",
+              "Wstęp na koncerty jest bezpłatny, poza jednym koncertem towarzyszącym w Koziegłowach. Wśród koncertów są m.in. występ na lotnisku Ławica (18 grudnia, 11:30), koncert w Hotelu Kolegiackim (20 grudnia, 17:00) i wspólne śpiewanie „Poznaniacy śpiewają kolędy” (6 stycznia, 16:00, kościół Franciszkanów). Pełny program jest na stronie festiwalu."],
+        link=("poznanskiekoledowanie.com", "https://poznanskiekoledowanie.com/"),
+        sources=[("Poznańskie Kolędowanie (organizator): program", "https://poznanskiekoledowanie.com/")],
     ),
 ]
 

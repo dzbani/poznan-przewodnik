@@ -240,5 +240,29 @@ CAL_EN = {
         desc=["A three-day music festival built on nostalgia, on several stages. According to the organiser more than 40 artists will play, and the festival has four stages.",
               "In 2027, in its third edition, the first names announced are Macklemore, Kelis and DJ Pee .Wee (Thursday 12 August) and Royel Otis (Saturday 14 August). The organiser sells passes and one-day tickets."],
     ),
+    "festiwal-prezentow": dict(
+        name="Gift Festival (Festiwal Prezentów)",
+        place="Poznań International Fair, Poznań Congress Center (entrance A)",
+        when="Every year in early December",
+        note="Opening hours given by the organiser: Friday 14:00–20:00, Saturday 11:00–20:00, Sunday 11:00–18:00.",
+        desc=["A fair of Christmas gifts organised by the MTP Group. Artists, craftspeople and fashion designers sell handmade items: jewellery, ceramics, glass, leather goods, Christmas decorations, toys, sculptures and paintings.",
+              "According to the organiser the programme also includes a fashion zone and a zone of materials for makers, as well as workshops where you can make a gift yourself. Check ticket information with the organiser."],
+    ),
+    "bieg-mikolajkowy": dict(
+        name="XIII Poznań Santa Claus Run (Bieg Mikołajkowy)",
+        place="Lake Rusałka (the clearing on the ul. Botaniczna side)",
+        when="Every year in early December",
+        note="In 2026 the organiser moved the run to Lake Rusałka because of the renovation of the footbridge over the Strzeszynka. The date and start times are unchanged.",
+        desc=["A charity run over 5 km and 10 km, with a 5 km Nordic walking event and races for children and young people. The races start at 9:00 with the children's runs, Nordic walking starts at 10:30 and the main races at 12:00 (wave start).",
+              "Race packs can be collected on 3 and 4 December from 16:30 to 19:00 at School and Nursery Complex no. 2 (ul. Łozowa 77), and on race day from 8:30 to 11:15 at the race office by Lake Rusałka. Registration and fees are on the organiser's website."],
+    ),
+    "koledowanie": dict(
+        name="XIX Poznań Carolling (Poznańskie Kolędowanie)",
+        place="Churches and other venues in Poznań",
+        when="Every year from December to mid-January",
+        note="In 2026 the 19th edition of the Christmas Music Festival.",
+        desc=["A Christmas carol festival featuring Poznań choirs and ensembles: the Poznań Boys' Choir, girls' choirs, the Adam Mickiewicz University Chamber Choir and others. According to the organisers the programme includes more than 20 concerts.",
+              "Admission to the concerts is free, except for one accompanying concert in Koziegłowy. The concerts include a performance at Ławica Airport (18 December, 11:30), a concert at the Hotel Kolegiacki (20 December, 17:00) and the community singing “Poznaniacy śpiewają kolędy” (6 January, 16:00, Franciscan church). The full programme is on the festival's website."],
+    ),
 }
 
