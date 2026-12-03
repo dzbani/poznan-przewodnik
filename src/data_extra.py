@@ -94,7 +94,7 @@ EXTRA = [
         phone="+48 61 852 67 39", www=("mnp.art.pl", "https://mnp.art.pl/wielkopolskie-muzeum-wojskowe"),
         credit="muzeum-wojskowe",
         sources=[("MNP: Wielkopolskie Muzeum Wojskowe", "https://mnp.art.pl/wielkopolskie-muzeum-wojskowe"),
-                 ("MNP: Wielkopolskie Muzeum Wojskowe, wizyta (godziny, ceny, dostępność)", "https://mnp.art.pl/profile/wizyta-wielkopolskie-muzeum-wojeskowe"),
+                 ("MNP: Wielkopolskie Muzeum Wojskowe, wizyta (godziny, ceny, dostępność)", "https://mnp.art.pl/profile/wizyta-wielkopolskie-muzeum-wojskowe"),
                  ("MNP: Wielkopolskie Muzeum Wojskowe, historia", "https://mnp.art.pl/profile/historia"),
                  ("poznan.pl: Wielkopolskie Muzeum Wojskowe", "https://www.poznan.pl/mim/turystyka/muzea-w-poznaniu,poi,202/-,15709.html")],
     ),
@@ -255,7 +255,7 @@ EXTRA = [
         credit="kolegium-jezuickie",
         sources=[("poznan.pl: Dawne kolegium jezuickie", "https://www.poznan.pl/mim/main/zabytki,poi,2572/-,41221.html"),
                  ("poznan.pl: Dawne kolegium jezuickie (Warto zobaczyć)", "https://www.poznan.pl/mim/wortals/turystyka/-,p,37,51,2643.html"),
-                 ("Visit Poznań: informacja turystyczna", "https://visitpoznan.pl/it")],
+                 ("Visit Poznań: informacja turystyczna", "https://visitpoznan.pl/")],
     ),
     dict(
         slug="kosciol-nmp-in-summo", cat="koscioly", name="Kościół NMP in Summo",

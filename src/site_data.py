@@ -157,13 +157,13 @@ ATTRACTIONS = [
         address="ul. Gołębia 1, 61-834 Poznań",
         hours=[("Kościół", "codziennie 6:00–19:30"), ("Koncert organowy", "soboty 12:15"), ("Zwiedzanie z przewodnikiem", "soboty ok. 12:45")],
         tickets=[("Wejście do kościoła", "bezpłatnie"), ("Trasy z przewodnikiem", "2–5 zł od osoby, ulgowy 1,5–4 zł"), ("Wizyta u organisty", "5 zł od osoby")],
-        phone="+48 61 852 69 50", www=("fara.archpoznan.pl", "https://fara.archpoznan.pl/pl/"),
+        phone="+48 61 852 69 50", www=("fara.archpoznan.pl", "https://fara.archpoznan.pl/"),
         credit="fara",
-        sources=[("Fara Poznańska: zwiedzanie", "https://fara.archpoznan.pl/pl/zwiedzanie?view=article&id=24%3Agodziny-otwarcia&catid=2"),
-                 ("Fara Poznańska: historia kościoła", "https://fara.archpoznan.pl/pl/fara"),
-                 ("Fara Poznańska: architektura", "https://fara.archpoznan.pl/pl/architektura"),
-                 ("Fara Poznańska: organy Ladegasta", "https://fara.archpoznan.pl/pl/wnetrze-kosciola/47-organy-ladegasta"),
-                 ("Fara Poznańska: kontakt", "https://fara.archpoznan.pl/pl/kontakt")],
+        sources=[("Fara Poznańska: zwiedzanie", "https://fara.archpoznan.pl/zwiedzanie"),
+                 ("Fara Poznańska: historia kościoła", "https://fara.archpoznan.pl/fara"),
+                 ("Fara Poznańska: architektura", "https://fara.archpoznan.pl/architektura"),
+                 ("Fara Poznańska: organy Ladegasta", "https://fara.archpoznan.pl/wnetrze-kosciola/47-organy-ladegasta"),
+                 ("Fara Poznańska: kontakt", "https://fara.archpoznan.pl/kontakt")],
     ),
     dict(
         slug="zamek-krolewski", cat="zabytki", name="Zamek Królewski i Muzeum Sztuk Użytkowych",
@@ -1573,3 +1573,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "stary-browar":
         _a["desc"] = "Stary Browar: pn–sob 9:00–21:00, niedziele handlowe 10:00–20:00 (w inne niedziele tylko wybrane lokale). Wstęp bezpłatny. Półwiejska 42, Poznań."
+
+# Fara Poznanska: nowe adresy zrodel (strona parafii bez /pl/), godziny kosciola potwierdzone 03.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "fara":
+        _a["checked"] = "03.12.2026"

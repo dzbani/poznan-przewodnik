@@ -275,7 +275,7 @@ CALENDAR = [
         link=("cavaliada.pl", "https://cavaliada.pl/pl/"),
         sources=[("CAVALIADA: regulamin Perlage CAVALIADA Tour 2026/2027", "https://cavaliada.pl/pl/kalendarz/o-cavaliada/regulamin/"),
                  ("CAVALIADA: propozycje zawodów Poznań 2026", "https://cavaliada.pl/pl/zawodnicy/zgloszenia/poznan-2026/"),
-                 ("CAVALIADA Poznań: program wydarzenia", "http://poznan.cavaliada.pl/pl/kibice/program/program-wydarzenia/")],
+                 ("CAVALIADA Poznań: program wydarzenia", "https://poznan.cavaliada.pl/pl/kibice/program/program-wydarzenia/")],
     ),
     dict(
         id="festiwal-nauki", month=4, name="Poznański Festiwal Nauki i Sztuki", place="Uczelnie i instytucje naukowe w całym mieście",

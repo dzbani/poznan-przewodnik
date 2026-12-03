@@ -56,8 +56,8 @@
 "hash": "90f087dde24e89ba0c8ba6d4fee775bd"
 },
 "atrakcje/fara.html": {
-"date": "2026-11-29",
-"hash": "fceadb8cab84ddac4eead456e0cf857e"
+"date": "2026-12-03",
+"hash": "c3ed9f74051480e6f0b4c8657e1d6ec5"
 },
 "atrakcje/fiedler.html": {
 "date": "2026-11-29",
@@ -156,8 +156,8 @@
 "hash": "da5d91a08188e4107fb42b2ddfe2c78f"
 },
 "atrakcje/kolegium-jezuickie.html": {
-"date": "2026-11-29",
-"hash": "55c8f16dd502fe516bdc5da970cd3cd7"
+"date": "2026-12-03",
+"hash": "8b857229ba738fde8add0bb1478c152d"
 },
 "atrakcje/kolejka-maltanka.html": {
 "date": "2026-11-29",
@@ -376,8 +376,8 @@
 "hash": "bf0769822e97fcf550ea1c69ae9afd47"
 },
 "atrakcje/muzeum-wojskowe.html": {
-"date": "2026-11-29",
-"hash": "83460cc90183532e51ddacb27c7f91f6"
+"date": "2026-12-03",
+"hash": "73fad7017831d4669f50f8c111ad618f"
 },
 "atrakcje/muzeum-ziemi.html": {
 "date": "2026-11-29",
@@ -748,8 +748,8 @@
 "hash": "7a51068e32a611742dadb1dad08bda5a"
 },
 "en/attractions/fara.html": {
-"date": "2026-11-29",
-"hash": "3edfc0adbca36db80231f150e454b940"
+"date": "2026-12-03",
+"hash": "522c5cc448dbd3f46ebcc087333cd8ea"
 },
 "en/attractions/fiedler.html": {
 "date": "2026-11-29",
@@ -848,8 +848,8 @@
 "hash": "112b63393fd141a8b0f0b15863986e09"
 },
 "en/attractions/kolegium-jezuickie.html": {
-"date": "2026-11-29",
-"hash": "2e1c202ea88007f6f29553b6e2a98e46"
+"date": "2026-12-03",
+"hash": "9290641960f74ae077b6a73c0468084c"
 },
 "en/attractions/kolejka-maltanka.html": {
 "date": "2026-11-29",
@@ -1068,8 +1068,8 @@
 "hash": "828488188a56d245a175d41e53eab375"
 },
 "en/attractions/muzeum-wojskowe.html": {
-"date": "2026-11-29",
-"hash": "b55f0c98f6a162897812a9819abecab2"
+"date": "2026-12-03",
+"hash": "a4dcd334ef8e5788dcda9aa4a84a1a35"
 },
 "en/attractions/muzeum-ziemi.html": {
 "date": "2026-11-29",
@@ -1381,15 +1381,15 @@
 },
 "en/calendar.html": {
 "date": "2026-12-03",
-"hash": "f62c2cfabcfd4cabcd3530a700f5dbcf"
+"hash": "6cca65008bf0c5238780196418d8e399"
 },
 "en/changes.html": {
 "date": "2026-11-29",
 "hash": "ba901335c56a0e60c4002b0e114055eb"
 },
 "en/how-we-verify.html": {
-"date": "2026-12-02",
-"hash": "ff73f10f56950d83e9fe455d3718ce1f"
+"date": "2026-12-03",
+"hash": "5371a7d79c68a3f930c36fdb8e88fdea"
 },
 "en/index.html": {
 "date": "2026-12-03",
@@ -1412,8 +1412,8 @@
 "hash": "55e20494811f148d32180ee23528b524"
 },
 "en/practical.html": {
-"date": "2026-11-29",
-"hash": "b1ffcbff67fd649729ec7328df3350b2"
+"date": "2026-12-03",
+"hash": "076133496fe97e8562f5bc56ba0ab1ea"
 },
 "en/privacy.html": {
 "date": "2026-11-29",
@@ -1432,16 +1432,16 @@
 "hash": "16e61e8ff1d2a139c7b2878eb81b43ee"
 },
 "informacje.html": {
-"date": "2026-12-02",
-"hash": "fe7a23f42350ea1e6eb8726df66d4c26"
+"date": "2026-12-03",
+"hash": "1a805f064ac5b68b7c37c9191cf07426"
 },
 "jak-weryfikujemy.html": {
-"date": "2026-12-02",
-"hash": "7ff1d9317041ce8fe187b396b68a5dfc"
+"date": "2026-12-03",
+"hash": "fea61197c87bee20694115b62f1295d9"
 },
 "kalendarz.html": {
 "date": "2026-12-03",
-"hash": "9afb1176b7489d5268a61a5f1c6a8843"
+"hash": "b46150ec11bad6ad284de2a6fae5ea39"
 },
 "mapa.html": {
 "date": "2026-11-29",

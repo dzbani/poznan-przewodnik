@@ -91,7 +91,7 @@ def body(checked):
       <tr><th scope="row">Gate of Poznań</th><td>ul. Gdańska 2</td><td>Tue–Fri 9:00–18:00, Sat–Sun 10:00–19:00</td><td class="sel">+48 61 647 76 34</td></tr>
     </tbody>
   </table></div>
-  <p class="muted">Source: {ext("https://visitpoznan.pl/it", "visitpoznan.pl: Tourist Information")}</p>
+  <p class="muted">Source: {ext("https://visitpoznan.pl/", "visitpoznan.pl: Tourist Information")}</p>
 </section>
 
 <section id="food">

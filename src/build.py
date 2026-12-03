@@ -749,7 +749,7 @@ def build_info():
     <thead><tr><th scope="col">Punkt</th><th scope="col">Adres</th><th scope="col">Godziny</th><th scope="col">Kontakt</th></tr></thead>
     <tbody>{it_rows}</tbody>
   </table></div>
-  <p class="muted">Źródło: <a href="https://visitpoznan.pl/it" target="_blank" rel="noopener">visitpoznan.pl: Informacja Turystyczna</a></p>
+  <p class="muted">Źródło: <a href="https://visitpoznan.pl/" target="_blank" rel="noopener">visitpoznan.pl: Informacja Turystyczna</a></p>
 </section>
 
 <section id="muzea">
