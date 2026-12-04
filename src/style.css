@@ -12,10 +12,10 @@
 
 :root {
   color-scheme: light;
-  --bg: #FAF6EF;
+  --bg: #F6F8FA;       /* wariant 12.2026: chłodne, jasne tło zamiast kremowego #FAF6EF */
   --surface: #FFFFFF;
-  --surface-2: #EEF3F2;
-  --line: rgba(34, 67, 127, 0.16);
+  --surface-2: #EDF2F5;
+  --line: rgba(23, 36, 68, 0.10);
   --text: #23272F;
   --text-2: #3B4250;
   --heading: #172444;
@@ -59,7 +59,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text
 .lead { font-size: 1.12rem; color: var(--text-2); max-width: 62ch; }
 
 /* ─── Nagłówek ─── */
-.topbar { position: sticky; top: 0; z-index: 40; background: rgba(250, 246, 239, 0.94); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
+.topbar { position: sticky; top: 0; z-index: 40; background: rgba(246, 248, 250, 0.92); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding-top: env(safe-area-inset-top, 0px); }
 .topbar-in { max-width: 1200px; margin-inline: auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; line-height: 1; }
 .logo-mark { width: 72px; height: 40px; flex: none; }
@@ -562,3 +562,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text
 .change h3 { font-size: 1.1rem; margin-bottom: 6px; }
 .change h3 a { text-decoration: none; }
 .change-meta { display: flex; gap: 10px; align-items: center; font-size: 0.85rem; color: var(--muted); margin-bottom: 4px; }
+
+/* ─── Wariant szaty 12.2026: spokojniejsze, minimalistyczne akcenty (do cofnięcia: usunąć ten blok i przywrócić --bg #FAF6EF, --line rgba(34,67,127,.16), tło .topbar rgba(250,246,239,.94)) ─── */
+.card a { box-shadow: none; }
+.card a:hover { transform: none; box-shadow: 0 6px 18px rgba(20, 35, 60, 0.07); border-color: rgba(34, 67, 127, 0.30); }
+.event-date, .chip { background: transparent; border-color: var(--line); color: var(--gold-2); }
+.event-date { color: var(--teal-2); }
+.consent { left: 16px; bottom: 16px; transform: none; width: min(400px, calc(100% - 32px)); padding: 14px 16px; gap: 10px 12px; box-shadow: 0 6px 22px rgba(20, 35, 60, 0.14); }
+.consent p { flex: 1 1 100%; font-size: 0.82rem; line-height: 1.45; color: var(--text-2); }
+.consent-btns { width: 100%; gap: 8px; flex-wrap: nowrap; }
+.btn-consent { flex: 1; min-width: 0; padding: 8px 12px; font-size: 0.88rem; }
+@media (max-width: 600px) { .consent { left: 8px; bottom: 8px; width: calc(100% - 16px); } }
