@@ -121,7 +121,7 @@ CAL_EN = {
         when="Every year in December",
         note="In 2026 the 20th, jubilee edition.",
         desc=["An ice sculpture festival: sculptors from several countries create sculptures several metres high from blocks of ice before the eyes of the audience, using chainsaws and chisels. In 2026, 24 sculptors take part.",
-              "According to the organiser, the 2026 programme is: a small sculpture contest on Friday 11 December (16:00–18:30, results at 19:00), speed carving on Saturday 12 December (11:00–18:30), and the main contest on Sunday 13 December (9:00–17:00, results at 18:00) together with ice workshops for children (12:00–15:00)."],
+              "According to the organiser, the 2026 programme is: a small sculpture contest on Friday 11 December (16:00–18:30, results at 19:00), speed carving on Saturday 12 December (11:00–18:30), and the main contest on Sunday 13 December (9:00–17:00, results at 18:00) together with ice workshops for children (12:00–15:00), and a multimedia show at 18:30 or 19:00. On Saturday and Sunday, 12:00–20:00, an ice town also runs in the Free Courtyard of the City Hall."],
     ),
     "targi-ksiazki": dict(
         name="Poznań Book Fair",
@@ -255,6 +255,14 @@ CAL_EN = {
         note="In 2026 the organiser moved the run to Lake Rusałka because of the renovation of the footbridge over the Strzeszynka. The date and start times are unchanged.",
         desc=["A charity run over 5 km and 10 km, with a 5 km Nordic walking event and races for children and young people. The races start at 9:00 with the children's runs, Nordic walking starts at 10:30 and the main races at 12:00 (wave start).",
               "Race packs can be collected on 3 and 4 December from 16:30 to 19:00 at School and Nursery Complex no. 2 (ul. Łozowa 77), and on race day from 8:30 to 11:15 at the race office by Lake Rusałka. Registration and fees are on the organiser's website."],
+    ),
+    "bieg-noworoczny": dict(
+        name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
+        place="Lake Rusałka",
+        when="Every year in early January",
+        note="The distance (5 km, or also 10 km) needs confirming with the organiser; we know it only from a registration service.",
+        desc=["A cross-country run on the paths around Lake Rusałka that can be run or walked, with no time limit. According to the registration service the limit is 750 paid participants, and registration is open until 31 December 2026 or until places run out.",
+              "The run is part of the Poznań Running Triad 2027. We could not find the organiser's own website, so check the distance, start time and fees in the registration service before the start."],
     ),
     "koledowanie": dict(
         name="XIX Poznań Carolling (Poznańskie Kolędowanie)",

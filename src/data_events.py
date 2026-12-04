@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "03.12.2026"
+CAL_CHECKED = "04.12.2026"
 
 CALENDAR = [
     dict(
@@ -156,10 +156,11 @@ CALENDAR = [
         when="Co roku w grudniu",
         dates=("2026-12-11", "2026-12-13"), note="W 2026 roku 20., jubileuszowa edycja.",
         desc=["Festiwal rzeźby lodowej: rzeźbiarze z kilku krajów tworzą na oczach widzów kilkumetrowe rzeźby z brył lodu, piłami mechanicznymi i dłutami. W 2026 roku startuje 24 rzeźbiarzy.",
-              "Według organizatora w 2026 roku: w piątek 11 grudnia mały konkurs rzeźbiarski (16:00–18:30, wyniki o 19:00), w sobotę 12 grudnia szybkie rzeźbienie (11:00–18:30), w niedzielę 13 grudnia konkurs główny (9:00–17:00, wyniki o 18:00) oraz warsztaty lodowe dla dzieci (12:00–15:00)."],
-        link=("poznan.pl", "https://www.poznan.pl/mim/wortals/turystyka/news,1042/poznan-ice-festival-wraca-na-stary-rynek,243196.html"),
-        sources=[("Codzienny Poznań: Poznań Ice Festival wraca na Stary Rynek (18.09.2026)", "https://codziennypoznan.pl/artykul/2026-09-18/tony-lodu-i-mistrzowie-z-calego-swiata-poznan-ice-festival-wraca-na-stary-rynek-z-jubileuszowa-edycja/"),
-                 ("Betlejem Poznańskie (organizator): program Ice Festival 2026", "https://betlejempoznanskie.pl/")],
+              "Według organizatora w 2026 roku: w piątek 11 grudnia mały konkurs rzeźbiarski (16:00–18:30, wyniki o 19:00), w sobotę 12 grudnia szybkie rzeźbienie (11:00–18:30), w niedzielę 13 grudnia konkurs główny (9:00–17:00, wyniki o 18:00) oraz warsztaty lodowe dla dzieci (12:00–15:00), a o 18:30 lub 19:00 pokaz multimedialny. W sobotę i niedzielę w godzinach 12:00–20:00 działa też miasteczko lodowe na Wolnym Dziedzińcu Urzędu Miasta."],
+        link=("icefestival.pl", "https://icefestival.pl/"),
+        sources=[("Poznań Ice Festival (organizator): program 2026", "https://icefestival.pl/"),
+                 ("Codzienny Poznań: Poznań Ice Festival wraca na Stary Rynek (18.09.2026)", "https://codziennypoznan.pl/artykul/2026-09-18/tony-lodu-i-mistrzowie-z-calego-swiata-poznan-ice-festival-wraca-na-stary-rynek-z-jubileuszowa-edycja/"),
+                 ("Betlejem Poznańskie: jarmarki i program", "https://betlejempoznanskie.pl/")],
     ),
     # ─── Uzupełnienia 01.10.2026 ───
     dict(
@@ -324,6 +325,15 @@ CALENDAR = [
               "Pakiety startowe można odebrać 3 i 4 grudnia w godzinach 16:30–19:00 w Zespole Szkolno-Przedszkolnym nr 2 (ul. Łozowa 77), a w dniu zawodów w godzinach 8:30–11:15 w biurze zawodów nad Rusałką. Zapisy i opłaty są na stronie organizatora."],
         link=("biegmikolajkowypoznan.pl", "https://biegmikolajkowypoznan.pl/program"),
         sources=[("Bieg Mikołajkowy Poznań (organizator): program", "https://biegmikolajkowypoznan.pl/program")],
+    ),
+    dict(
+        id="bieg-noworoczny", month=1, name="Poznański Bieg Noworoczny", place="Jezioro Rusałka",
+        when="Co roku na początku stycznia",
+        dates=("2027-01-03", "2027-01-03"), note="Dystans (5 km czy także 10 km) wymaga potwierdzenia u organizatora; znamy go tylko z serwisu zapisów.",
+        desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka, który można przebiec lub przejść marszem, bez limitu czasu. Według serwisu zapisów limit wynosi 750 opłaconych uczestników, a zapisy trwają do 31 grudnia 2026 lub do wyczerpania miejsc.",
+              "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Strony samego organizatora nie udało się znaleźć, więc przed startem warto sprawdzić dystans, godzinę i opłaty w serwisie zapisów."],
+        link=("gotrail.run", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny"),
+        sources=[("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
     ),
     dict(
         id="koledowanie", month=12, name="XIX Poznańskie Kolędowanie", place="Kościoły i inne miejsca w Poznaniu",
