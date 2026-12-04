@@ -568,8 +568,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text
 .card a:hover { transform: none; box-shadow: 0 6px 18px rgba(20, 35, 60, 0.07); border-color: rgba(34, 67, 127, 0.30); }
 .event-date, .chip { background: transparent; border-color: var(--line); color: var(--gold-2); }
 .event-date { color: var(--teal-2); }
-.consent { left: 16px; bottom: 16px; transform: none; width: min(400px, calc(100% - 32px)); padding: 14px 16px; gap: 10px 12px; box-shadow: 0 6px 22px rgba(20, 35, 60, 0.14); }
+.consent { left: 50%; bottom: 16px; transform: translateX(-50%); width: min(560px, calc(100% - 32px)); padding: 14px 16px; gap: 10px 12px; box-shadow: 0 6px 22px rgba(20, 35, 60, 0.14); }
 .consent p { flex: 1 1 100%; font-size: 0.82rem; line-height: 1.45; color: var(--text-2); }
 .consent-btns { width: 100%; gap: 8px; flex-wrap: nowrap; }
 .btn-consent { flex: 1; min-width: 0; padding: 8px 12px; font-size: 0.88rem; }
-@media (max-width: 600px) { .consent { left: 8px; bottom: 8px; width: calc(100% - 16px); } }
+@media (max-width: 600px) { .consent { left: 50%; bottom: 8px; width: calc(100% - 16px); } }
