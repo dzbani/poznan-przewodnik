@@ -389,7 +389,7 @@ EXTRA = [
     ),
     dict(
         slug="muzeum-historii-ubioru", cat="muzea", name="Muzeum Historii Ubioru",
-        img="muzeum-historii-ubioru", img_alt="Wystawa w Muzeum Historii Ubioru: dawne suknie, płaszcze i kapelusze na manekinach, w tle plakaty „Przegląd Mody” i „Zepelia”",
+        img="muzeum-historii-ubioru", img_alt="Wystawa w Muzeum Historii Ubioru: dawne suknie na manekinach, m.in. czarna krynolina, niebieska suknia z trenem i zielona suknia z bufiastymi rękawami",
         short="Historia ubioru na wystawach czasowych i największy w Polsce prywatny zbiór kompletnych sukien z XIX wieku.",
         badge="Nd–pn nieczynne",
         status=None,

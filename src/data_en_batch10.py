@@ -247,7 +247,7 @@ EN_BATCH10 = {
     ),
     "muzeum-historii-ubioru": dict(
         name="Museum of the History of Clothing",
-        img_alt="An exhibition at the Museum of the History of Clothing: historic dresses, coats and hats on mannequins, with “Przegląd Mody” and “Zepelia” posters in the background",
+        img_alt="An exhibition at the Museum of the History of Clothing: old dresses on mannequins, including a black crinoline, a blue gown with a train and a green gown with puffed sleeves",
         short="The history of clothing in temporary exhibitions and the largest private collection of complete 19th-century dresses in Poland.",
         badge="Closed Sun–Mon",
         status=None,
