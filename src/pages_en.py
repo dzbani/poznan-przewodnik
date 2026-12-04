@@ -88,7 +88,7 @@ def build_home_en():
 <section class="wrap facts" aria-label="Key information">
   <div class="fact"><p class="fact-k">Tuesday</p><p>Free permanent exhibitions at the National Museum and the Archaeological Museum, among others. <a href="museums.html">Other free days</a></p></div>
   <div class="fact"><p class="fact-k">Monday</p><p>Most museums are closed. <a href="plans.html#poniedzialek">What to do on Monday</a></p></div>
-  <div class="fact"><p class="fact-k">12:00</p><p>The goats butt heads every day on the town hall tower. Arrive a few minutes early.</p></div>
+  <div class="fact"><p class="fact-k">12:00 &amp; 15:00</p><p>The goats butt heads every day on the town hall tower. Arrive a few minutes early. The show is occasionally cancelled when the mechanism breaks down.</p></div>
   <div class="fact"><p class="fact-k">PLN 18</p><p>A 24-hour ticket for trams and buses in zone A. You can buy it by card on the vehicle. <a href="practical.html#transport">Ticket prices</a></p></div>
 </section>
 
