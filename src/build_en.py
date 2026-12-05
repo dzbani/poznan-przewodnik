@@ -8,7 +8,7 @@ import re
 from html import escape
 
 import seo
-from build import (LINKS_CHECKED, CHECKED as SITE_CHECKED, ATTRACTIONS, BY_SLUG, COORDS, PLANS, CALENDAR, tags, CAL_CHECKED, THEATRES, THEATRES_CHECKED, VIEWPOINTS, HISTORY, CLIMATE, distance_km, CONTACT_EMAIL, COPYRIGHT_YEAR, CREDITS, FONTS, GA_ID, SITE_URL,
+from build import (plan_hours, LINKS_CHECKED, CHECKED as SITE_CHECKED, ATTRACTIONS, BY_SLUG, COORDS, PLANS, CALENDAR, tags, CAL_CHECKED, THEATRES, THEATRES_CHECKED, VIEWPOINTS, HISTORY, CLIMATE, distance_km, CONTACT_EMAIL, COPYRIGHT_YEAR, CREDITS, FONTS, GA_ID, SITE_URL,
                    asset_v, icon, img_v, maps_url, media_html, quick_facts, route_url)
 from data_en import CATEGORIES_EN, EN
 from plans_en import PLANS_EN
@@ -394,7 +394,7 @@ def build_practical_en():
 
 def plan_stop_en(slug, when, hint):
     a = merged(slug)
-    hours = "; ".join(f"{k}: {v}" for k, v in a["hours"][:2])
+    hours = plan_hours(a, en=True)
     link = f"attractions/{slug}.html"
     return f"""<li class="stop">
   <a class="stop-img" href="{link}" tabindex="-1" aria-hidden="true">{media_html(a, "../", lazy=True, no_photo="No photo")}</a>

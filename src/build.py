@@ -906,9 +906,30 @@ def info_extra():
 """
 
 
+# Ile wierszy godzin pokazać przy punkcie planu (domyślnie 2). Tam, gdzie godziny zależą od dnia tygodnia
+# albo pory roku, pokazujemy komplet, żeby plan nie podawał np. tylko wtorku–środy albo godzin letnich.
+PLAN_HOURS_ROWS = {
+    "zamek-krolewski": 5, "muzeum-narodowe": 5, "brama-poznania": 3, "centrum-szyfrow-enigma": 3,
+    "muzeum-powstania": 3, "fort-vii": 3, "nowe-zoo": 3, "stare-zoo": 3, "cytadela": 3,
+    "makiety-dawnego-poznania": 3,
+}
+# Ostrów Tumski: dwa wiersze karty mają tę samą godzinę (sezon i zima), więc w planie jedna linia.
+PLAN_HOURS_TEXT = {
+    "ostrow-tumski": ("Archikatedra, cały rok: dni powszednie 9:00–16:00; krypty i wieża: tylko 1.03–15.11",
+                      "Archcathedral, all year: weekdays 9:00–16:00; crypts and tower: 1 March–15 November only"),
+}
+
+
+def plan_hours(a, en=False):
+    if a["slug"] in PLAN_HOURS_TEXT:
+        return PLAN_HOURS_TEXT[a["slug"]][1 if en else 0]
+    n = PLAN_HOURS_ROWS.get(a["slug"], 2)
+    return "; ".join(f"{k}: {v}" for k, v in a["hours"][:n])
+
+
 def plan_stop(slug, when, hint):
     a = BY_SLUG[slug]
-    hours = "; ".join(f"{k}: {v}" for k, v in a["hours"][:2])
+    hours = plan_hours(a)
     return f"""<li class="stop">
   <a class="stop-img" href="atrakcje/{slug}.html" tabindex="-1" aria-hidden="true">{media_html(a, "", lazy=True)}</a>
   <div>
