@@ -4,7 +4,7 @@ w źródłach podanych w polu "sources" każdej atrakcji.
 Po zmianie danych uruchom: python src/build.py
 """
 
-CHECKED = "01.10.2026"
+CHECKED = "05.12.2026"
 
 CATEGORIES = [
     ("zabytki", "Zabytki i historia", "Tysiąc lat historii: od grodu Mieszka I po zamek cesarza."),
