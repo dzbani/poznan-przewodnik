@@ -272,5 +272,21 @@ CAL_EN = {
         desc=["A Christmas carol festival featuring Poznań choirs and ensembles: the Poznań Boys' Choir, girls' choirs, the Adam Mickiewicz University Chamber Choir and others. According to the organisers the programme includes more than 20 concerts.",
               "Admission to the concerts is free, except for one accompanying concert in Koziegłowy. The concerts include a performance at Ławica Airport (18 December, 11:30), a concert at the Hotel Kolegiacki (20 December, 17:00) and the community singing “Poznaniacy śpiewają kolędy” (6 January, 16:00, Franciscan church). The full programme is on the festival's website."],
     ),
+    "orszak-trzech-kroli": dict(
+        name="Three Kings' Procession",
+        place="Stary Rynek – Poznań Cathedral",
+        when="Every year on 6 January",
+        note="The 2027 motto is “Peace on Earth”. The organiser says the detailed programme will be updated as the date approaches.",
+        desc=["The biggest street nativity play in Poznań, held on the Solemnity of the Epiphany. According to the organiser, people gather on the Old Market Square at 12:00, the procession sets off at 12:30, and at 14:00 at Poznań Cathedral there is the Adoration of the Three Kings, carol singing and celebration.",
+              "No registration is needed, just put on a crown. Mass in the Fara Church is at 11:00 and in the Cathedral at about 14:00. In 2027 the collection supports the Elizabethan Aid Centre for the Poor in Poznań."],
+    ),
+    "wosp-final": dict(
+        name="35th Finale of the Great Orchestra of Christmas Charity",
+        place="Poznań (the programme of the Poznań finale is not yet confirmed)",
+        when="Every year on a Sunday in January",
+        note="The nationwide date is confirmed. We do not know the places and times of the Poznań events, because the programmes of the local headquarters have not been published yet.",
+        desc=["The 35th WOŚP Finale takes place on 31 January 2027 under the motto “Today?! Newborns' health comes first!”, and the money raised will go to equipment for neonatology. More than 1,600 local headquarters operate across the country.",
+              "In Poznań the finale is accompanied by events in several places in the city and, traditionally, the “Light to the Sky” in the evening. Check the foundation's and the city's websites for where and when they take place in 2027, because the programme usually appears only in January."],
+    ),
 }
 

@@ -343,5 +343,23 @@ CALENDAR = [
         link=("poznanskiekoledowanie.com", "https://poznanskiekoledowanie.com/"),
         sources=[("Poznańskie Kolędowanie (organizator): program", "https://poznanskiekoledowanie.com/")],
     ),
+    dict(
+        id="orszak-trzech-kroli", month=1, name="Orszak Trzech Króli", place="Stary Rynek – Katedra Poznańska",
+        when="Co roku 6 stycznia",
+        dates=("2027-01-06", "2027-01-06"), note="Hasło 2027 roku to „Pokój na ziemi”. Organizator zapowiada, że szczegółowy program będzie aktualizowany na bieżąco.",
+        desc=["Największe uliczne jasełka w Poznaniu w Uroczystość Objawienia Pańskiego. Według organizatora zbiórka jest na płycie Starego Rynku o 12:00, wymarsz o 12:30, a o 14:00 przy Katedrze Poznańskiej odbywa się Pokłon Trzech Króli, wspólne kolędowanie i świętowanie.",
+              "Udział nie wymaga zapisów, wystarczy założyć koronę. Msza w Farze Poznańskiej jest o 11:00, a w Katedrze około 14:00. W 2027 roku zbiórka wspiera Elżbietańskie Centrum Pomocy Ubogim w Poznaniu."],
+        link=("orszakpoznan.pl", "https://orszakpoznan.pl/"),
+        sources=[("Poznański Orszak Trzech Króli 2027 (organizator)", "https://orszakpoznan.pl/")],
+    ),
+    dict(
+        id="wosp-final", month=1, name="35. Finał Wielkiej Orkiestry Świątecznej Pomocy", place="Poznań (program poznańskiego finału jeszcze niepotwierdzony)",
+        when="Co roku w jedną z niedziel stycznia",
+        dates=("2027-01-31", "2027-01-31"), note="Termin ogólnopolski jest potwierdzony. Miejsca i godzin poznańskich wydarzeń nie znamy, bo program lokalnych sztabów nie jest jeszcze opublikowany.",
+        desc=["35. Finał WOŚP odbędzie się 31 stycznia 2027 roku pod hasłem „Dzisiaj?! Zdrowie noworodka najważniejsze!”, a zebrane pieniądze trafią na sprzęt dla neonatologii. W całym kraju działa ponad 1600 sztabów.",
+              "W Poznaniu finałowi towarzyszą wydarzenia w kilku miejscach miasta, a wieczorem tradycyjnie „Światełko do nieba”. Gdzie i kiedy odbędą się w 2027 roku, sprawdź na stronie fundacji i miasta, bo program zwykle pojawia się dopiero w styczniu."],
+        link=("wosp.org.pl", "https://www.wosp.org.pl/final/final"),
+        sources=[("Fundacja WOŚP: 35. Finał", "https://www.wosp.org.pl/final/final")],
+    ),
 ]
 

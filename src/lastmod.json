@@ -1381,7 +1381,7 @@
 },
 "en/calendar.html": {
 "date": "2026-12-05",
-"hash": "85525a49887d51a794a3f4deea3c3ec2"
+"hash": "12fb007bdc6b30240630babc0822dfb6"
 },
 "en/changes.html": {
 "date": "2026-12-05",
@@ -1392,8 +1392,8 @@
 "hash": "08e4e7e1374b0f8cf0197eb1595cc010"
 },
 "en/index.html": {
-"date": "2026-12-04",
-"hash": "ed4b541ac62e9aab0cb1032d12315ec4"
+"date": "2026-12-05",
+"hash": "fd5cf97b6429087848544849d3f7a5cb"
 },
 "en/map.html": {
 "date": "2026-12-05",
@@ -1428,8 +1428,8 @@
 "hash": "3573350301acbb2a818140e51aad5ab8"
 },
 "index.html": {
-"date": "2026-12-04",
-"hash": "524fa7276de4a6f3decf0d9e1d336cef"
+"date": "2026-12-05",
+"hash": "f0e6c0d0b1748d313f553275e7de548d"
 },
 "informacje.html": {
 "date": "2026-12-05",
@@ -1441,7 +1441,7 @@
 },
 "kalendarz.html": {
 "date": "2026-12-05",
-"hash": "ad2895763183c67a4a89427ee9f05bd0"
+"hash": "735442b1a420fbc83a55fb39b9972360"
 },
 "mapa.html": {
 "date": "2026-12-04",
