@@ -100,7 +100,7 @@ EN_BATCH8 = {
     "fiedler": dict(
         name="Arkady Fiedler Museum in Puszczykowo",
         img_alt="A copy of the caravel Santa Maria in the garden of the Arkady Fiedler Museum",
-        short="The home of a writer and traveller with mementoes of his expeditions, a copy of the caravel Santa Maria and a garden with replicas of statues from around the world.",
+        short="Home of a writer and traveller: mementoes of his expeditions, a copy of the caravel Santa Maria and a garden with replicas of statues from around the world.",
         badge="Tue–Sun",
         status=None,
         lead="Arkady Fiedler (1894–1985) was a writer and traveller, author of, among others, “Squadron 303”. The museum has operated since 1 January 1974 in his family villa in Puszczykowo, which he bought in 1946 after returning from emigration. By the end of 2000 it had been visited by more than a million people.",
@@ -156,7 +156,7 @@ EN_BATCH8 = {
         short="A stronghold of the first Piasts with the foundations of a palatium, an 18th-century wooden church and a reconstructed settlement. Free entry on Tuesdays.",
         badge="Tue free",
         status="From 2 November to 20 December the reserve is open only from Tuesday to Friday, 9:00–15:00. On Saturdays and Sundays, and from 21 December to 2 March, it is closed.",
-        desc="An archaeological reserve with a stronghold of the first Piasts in Giecz. Free entry on Tuesdays. Tickets: standard PLN 13, reduced PLN 8. Address: Giecz 100, Dominowo.",
+        desc="An archaeological reserve with a stronghold of the first Piasts. Free entry on Tuesdays. Tickets: standard PLN 13, reduced PLN 8. Address: Giecz 100, Dominowo.",
         lead="The Archaeological Reserve of the Early Piast Stronghold in Giecz is a branch of the Museum of the First Piasts at Lednica. The museum describes Giecz as a mighty Piast stronghold, the only one of the first Piasts' fortresses with archaeologically attested roots from before the state was formed.",
         sections=[
             ("History", [

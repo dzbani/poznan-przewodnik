@@ -791,7 +791,7 @@ def build_info():
 {info_extra()}
 </div>
 """
-    return page("Informacje praktyczne: przechowalnia bagażu, dojazd, komunikacja", body, desc="Dojazd, komunikacja miejska, skrytki i przechowalnia bagażu na dworcu Poznań Główny, karta turystyczna, informacja turystyczna, zdrowie, toalety, taksówki, parkowanie i numery alarmowe.", active="info")
+    return page("Informacje praktyczne: przechowalnia bagażu, dojazd, komunikacja", body, desc="Dojazd z lotniska i dworca, bilety ZTM, przechowalnia bagażu, karta turystyczna, muzea za darmo, pomoc medyczna, toalety, parkowanie i numery alarmowe.", active="info")
 
 
 def info_extra():
@@ -1225,7 +1225,7 @@ COPYRIGHT_YEAR = datetime.date.today().year
 
 # Kontakt w sprawie strony i prywatności (strona prowadzona pod nazwą serwisu, decyzja z 30.09.2026).
 CONTACT_EMAIL = "kontakt@odkrywajpoznan.pl"
-LINKS_CHECKED = "10.10.2026"   # data ostatniego uruchomienia src/check_links.py; podbić po kolejnej kontroli
+LINKS_CHECKED = "05.12.2026"   # data ostatniego uruchomienia src/check_links.py; podbić po kolejnej kontroli
 PRIVACY_UPDATED = "05.10.2026"
 
 

@@ -441,7 +441,7 @@ ATTRACTIONS = [
                  ("Muzeum Archeologiczne: Sztuka naskalna Afryki Północnej", "https://nowa.muzarp.poznan.pl/pl/sztuka-naskalna-afryki-polnocnej"),
                  ("Muzeum Archeologiczne: obelisk Ramzesa II", "https://nowa.muzarp.poznan.pl/pl/obelisk-ramzesa-ii"),
                  ("Muzeum Archeologiczne: Radość życia w blasku Ra", "https://nowa.muzarp.poznan.pl/pl/radosc-zycia-w-blasku-ra"),
-                 ("Rezerwat Archeologiczny Genius loci: godziny otwarcia i oferta", "http://rezerwat.muzarp.poznan.pl/"),
+                 ("Rezerwat Archeologiczny Genius loci: godziny otwarcia i oferta", "https://rezerwat.muzarp.poznan.pl/"),
                  ("Muzeum Archeologiczne: folder o historii muzeum i pałacu (PDF)", "https://nowa.muzarp.poznan.pl/fotki/files/files/Z%20w%C4%99dk%C4%85%20po%20wiedz%C4%99/Folder-muzuem_strony.pdf")],
     ),
 

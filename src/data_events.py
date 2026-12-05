@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "04.12.2026"
+CAL_CHECKED = "05.12.2026"
 
 CALENDAR = [
     dict(
@@ -275,8 +275,7 @@ CALENDAR = [
               "Według propozycji zawodów w programie są m.in. konkursy rangi CSI3*-W i niższych klas oraz zawody dla najmłodszych jeźdźców. Wstęp jest biletowany, a szczegółowy program i ceny biletów sprawdź u organizatora."],
         link=("cavaliada.pl", "https://cavaliada.pl/pl/"),
         sources=[("CAVALIADA: regulamin Perlage CAVALIADA Tour 2026/2027", "https://cavaliada.pl/pl/kalendarz/o-cavaliada/regulamin/"),
-                 ("CAVALIADA: propozycje zawodów Poznań 2026", "https://cavaliada.pl/pl/zawodnicy/zgloszenia/poznan-2026/"),
-                 ("CAVALIADA Poznań: program wydarzenia", "https://poznan.cavaliada.pl/pl/kibice/program/program-wydarzenia/")],
+                 ("CAVALIADA: propozycje zawodów Poznań 2026", "https://cavaliada.pl/pl/zawodnicy/zgloszenia/poznan-2026/")],
     ),
     dict(
         id="festiwal-nauki", month=4, name="Poznański Festiwal Nauki i Sztuki", place="Uczelnie i instytucje naukowe w całym mieście",

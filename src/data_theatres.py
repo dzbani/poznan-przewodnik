@@ -4,7 +4,7 @@ Lista scen z POI poznan.pl „Teatry” i „Sale koncertowe”, adresy i kasy s
 Celowo BEZ repertuaru i cen spektakli (zmieniają się co miesiąc) — tylko linki do repertuaru.
 Pominięte małe sceny niezależne z listy poznan.pl (grają rzadko i po polsku)."""
 
-THEATRES_CHECKED = "30.09.2026"
+THEATRES_CHECKED = "05.12.2026"
 
 # lang: True = można iść bez znajomości polskiego (opera, balet, koncerty, taniec)
 THEATRES = [
@@ -37,7 +37,8 @@ THEATRES = [
         id="teatr-nowy", name="Teatr Nowy im. Izabelli Cywińskiej",
         kind="Teatr dramatyczny", lang=False, img="teatr-nowy", attraction=None,
         desc=["Legendą teatr stał się za dyrekcji Izabelli Cywińskiej, od 1973 roku. Wiele przedstawień z lat 1973–1989 to ważne wydarzenia w historii polskiego teatru.",
-              "W 1992 roku na scenie Teatru Nowego, podczas próby „Króla Leara”, zmarł Tadeusz Łomnicki."],
+              "W 1992 roku na scenie Teatru Nowego, podczas próby „Króla Leara”, zmarł Tadeusz Łomnicki.",
+              "Kasa biletowa jest przy Scenie im. Tadeusza Łomnickiego (wejście od ul. Dąbrowskiego 5). Czynna jest od poniedziałku do soboty w godzinach 13:00–19:00 (lub do rozpoczęcia ostatniego spektaklu), a w niedziele, jeśli są spektakle, w godzinach 16:00–19:00."],
         address="ul. Dąbrowskiego 5, 60-838 Poznań",
         links=[("Repertuar", "https://teatrnowy.pl/repertuar/"), ("Ceny i zakup biletów", "https://teatrnowy.pl/ceny-zasady-kupna-biletow/")],
     ),
@@ -80,6 +81,7 @@ THEATRE_SOURCES = [
     ("Teatr Wielki: zaplanuj wizytę (kasy)", "https://opera.poznan.pl/pl/zaplanuj-wizyte"),
     ("Filharmonia Poznańska: kasa biletowa", "https://filharmoniapoznanska.pl/bilety-i-karnety/kasa-biletowa/"),
     ("Teatr Polski: kontakt i kasa", "https://teatr-polski.pl/kontakt/"),
+    ("Teatr Nowy: ceny i zasady kupna biletów (kasa)", "https://teatrnowy.pl/ceny-zasady-kupna-biletow/"),
     ("Teatr Animacji: kontakt", "https://teatranimacji.pl/pl/kontakt"),
     ("Teatr Ósmego Dnia: kontakt", "https://teatrosmegodnia.pl/kontakt/"),
     ("poznan.pl: Jak będzie wyglądał nowy Teatr Muzyczny", "https://www.poznan.pl/mim/info/news/jak-bedzie-wygladal-nowy-teatr-muzyczny,272160.html"),

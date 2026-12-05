@@ -42,7 +42,8 @@ VENUES_EN = {
         name="Teatr Nowy named after Izabella Cywińska",
         kind="Drama theatre",
         desc=["The theatre became a legend under the directorship of Izabella Cywińska, from 1973. Many productions of 1973–1989 are important events in the history of Polish theatre.",
-              "In 1992 Tadeusz Łomnicki died on the stage of the Teatr Nowy, during a rehearsal of “King Lear”."],
+              "In 1992 Tadeusz Łomnicki died on the stage of the Teatr Nowy, during a rehearsal of “King Lear”.",
+              "The box office is at the Tadeusz Łomnicki Stage (entrance from ul. Dąbrowskiego 5). It is open Monday to Saturday 13:00–19:00 (or until the start of the last performance), and on Sundays, when there are performances, 16:00–19:00."],
         links=["Repertoire", "Prices and ticket purchase"],
     ),
     "teatr-muzyczny": dict(

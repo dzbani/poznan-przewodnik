@@ -389,7 +389,7 @@ def build_practical_en():
     from site_data import CHECKED
     return page_en("Practical information for visitors to Poznań | Odkrywaj Poznań", practical_en.body(en_date(CHECKED)),
                    prefix="../", alt="informacje.html", active="practical",
-                   desc="Getting to Poznań from the airport and station, public transport tickets, the Tourist Card, luggage storage, parking, cycling, emergency numbers and medical help.")
+                   desc="Getting to Poznań from the airport and station, public transport tickets, the Tourist Card, luggage storage, parking, emergency numbers and medical help.")
 
 
 def plan_stop_en(slug, when, hint):
@@ -692,7 +692,7 @@ def build_viewpoints_en():
 """
     return page_en("Viewpoints in Poznań: towers and terraces with a view of the city | Odkrywaj Poznań", body, prefix="../",
                    alt="punkty-widokowe.html", active="attractions",
-                   desc="Where to see Poznań from above: the Collegium Altum terrace, the Royal Castle tower (43 m), the archcathedral tower and the free towers at Szachty and in Czmoniec.")
+                   desc="Where to see Poznań from above: the Collegium Altum terrace, the Royal Castle tower (43 m), the archcathedral tower and free towers at Szachty and Czmoniec.")
 
 
 def build_about_en():
@@ -823,7 +823,7 @@ def build_changes_en():
 """
     return page_en("What has changed: closures, renovations and new prices in Poznań | Odkrywaj Poznań", body,
                    prefix="../", alt="zmiany.html", active="attractions",
-                   desc="Current closures and renovations of Poznań attractions (Town Hall, Palm House), winter seasonal limits and changes of prices, names and rules. Every entry has a source.")
+                   desc="Current closures and renovations of Poznań attractions (Town Hall, Palm House), winter limits and changes of prices and rules. Every entry has a source.")
 
 
 def build_method_en():
