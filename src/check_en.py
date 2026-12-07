@@ -93,6 +93,12 @@ def viewpoints_hash():
     return hashlib.sha1(main_text(build.build_viewpoints()).encode("utf-8")).hexdigest()[:12]
 
 
+def markets_hash():
+    """Skrót polskiej strony Jarmarki świąteczne (build.build_markets) bez nawigacji i stopki."""
+    import build
+    return hashlib.sha1(main_text(build.build_markets()).encode("utf-8")).hexdigest()[:12]
+
+
 def about_hash():
     """Skrót polskiej strony O Poznaniu (build.build_about) bez nawigacji i stopki."""
     import build
@@ -233,6 +239,9 @@ def check():
     if stamps.get("_viewpoints") != viewpoints_hash():
         problems.append("punkty widokowe: polska strona zmieniła się od tłumaczenia (przejrzyj viewpoints_en.py, potem --stamp-viewpoints)"
                         if "_viewpoints" in stamps else "punkty widokowe: brak stempla (--stamp-viewpoints)")
+    if stamps.get("_markets") != markets_hash():
+        problems.append("jarmarki: polska strona zmieniła się od tłumaczenia (przejrzyj data_markets.EN, potem --stamp-markets)"
+                        if "_markets" in stamps else "jarmarki: brak stempla (--stamp-markets)")
     if stamps.get("_changes") != changes_hash():
         problems.append("zmiany: polska strona zmieniła się od tłumaczenia (przejrzyj changes_en.py, potem --stamp-changes)"
                         if "_changes" in stamps else "zmiany: brak stempla (--stamp-changes)")
@@ -291,6 +300,12 @@ def main():
         stamps["_viewpoints"] = viewpoints_hash()
         json.dump(stamps, open(STAMPS, "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False, sort_keys=True)
         print("Zapisano stempel: punkty widokowe")
+        return
+    if args and args[0] == "--stamp-markets":
+        stamps = load()
+        stamps["_markets"] = markets_hash()
+        json.dump(stamps, open(STAMPS, "w", encoding="utf-8", newline="\n"), indent=1, ensure_ascii=False, sort_keys=True)
+        print("Zapisano stempel: jarmarki")
         return
     if args and args[0] == "--stamp-calendar":
         stamps = load()

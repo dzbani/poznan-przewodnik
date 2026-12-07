@@ -79,6 +79,7 @@ EN_BATCH7 = {
         tickets=[("Admission", "free")],
     ),
     "plac-wolnosci": dict(
+        see_also=["Christmas markets in Poznań: Betlejem and the fairgrounds market"],
         name="Plac Wolności (Freedom Square)",
         img_alt="The Freedom Fountain on Plac Wolności in Poznań",
         short="A showpiece square with the Freedom Fountain, surrounded by the Bazar, the National Museum and the Raczyński Library.",

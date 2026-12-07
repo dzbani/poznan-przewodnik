@@ -476,8 +476,8 @@
 "hash": "0bc0cfe589413a70dc9c7c1262c2ca7d"
 },
 "atrakcje/plac-wolnosci.html": {
-"date": "2026-12-04",
-"hash": "72f34171db8a0ea63bfe009c7ce0a8ac"
+"date": "2026-12-07",
+"hash": "4aec1c2c748c5b9fdde672d019df6bae"
 },
 "atrakcje/podziemia-katedry.html": {
 "date": "2026-12-04",
@@ -616,8 +616,8 @@
 "hash": "5b2725bb7324a644d42ee0ac4f9850ef"
 },
 "atrakcje/stary-rynek.html": {
-"date": "2026-12-04",
-"hash": "094a242eeed252d8f9ae1882ba8518a9"
+"date": "2026-12-07",
+"hash": "bb34629bb37211d4d8105f74112165e0"
 },
 "atrakcje/studzienka-bamberki.html": {
 "date": "2026-12-04",
@@ -1168,8 +1168,8 @@
 "hash": "33d8e66a47b46fb476842cb30eb17d67"
 },
 "en/attractions/plac-wolnosci.html": {
-"date": "2026-12-04",
-"hash": "a94d8393729ff0f433c0b12ae7468f2c"
+"date": "2026-12-07",
+"hash": "bd1c6120fafba74827c9100b6ada2c4f"
 },
 "en/attractions/podziemia-katedry.html": {
 "date": "2026-12-04",
@@ -1308,8 +1308,8 @@
 "hash": "f6b16ad901caf618a93bc141b58b5ef8"
 },
 "en/attractions/stary-rynek.html": {
-"date": "2026-12-04",
-"hash": "1bd0cd186fe45ef6f32536208d59ab8c"
+"date": "2026-12-07",
+"hash": "304197e7843b53143b177bd600e93f59"
 },
 "en/attractions/studzienka-bamberki.html": {
 "date": "2026-12-04",
@@ -1380,20 +1380,24 @@
 "hash": "c7a58e2d41454397b3a30d648e019b95"
 },
 "en/calendar.html": {
-"date": "2026-12-05",
-"hash": "12fb007bdc6b30240630babc0822dfb6"
+"date": "2026-12-07",
+"hash": "f6b24ded9ca598fceac0aa511ad782b6"
 },
 "en/changes.html": {
-"date": "2026-12-05",
-"hash": "8bc633e9c0f1f2efc3176914a835ce48"
+"date": "2026-12-07",
+"hash": "ed73ec8606b52eae39299acaa0f18913"
+},
+"en/christmas-markets.html": {
+"date": "2026-12-07",
+"hash": "08aa3b10d3d128bd6c5cb01018e69c31"
 },
 "en/how-we-verify.html": {
-"date": "2026-12-05",
-"hash": "08e4e7e1374b0f8cf0197eb1595cc010"
+"date": "2026-12-07",
+"hash": "cb74160239bff2f573936773d8344778"
 },
 "en/index.html": {
-"date": "2026-12-05",
-"hash": "fd5cf97b6429087848544849d3f7a5cb"
+"date": "2026-12-07",
+"hash": "1005f8632056739220af8df49b52d23b"
 },
 "en/map.html": {
 "date": "2026-12-05",
@@ -1428,20 +1432,24 @@
 "hash": "3573350301acbb2a818140e51aad5ab8"
 },
 "index.html": {
-"date": "2026-12-05",
-"hash": "f0e6c0d0b1748d313f553275e7de548d"
+"date": "2026-12-07",
+"hash": "7ee357f6883cda36d542bdc2ab7d6afc"
 },
 "informacje.html": {
 "date": "2026-12-05",
 "hash": "9b755e05b7c7355f1c84892fa555fd29"
 },
 "jak-weryfikujemy.html": {
-"date": "2026-12-05",
-"hash": "ef506d0070b3119ac6136f320ebed5b8"
+"date": "2026-12-07",
+"hash": "9156bf7d98848802382935e3b8fa4d48"
+},
+"jarmark-swiateczny.html": {
+"date": "2026-12-07",
+"hash": "cb68f8f2eb629391bcd51e9a85287a35"
 },
 "kalendarz.html": {
-"date": "2026-12-05",
-"hash": "735442b1a420fbc83a55fb39b9972360"
+"date": "2026-12-07",
+"hash": "b1fd8d14251473cb9203a494877e68bd"
 },
 "mapa.html": {
 "date": "2026-12-04",
@@ -1476,7 +1484,7 @@
 "hash": "ff884bf52c7f1ed302fbbd34d08e088e"
 },
 "zmiany.html": {
-"date": "2026-12-04",
-"hash": "47872e1aa89267514e2f800c3b56b01a"
+"date": "2026-12-07",
+"hash": "4ac9bf5dc97597b585266a163f949ffa"
 }
 }

@@ -22,6 +22,7 @@ ATTRACTIONS = [
     # ─── ZABYTKI ───
     dict(
         slug="stary-rynek", cat="zabytki", name="Stary Rynek i Ratusz",
+        see_also=[("Jarmarki świąteczne w Poznaniu: Betlejem i Jarmark na Targach", "jarmark-swiateczny")],
         img="hero-rynek", img_alt="Kolorowe kamienice i ratusz przy Starym Rynku w Poznaniu",
         short="Serce miasta od XIII wieku. Renesansowy ratusz i koziołki trykające się o 12:00 i 15:00.",
         badge="Bezpłatnie",
@@ -1578,3 +1579,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "fara":
         _a["checked"] = "03.12.2026"
+
+# Plac Wolności i Stary Rynek: link do nowej strony Jarmarki świąteczne (jarmark-swiateczny.html), 07.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("plac-wolnosci", "stary-rynek"):
+        _a["checked"] = "07.12.2026"

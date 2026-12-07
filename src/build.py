@@ -17,6 +17,7 @@ from data_guide import (TOP10, KIDS, INDOOR_EXTRA, PLANS, HISTORY, LEGENDS, DIAL
 from data_events import CALENDAR, CAL_CHECKED
 from data_theatres import THEATRES, THEATRE_SOURCES, THEATRES_CHECKED
 from data_gaps3 import VIEWPOINTS
+import data_markets
 import seo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -1022,6 +1023,10 @@ def build_theatres():
     return page("Teatry i koncerty – Odkrywaj Poznań", body, desc="Teatry i sale koncertowe w Poznaniu: Teatr Wielki, Filharmonia, Teatr Polski, Nowy, Muzyczny, Polski Teatr Tańca i Teatr Animacji. Adresy, kasy, repertuar.", active="teatry")
 
 
+MARKET_EVENTS = ("betlejem", "jarmark-mtp")
+MARKET_LINK = '<p><a href="jarmark-swiateczny.html">Jarmarki świąteczne: godziny, atrakcje i ceny</a></p>'
+
+
 def cal_event(e):
     if e["dates"]:
         badge = f'<p class="event-date">{escape(fmt_range(*e["dates"]))}</p>'
@@ -1040,6 +1045,7 @@ def cal_event(e):
   {desc}
   {note}
   <p><a href="{escape(e['link'][1])}" target="_blank" rel="noopener">{icon('globe')} {escape(e['link'][0])}</a></p>
+  {MARKET_LINK if e['id'] in MARKET_EVENTS else ""}
   <details class="sources"><summary>Źródła informacji</summary><ul>{src}</ul></details>
 </article>"""
 
@@ -1466,6 +1472,46 @@ def build_viewpoints():
                 active="atrakcje")
 
 
+def markets_body(D, checked, card_href, kicker):
+    """Treść strony jarmarków (PL i EN): D = data_markets.PL albo .EN, card_href(slug) = adres karty miejsca."""
+    rows = []
+    for name, dates, hours, slug in D["summary"]:
+        more = f' <a href="{card_href(slug)}">{escape(D["card_link"])}</a>' if slug else ""
+        rows.append(f"<li><strong>{escape(name)}:</strong> {escape(dates)}. {escape(hours)}{more}</li>")
+    secs = "".join(f"""<section id="{sid}">
+  <h2>{escape(h)}</h2>
+  {"<ul>" + "".join(f"<li>{escape(x)}</li>" for x in paras[:-1]) + "</ul><p>" + escape(paras[-1]) + "</p>" if sid == "program" else "".join(f"<p>{escape(x)}</p>" for x in paras)}
+</section>""" for sid, h, paras in D["sections"])
+    see = "".join(f'<li><a href="{href}">{escape(label)}</a></li>' for label, href in D["see"])
+    src = "".join(f'<li><a href="{escape(u)}" target="_blank" rel="noopener">{escape(t)}</a></li>' for t, u in data_markets.SOURCES)
+    return f"""
+<header class="wrap page-head">
+  <p class="kicker">{escape(kicker)}</p>
+  <h1>{escape(D["h1"])}</h1>
+  <p class="lead">{escape(D["lead"])}</p>
+</header>
+
+<div class="wrap prose">
+<section>
+  <h2>{escape(D["summary_h"])}</h2>
+  <ul>{"".join(rows)}</ul>
+  <p>{escape(D["entry_note"])}</p>
+</section>
+{secs}
+<p class="muted small">{escape(D["next_edition"])}</p>
+<p class="muted small">{escape(D["checked_label"].format(d=checked))}</p>
+<section class="seealso"><h2>{escape(D["see_label"])}</h2><ul>{see}</ul></section>
+<details class="sources"><summary>{escape(D["sources_label"])}</summary><ul>{src}</ul></details>
+</div>
+"""
+
+
+def build_markets():
+    D = data_markets.PL
+    body = markets_body(D, data_markets.MARKETS_CHECKED, lambda s: f"atrakcje/{s}.html", "Sezon świąteczny")
+    return page(D["title"], body, desc=D["desc"], active="kalendarz")
+
+
 def build_privacy():
     mail = f'<a href="mailto:{CONTACT_EMAIL}">{CONTACT_EMAIL}</a>'
     ext = lambda url, text: f'<a href="{url}" target="_blank" rel="noopener">{text}</a>'
@@ -1673,7 +1719,7 @@ def main():
         shutil.copy(os.path.join(ROOT, "src", name), os.path.join(ROOT, "assets", name))
     out = {"index.html": build_index(), "informacje.html": build_info(), "plany.html": build_plans(),
            "kalendarz.html": build_calendar(), "teatry.html": build_theatres(), "atrakcje.html": build_attractions(),
-           "prywatnosc.html": build_privacy(), "jak-weryfikujemy.html": build_method(), "muzea.html": build_museums(), "zmiany.html": build_changes(), "punkty-widokowe.html": build_viewpoints(),
+           "prywatnosc.html": build_privacy(), "jak-weryfikujemy.html": build_method(), "muzea.html": build_museums(), "zmiany.html": build_changes(), "punkty-widokowe.html": build_viewpoints(), "jarmark-swiateczny.html": build_markets(),
            "o-poznaniu.html": build_about(), "zdjecia.html": build_credits(), "mapa.html": build_map()}
     for i, a in enumerate(ATTRACTIONS):
         out[f"atrakcje/{a['slug']}.html"] = build_attraction(a, i)

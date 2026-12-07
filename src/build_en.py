@@ -284,6 +284,8 @@ def build_attraction_en(slug, idx, slugs):
         tslug = target.split("/")[-1]
         if target == "punkty-widokowe":
             see += f'<li><a href="{p}en/viewpoints.html">{escape(label)}</a></li>'
+        elif target == "jarmark-swiateczny":
+            see += f'<li><a href="{p}en/christmas-markets.html">{escape(label)}</a></li>'
         elif target.startswith("atrakcje/") and tslug in EN:
             see += f'<li><a href="{tslug}.html">{escape(label)}</a></li>'
         else:
@@ -473,6 +475,7 @@ def cal_event_en(e):
   {desc}
   {note}
   <p><a href="{escape(e['link'][1])}" target="_blank" rel="noopener">{icon('globe')} {escape(e['link'][0])}</a></p>
+  {'<p><a href="christmas-markets.html">Christmas markets: hours, attractions and prices</a></p>' if e['id'] in ("betlejem", "jarmark-mtp") else ""}
   <details class="sources"><summary>Sources (in Polish)</summary><ul>{src}</ul></details>
 </article>"""
 
@@ -695,6 +698,14 @@ def build_viewpoints_en():
                    desc="Where to see Poznań from above: the Collegium Altum terrace, the Royal Castle tower (43 m), the archcathedral tower and free towers at Szachty and Czmoniec.")
 
 
+def build_markets_en():
+    from build import markets_body
+    import data_markets
+    D = data_markets.EN
+    body = markets_body(D, en_date(data_markets.MARKETS_CHECKED), lambda s: f"attractions/{s}.html", "Christmas season")
+    return page_en(D["title"], body, prefix="../", alt="jarmark-swiateczny.html", active="calendar", desc=D["desc"])
+
+
 def build_about_en():
     L = about_en.LABELS
 
@@ -878,7 +889,7 @@ def page_map():
     m = {"zdjecia.html": "en/photo-credits.html", "index.html": "en/index.html", "prywatnosc.html": "en/privacy.html", "informacje.html": "en/practical.html",
          "plany.html": "en/plans.html", "kalendarz.html": "en/calendar.html", "teatry.html": "en/theatres.html", "muzea.html": "en/museums.html", "atrakcje.html": "en/attractions.html", "mapa.html": "en/map.html",
          "punkty-widokowe.html": "en/viewpoints.html", "jak-weryfikujemy.html": "en/how-we-verify.html", "o-poznaniu.html": "en/about.html",
-         "zmiany.html": "en/changes.html"}
+         "zmiany.html": "en/changes.html", "jarmark-swiateczny.html": "en/christmas-markets.html"}
     for s in translated():
         m[f"atrakcje/{s}.html"] = f"en/attractions/{s}.html"
     return m
@@ -895,6 +906,7 @@ def build_all():
            "en/theatres.html": build_theatres_en(),
            "en/museums.html": build_museums_en(),
            "en/viewpoints.html": build_viewpoints_en(),
+           "en/christmas-markets.html": build_markets_en(),
            "en/about.html": build_about_en(),
            "en/how-we-verify.html": build_method_en(),
            "en/photo-credits.html": build_photo_credits_en(),

@@ -26,6 +26,7 @@ CATEGORIES_EN = {
 
 EN = {
     "stary-rynek": dict(
+        see_also=["Christmas markets in Poznań: Betlejem and the fairgrounds market"],
         name="Old Market Square and Town Hall",
         img_alt="Colourful townhouses and the town hall on the Old Market Square in Poznań",
         short="The heart of the city since the 13th century. A Renaissance town hall and two goats butting heads at 12:00 and 15:00.",

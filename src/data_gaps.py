@@ -57,6 +57,7 @@ GAPS = [
     ),
     dict(
         slug="plac-wolnosci", cat="zabytki", name="Plac Wolności",
+        see_also=[("Jarmarki świąteczne w Poznaniu: Betlejem i Jarmark na Targach", "jarmark-swiateczny")],
         img="plac-wolnosci", img_alt="Fontanna Wolności na placu Wolności w Poznaniu",
         short="Reprezentacyjny plac z Fontanną Wolności, otoczony Bazarem, Muzeum Narodowym i Biblioteką Raczyńskich.",
         badge="Bezpłatnie",
