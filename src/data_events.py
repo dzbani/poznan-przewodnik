@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "07.12.2026"
+CAL_CHECKED = "08.12.2026"
 
 CALENDAR = [
     dict(
@@ -145,7 +145,7 @@ CALENDAR = [
         when="Co roku od drugiej połowy listopada do 6 stycznia",
         dates=("2026-11-20", "2027-01-06"), note="Plac Wolności: od 20 listopada 2026 do 6 stycznia 2027. Stary Rynek: od 21 listopada 2026 do 6 stycznia 2027. Kolejna edycja na Starym Rynku, według warunków konkursu Estrady Poznańskiej, ma trwać od 19 listopada 2027 do 6 stycznia 2028.",
         desc=["Świąteczne jarmarki w ścisłym centrum: stoiska z ozdobami, rękodziełem i jedzeniem, występy artystów i warsztaty dla dzieci. To jedyny jarmark, który miasto dopuszcza na Starym Rynku."],
-        link=("pik.poznan.pl", "https://pik.poznan.pl/jarmark-bozonarodzeniowy-betlejem-poznanskie/"),
+        link=("betlejempoznanskie.pl", "https://betlejempoznanskie.pl/"),
         sources=[("Betlejem Poznańskie (organizator): terminy 2026/27", "https://betlejempoznanskie.pl/"),
                  ("PIK Poznań: Jarmark Bożonarodzeniowy – Betlejem Poznańskie", "https://pik.poznan.pl/jarmark-bozonarodzeniowy-betlejem-poznanskie/"),
                  ("Estrada Poznańska: warunki konkursu na Betlejem 2026–2029 (terminy edycji)", "https://www.estrada.poznan.pl/content/uploads/2026/06/warunki-konkursu-Betlejem-2026-2029.doc"),
@@ -273,8 +273,9 @@ CALENDAR = [
         dates=("2026-12-10", "2026-12-13"), note="Termin i miejsce podaje regulamin cyklu na stronie organizatora.",
         desc=["Międzynarodowe zawody jeździeckie w skokach przez przeszkody, poznański etap cyklu Perlage CAVALIADA Tour 2026/2027 (pozostałe etapy to Warszawa, Łódź i Kraków). Organizatorem poznańskiego etapu jest MTP.",
               "Według propozycji zawodów w programie są m.in. konkursy rangi CSI3*-W i niższych klas oraz zawody dla najmłodszych jeźdźców. Wstęp jest biletowany, a szczegółowy program i ceny biletów sprawdź u organizatora."],
-        link=("cavaliada.pl", "https://cavaliada.pl/pl/"),
-        sources=[("CAVALIADA: regulamin Perlage CAVALIADA Tour 2026/2027", "https://cavaliada.pl/pl/kalendarz/o-cavaliada/regulamin/"),
+        link=("cavaliada.pl: program", "https://cavaliada.pl/pl/kalendarz/poznan/program/"),
+        sources=[("CAVALIADA: program zawodów w Poznaniu", "https://cavaliada.pl/pl/kalendarz/poznan/program/"),
+                 ("CAVALIADA: regulamin Perlage CAVALIADA Tour 2026/2027", "https://cavaliada.pl/pl/kalendarz/o-cavaliada/regulamin/"),
                  ("CAVALIADA: propozycje zawodów Poznań 2026", "https://cavaliada.pl/pl/zawodnicy/zgloszenia/poznan-2026/")],
     ),
     dict(
