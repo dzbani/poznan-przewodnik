@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "08.12.2026"
+CAL_CHECKED = "09.12.2026"
 
 CALENDAR = [
     dict(
@@ -329,11 +329,13 @@ CALENDAR = [
     dict(
         id="bieg-noworoczny", month=1, name="Poznański Bieg Noworoczny", place="Jezioro Rusałka",
         when="Co roku na początku stycznia",
-        dates=("2027-01-03", "2027-01-03"), note="Dystans (5 km czy także 10 km) wymaga potwierdzenia u organizatora; znamy go tylko z serwisu zapisów.",
-        desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka, który można przebiec lub przejść marszem, bez limitu czasu. Według serwisu zapisów limit wynosi 750 opłaconych uczestników, a zapisy trwają do 31 grudnia 2026 lub do wyczerpania miejsc.",
-              "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Strony samego organizatora nie udało się znaleźć, więc przed startem warto sprawdzić dystans, godzinę i opłaty w serwisie zapisów."],
-        link=("gotrail.run", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny"),
-        sources=[("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
+        dates=("2027-01-03", "2027-01-03"), note="Organizator podaje jedną godzinę startu, 10:00. Start 10 km o 11:00 podaje tylko serwis StrefaBiegu.",
+        desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka na dystansach 5 i 10 km, który można przebiec lub przejść marszem. Według organizatora (Biegi.Wlkp) start i meta są przy kompleksie sportowym na Golęcinie, a start jest o 10:00.",
+              "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Według serwisów zapisów limit wynosi 750 opłaconych uczestników, a zapisy trwają do 31 grudnia 2026 lub do wyczerpania miejsc. Opłaty i regulamin sprawdź u organizatora."],
+        link=("biegiwlkp.pl", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
+        sources=[("Biegi.Wlkp (organizator): Poznański Bieg Noworoczny 2027", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
+                 ("StrefaBiegu: biegi sylwestrowe i noworoczne 2026/2027", "https://strefabiegu.pl/biegi-sylwestrowe-i-noworoczne/"),
+                 ("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
     ),
     dict(
         id="koledowanie", month=12, name="XIX Poznańskie Kolędowanie", place="Kościoły i inne miejsca w Poznaniu",

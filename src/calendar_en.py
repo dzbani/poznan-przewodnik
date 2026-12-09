@@ -260,9 +260,9 @@ CAL_EN = {
         name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
         place="Lake Rusałka",
         when="Every year in early January",
-        note="The distance (5 km, or also 10 km) needs confirming with the organiser; we know it only from a registration service.",
-        desc=["A cross-country run on the paths around Lake Rusałka that can be run or walked, with no time limit. According to the registration service the limit is 750 paid participants, and registration is open until 31 December 2026 or until places run out.",
-              "The run is part of the Poznań Running Triad 2027. We could not find the organiser's own website, so check the distance, start time and fees in the registration service before the start."],
+        note="The organiser gives a single start time, 10:00. The 11:00 start of the 10 km is given only by the StrefaBiegu website.",
+        desc=["A cross-country run on the paths around Lake Rusałka over 5 and 10 km that can be run or walked. According to the organiser (Biegi.Wlkp) the start and finish are at the sports complex in Golęcin, and the start is at 10:00.",
+              "The run is part of the Poznań Running Triad 2027. According to the registration services the limit is 750 paid participants, and registration is open until 31 December 2026 or until places run out. Check the fees and the rules with the organiser."],
     ),
     "koledowanie": dict(
         name="XIX Poznań Carolling (Poznańskie Kolędowanie)",
