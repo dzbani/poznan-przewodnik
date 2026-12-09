@@ -50,6 +50,16 @@ PL = dict(
          ("Lodowisko Malta", "atrakcje/lodowisko-malta.html")],
     sources_label="Źródła informacji",
     card_link="Godziny, dojazd i opis miejsca",
+    faq=[
+        ("Do kiedy trwa jarmark świąteczny w Poznaniu w 2026 roku?",
+         "Betlejem Poznańskie trwa na Placu Wolności od 20 listopada 2026 do 6 stycznia 2027, a na Starym Rynku od 21 listopada 2026 do 6 stycznia 2027. Jarmark Świąteczny na Targach trwa od 14 listopada do 20 grudnia 2026."),
+        ("Czy wstęp na jarmarki w Poznaniu jest płatny?",
+         "Strony organizatorów nie podają biletu wstępu na teren jarmarków. Płatne są poszczególne atrakcje, np. karuzele i koło widokowe."),
+        ("W jakich godzinach działa Jarmark Świąteczny na Targach?",
+         "We wtorki, środy i czwartki od 15:00 do 21:00, w piątki i soboty od 11:00 do 22:00, w niedziele od 11:00 do 21:00. W poniedziałki jarmark jest nieczynny."),
+        ("Gdzie jest Jarmark Świąteczny na Targach?",
+         "Na terenie Międzynarodowych Targów Poznańskich przy ul. Głogowskiej 10, kilka minut pieszo od dworca Poznań Główny. Obok jest parking PWK na 650 miejsc."),
+    ],
 )
 
 SOURCES = [
@@ -106,4 +116,14 @@ EN = dict(
          ("Malta Ice Rink", "attractions/lodowisko-malta.html")],
     sources_label="Sources (in Polish)",
     card_link="Hours, directions and description",
+    faq=[
+        ("When do the Christmas markets in Poznań run in 2026?",
+         "Betlejem Poznańskie runs on Plac Wolności from 20 November 2026 to 6 January 2027 and on the Old Market Square from 21 November 2026 to 6 January 2027. The Christmas Market at the Poznań International Fair runs from 14 November to 20 December 2026."),
+        ("Is there an entrance fee for the Christmas markets in Poznań?",
+         "The organisers' websites do not mention an entrance ticket to the market grounds. Individual attractions, such as the carousels and the observation wheel, are paid."),
+        ("What are the opening hours of the Christmas Market at the fairgrounds?",
+         "Tuesday to Thursday 15:00–21:00, Friday and Saturday 11:00–22:00, Sunday 11:00–21:00. The market is closed on Mondays."),
+        ("Where is the Christmas Market at the Poznań International Fair?",
+         "On the grounds of the Poznań International Fair at ul. Głogowska 10, a few minutes' walk from Poznań Główny station. The PWK car park with 650 spaces is next to it."),
+    ],
 )

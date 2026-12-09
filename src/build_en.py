@@ -481,6 +481,7 @@ def cal_event_en(e):
 
 
 def build_calendar_en():
+    from build import events_jsonld
     months, toc = [], []
     for m in range(1, 13):
         evs = sorted((e for e in CALENDAR if e["month"] == m), key=lambda e: e["dates"][0] if e["dates"] else "9")
@@ -505,7 +506,7 @@ def build_calendar_en():
 """
     return page_en("Events in Poznań: festivals, fairs and holidays by month", body, prefix="../",
                    alt="kalendarz.html", active="calendar",
-                   desc="Annual events in Poznań: Malta Festival, Ethno Port, Museums' Night, the St Martin Street Name Day, Christmas fairs, the marathon and more. Dates and venues.")
+                   desc="Annual events in Poznań: Malta Festival, Ethno Port, Museums' Night, the St Martin Street Name Day, Christmas fairs, the marathon and more. Dates and venues.", head=events_jsonld("en"))
 
 
 def venue_card_en(v):
@@ -699,11 +700,11 @@ def build_viewpoints_en():
 
 
 def build_markets_en():
-    from build import markets_body
+    from build import markets_body, faq_jsonld
     import data_markets
     D = data_markets.EN
     body = markets_body(D, en_date(data_markets.MARKETS_CHECKED), lambda s: f"attractions/{s}.html", "Christmas season")
-    return page_en(D["title"], body, prefix="../", alt="jarmark-swiateczny.html", active="calendar", desc=D["desc"])
+    return page_en(D["title"], body, prefix="../", alt="jarmark-swiateczny.html", active="calendar", desc=D["desc"], head=faq_jsonld(D["faq"]))
 
 
 def build_about_en():

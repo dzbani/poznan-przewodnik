@@ -170,6 +170,7 @@
 (function () {
   var d = new Date();
   var today = d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  document.querySelectorAll('[data-season-end]').forEach(function (b) { if (b.dataset.seasonEnd < today) b.hidden = true; });
   document.querySelectorAll('.cal-event[data-end]').forEach(function (ev) {
     if (ev.dataset.end >= today) return;
     ev.classList.add('is-past');

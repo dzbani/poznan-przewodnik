@@ -573,3 +573,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.2; text
 .consent-btns { width: 100%; gap: 8px; flex-wrap: nowrap; }
 .btn-consent { flex: 1; min-width: 0; padding: 8px 12px; font-size: 0.88rem; }
 @media (max-width: 600px) { .consent { left: 50%; bottom: 8px; width: calc(100% - 16px); } }
+.season-banner { margin-top: 20px; padding: 14px 20px; background: #FFF6DB; border: 1px solid #E8D48C; border-radius: var(--radius, 10px); }
+.season-banner p { margin: 0; font-size: 0.95rem; color: var(--text); }
+.season-banner a { font-weight: 600; white-space: nowrap; }
+.season-banner[hidden] { display: none; }

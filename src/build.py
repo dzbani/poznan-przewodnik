@@ -374,6 +374,54 @@ def build_attractions():
     return page("Atrakcje – Odkrywaj Poznań", listing, desc="Wszystkie atrakcje Poznania w kategoriach: zabytki, muzea, kościoły, parki, pomniki, rozrywka i wycieczki za miasto. Wyszukiwarka i filtry.", active="atrakcje")
 
 
+
+def ld_blocks(*objs):
+    """Bloki JSON-LD do <head>. „</” w JSON zamknęłoby znacznik script."""
+    return "".join('<script type="application/ld+json">\n'
+                   + json.dumps(o, ensure_ascii=False, indent=1).replace("</", "<\\/") + "\n</script>\n"
+                   for o in objs)
+
+
+def index_jsonld():
+    website = {"@context": "https://schema.org", "@type": "WebSite", "name": "Odkrywaj Poznań",
+               "url": SITE_URL, "inLanguage": "pl",
+               "potentialAction": {"@type": "SearchAction",
+                                   "target": {"@type": "EntryPoint", "urlTemplate": f"{SITE_URL}atrakcje?q={{search_term_string}}"},
+                                   "query-input": "required name=search_term_string"}}
+    top = {"@context": "https://schema.org", "@type": "ItemList", "name": "10 miejsc, od których warto zacząć w Poznaniu",
+           "itemListOrder": "https://schema.org/ItemListOrderAscending", "numberOfItems": len(TOP10),
+           "itemListElement": [{"@type": "ListItem", "position": i, "name": BY_SLUG[sl]["name"],
+                                "url": f"{SITE_URL}atrakcje/{sl}"} for i, sl in enumerate(TOP10, 1)]}
+    return ld_blocks(website, top)
+
+
+def events_jsonld(lang="pl"):
+    """Event dla wydarzeń z datą (kalendarz PL i EN)."""
+    items = []
+    today = datetime.date.today().isoformat()
+    for e in sorted((e for e in CALENDAR if e["dates"] and e["dates"][1] >= today), key=lambda e: e["dates"][0]):
+        if lang == "en":
+            from calendar_en import CAL_EN
+            t = CAL_EN[e["id"]]
+            name, desc, url = t["name"], t["desc"][0], f"{SITE_URL}en/calendar#{e['id']}"
+        else:
+            name, desc, url = e["name"], e["desc"][0], f"{SITE_URL}kalendarz#{e['id']}"
+        items.append({"@context": "https://schema.org", "@type": "Event", "name": name, "description": desc,
+                      "startDate": e["dates"][0], "endDate": e["dates"][1], "url": url,
+                      "eventStatus": "https://schema.org/EventScheduled",
+                      "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                      "inLanguage": lang,
+                      "location": {"@type": "Place", "name": e["place"],
+                                   "address": {"@type": "PostalAddress", "addressLocality": "Poznań", "addressCountry": "PL"}}})
+    return ld_blocks(*items)
+
+
+def faq_jsonld(faq):
+    return ld_blocks({"@context": "https://schema.org", "@type": "FAQPage",
+                      "mainEntity": [{"@type": "Question", "name": q,
+                                      "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]})
+
+
 def build_index():
     HERO_SRCSET = srcset_attr("hero-rynek", "", (800, 1280, 1920))
     tiles = []
@@ -406,13 +454,18 @@ def build_index():
         for a in closed)
     plans = "".join(f'<li><a href="plany.html#{pid}"><h3>{escape(t)}</h3><p>{escape(who)}</p></a></li>'
                     for pid, t, who, *_ in PLANS)
+    season_end = "2027-01-06"
+    season_banner = (f'''<section class="wrap season-banner" data-season-end="{season_end}" aria-label="Sezon świąteczny">
+  <p><strong>Jarmarki świąteczne w Poznaniu:</strong> Betlejem Poznańskie na Placu Wolności i Starym Rynku do 6 stycznia, jarmark na Targach do 20 grudnia.
+  <a href="jarmark-swiateczny.html">Terminy, godziny i program {icon('arrow')}</a></p>
+</section>''' if datetime.date.today().isoformat() <= season_end else "")
     body = f"""
 <section class="hero hero-full">
   <img class="hero-bg" src="img/hero-rynek.jpg" srcset="{HERO_SRCSET}" sizes="100vw" width="2000" height="1500" alt="Kolorowe kamienice przy Starym Rynku w Poznaniu" fetchpriority="high">
   <div class="wrap hero-in">
   <div class="hero-text">
     <p class="kicker">Przewodnik dla odwiedzających</p>
-    <h1>Poznań na pierwszy raz</h1>
+    <h1>Atrakcje Poznania na pierwszy raz</h1>
     <p class="lead">{count_attractions(len(ATTRACTIONS))} w {CAT_WORDS.get(len(CATEGORIES), len(CATEGORIES))} kategoriach, z godzinami otwarcia, cenami biletów i dojazdem. Do tego gotowe plany zwiedzania i wszystko, co trzeba wiedzieć przed przyjazdem.</p>
     <form class="search hero-search" role="search" action="atrakcje.html" method="get">
       <label for="q-hero" class="sr">Szukaj atrakcji</label>
@@ -435,6 +488,7 @@ def build_index():
   <div class="fact"><p class="fact-k">18 zł</p><p>Bilet 24-godzinny na tramwaje i autobusy w strefie A. Kupisz go kartą w pojeździe. <a href="informacje.html#komunikacja">Ceny biletów</a></p></div>
 </section>
 
+{season_banner}
 <section id="top10" class="wrap section">
   <div class="section-head">
     <p class="kicker">Pierwszy raz w Poznaniu?</p>
@@ -495,7 +549,7 @@ def build_index():
 </section>
 """
     preload = f'<link rel="preload" as="image" imagesrcset="{HERO_SRCSET}" imagesizes="100vw" fetchpriority="high">\n'
-    return page("Odkrywaj Poznań – przewodnik dla odwiedzających", body, desc="Przewodnik dla turystów: atrakcje Poznania w kategoriach, plany zwiedzania, godziny otwarcia, ceny biletów i informacje praktyczne.", head=preload)
+    return page("Atrakcje Poznania: co zobaczyć, godziny i ceny – Odkrywaj Poznań", body, desc="Atrakcje Poznania w ośmiu kategoriach: zabytki, muzea, parki i wycieczki. Godziny otwarcia, ceny biletów, plany zwiedzania i informacje praktyczne.", head=preload + index_jsonld())
 
 
 def kv_rows(rows):
@@ -1074,7 +1128,7 @@ def build_calendar():
   <p class="muted small">Terminy sprawdzono {CAL_CHECKED} na stronach organizatorów. Przed przyjazdem potwierdź je u organizatora. Bieżący program kulturalny miasta: <a href="https://kultura.poznan.pl/" target="_blank" rel="noopener">kultura.poznan.pl</a>. Stałe sceny: <a href="teatry.html">teatry i koncerty</a>.</p>
 </div>
 """
-    return page("Kalendarz wydarzeń – Odkrywaj Poznań", body, desc="Coroczne wydarzenia w Poznaniu: Malta Festival, Ethno Port, Noc Muzeów, Imieniny Ulicy Święty Marcin, jarmarki świąteczne, maraton i inne. Terminy i miejsca.", active="kalendarz")
+    return page("Kalendarz wydarzeń – Odkrywaj Poznań", body, desc="Coroczne wydarzenia w Poznaniu: Malta Festival, Ethno Port, Noc Muzeów, Imieniny Ulicy Święty Marcin, jarmarki świąteczne, maraton i inne. Terminy i miejsca.", active="kalendarz", head=events_jsonld("pl"))
 
 
 def build_about():
@@ -1509,7 +1563,7 @@ def markets_body(D, checked, card_href, kicker):
 def build_markets():
     D = data_markets.PL
     body = markets_body(D, data_markets.MARKETS_CHECKED, lambda s: f"atrakcje/{s}.html", "Sezon świąteczny")
-    return page(D["title"], body, desc=D["desc"], active="kalendarz")
+    return page(D["title"], body, desc=D["desc"], active="kalendarz", head=faq_jsonld(D["faq"]))
 
 
 def build_privacy():
