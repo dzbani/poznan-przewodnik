@@ -280,6 +280,28 @@ CAL_EN = {
         desc=["The biggest street nativity play in Poznań, held on the Solemnity of the Epiphany. According to the organiser, people gather on the Old Market Square at 12:00, the procession sets off at 12:30, and at 14:00 at Poznań Cathedral there is the Adoration of the Three Kings, carol singing and celebration.",
               "No registration is needed, just put on a crown. Mass in the Fara Church is at 11:00 and in the Cathedral at about 14:00. In 2027 the collection supports the Elizabethan Aid Centre for the Poor in Poznań."],
     ),
+    "silent-disco": dict(
+        name="Silent Disco on the Old Market Square ice rink",
+        place="Ice rink on Stary Rynek (Old Market Square)",
+        when="In December, on Thursdays during the Christmas market",
+        note="In the 2026 programme: Thursdays 10 and 17 December, 17:00–21:00.",
+        desc=["A headphone disco on ice: everyone listens through wireless headphones and picks their own music channel.",
+              "According to the organiser, Silent Disco also takes place on Wednesdays (19:00–21:00) at the Christmas Fair on the Poznań International Fair grounds."],
+    ),
+    "konkurs-koled": dict(
+        name="Poznań Carol Competition",
+        place="Plac Wolności",
+        when="In December, during the Christmas market",
+        note="In 2026 on Monday 21 December, 14:00–21:00.",
+        desc=["A Christmas carol competition on the programme of the Betlejem Poznańskie market on Plac Wolności. Check the entry rules with the organiser."],
+    ),
+    "noworoczne-fire-show": dict(
+        name="New Year's Fire Show on the Old Market Square",
+        place="Stary Rynek (Old Market Square)",
+        when="In early January, during the Christmas market",
+        note="In 2027 on Friday 1 January at 19:00.",
+        desc=["A fire show on New Year's Day on the programme of the Betlejem Poznańskie market on Stary Rynek."],
+    ),
     "wosp-final": dict(
         name="35th Finale of the Great Orchestra of Christmas Charity",
         place="Poznań (the programme of the Poznań finale is not yet confirmed)",
