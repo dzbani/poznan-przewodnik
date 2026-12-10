@@ -8,7 +8,7 @@ POSIR = "https://posir.poznan.pl/"
 GAPS4 = [
     dict(
         slug="lodowisko-malta", cat="rodzina", name="Lodowisko Malta",
-        img="lodowisko-malta", img_alt="Łyżwiarze na lodzie w namiocie Lodowiska Malta (zdjęcie z 2016 roku)",
+        img="lodowisko-malta", img_alt="Pusta tafla lodu w namiocie Lodowiska Malta, oświetlona kolorowymi światłami i lampkami",
         short="Sezonowe lodowisko w namiocie przy Torze Regatowym Malta. Sezon 2026/27 ruszył 10 października.",
         badge="Sezonowo, płatne",
         status=None,
@@ -24,7 +24,6 @@ GAPS4 = [
                 "Lód jest czyszczony trzy razy dziennie, po 30 minut: o 12:30, 15:30 i 18:30. W tym czasie nie można jeździć, więc w dni powszednie bilet „po 15:30” działa od 16:00.",
                 "Rodziny z poznańską Kartą Dużej Rodziny płacą 75% ceny biletu. Posiadacze karty OK Poznań mogą wejść za 1 zł w ramach rocznej puli wejść na obiekty POSiR. Karty MultiSport i FitProfit dają wejście na lód bez opłaty. Zniżkę lub wejście dają też m.in. Poznańska Karta Turystyczna, Poznańska Złota Karta i Medicover Sport (zasady zależą od karty). Żadna z kart nie obejmuje wypożyczalni. Honorowi Dawcy Krwi i dawcy przeszczepu mają 20% rabatu na bilet. Zniżek nie można łączyć.",
                 "Drugie lodowisko sezonowe POSiR działa w Hali Sportowej Wilda (ul. o. Mariana Żelazka 1a), codziennie 7:00–21:45, według komunikatu POSiR z tymi samymi cenami biletów.",
-                "Zdjęcie na tej stronie pochodzi z 2016 roku, a lodowisko stoi w namiocie, więc dziś może wyglądać nieco inaczej.",
             ]),
         ],
         address="przy starcie Toru Regatowego Malta, ul. Jana Pawła II (od ul. Baraniaka), Poznań",

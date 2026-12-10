@@ -5,7 +5,7 @@ Etykiety see_also bez dopisku „(in Polish)”: build_en dodaje go sam, gdy cel
 EN_BATCH14 = {
     "lodowisko-malta": dict(
         name="Malta Ice Rink",
-        img_alt="Skaters on the ice inside the tent of the Malta Ice Rink (photo from 2016)",
+        img_alt="The empty ice inside the tent of the Malta Ice Rink, lit by coloured lights and fairy lights",
         short="A seasonal ice rink in a tent by the Malta Regatta Course. The 2026/27 season opened on 10 October.",
         badge="Seasonal, paid",
         status=None,
@@ -21,7 +21,6 @@ EN_BATCH14 = {
                 "The ice is cleaned three times a day, for 30 minutes each: at 12:30, 15:30 and 18:30. You cannot skate during that time, so on weekdays the “after 15:30” ticket applies from 16:00.",
                 "Families with the Poznań Large Family Card pay 75% of the ticket price. Holders of the OK Poznań card can enter for PLN 1 within an annual quota of entries to POSiR facilities. MultiSport and FitProfit cards give free entry to the ice. The Poznań Tourist Card, the Poznań Golden Card and Medicover Sport, among others, give a discount or entry (the rules depend on the card). No card covers the skate hire. Honorary blood donors and organ-transplant donors get 20% off the ticket. Discounts cannot be combined.",
                 "POSiR's other seasonal rink is in the Wilda Sports Hall (ul. o. Mariana Żelazka 1a), open daily 7:00–21:45, with the same ticket prices according to the POSiR announcement.",
-                "The photograph on this page dates from 2016 and the rink stands in a tent, so it may look slightly different today.",
             ]),
         ],
         hours=[("Sunday–Thursday", "8:00–22:00"), ("Friday–Saturday", "8:00–23:00"),

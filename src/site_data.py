@@ -1584,3 +1584,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("plac-wolnosci", "stary-rynek"):
         _a["checked"] = "07.12.2026"
+
+# Lodowisko Malta: nowe zdjęcie (Andrzej Olszanowski, za zgodą autora), 10.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "lodowisko-malta":
+        _a["checked"] = "10.12.2026"
