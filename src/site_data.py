@@ -229,14 +229,13 @@ ATTRACTIONS = [
                 "Audioprzewodnik (urządzenie albo aplikacja w telefonie z trzydniowym dostępem) ma trasy: podstawową (po polsku, angielsku i ukraińsku), dla dzieci (7–14 lat), bez barier (po polsku, windą zamiast schodów) oraz z lektorem polskiego języka migowego (tylko w aplikacji). Urządzenia wydaje Informacja CK Zamek do 18:00 (zwrot do 19:00), a zamiast urządzenia można użyć kodu dostępu w aplikacji.",
             ]),
             ("Warto wiedzieć", [
-                "Od 5 września do 6 grudnia 2026 trwa wystawa „Świat jak zielnik. Natura w sztuce od XVII do XXI wieku”. W tym czasie CK Zamek poleca bilet łączony na wystawę i historyczną część zamku: normalny 40 zł z audioprzewodnikiem lub 35 zł z mapką, ulgowy 35 zł lub 30 zł.",
                 "Cena ulgowa obowiązuje także posiadaczy karty OK Poznań. Bilety kupisz w kasie, w biletomacie w Holu Wielkim albo online na bilety24.pl.",
                 "Strona zwiedzania i kontakt podają zamknięcie o 19:00 (sprzedaż biletów do 18:00), a niektóre inne podstrony CK Zamek 20:00, więc godzinę zamknięcia potwierdź w Informacji.",
             ]),
         ],
         address="ul. Święty Marcin 80/82, 61-809 Poznań",
         hours=[("Zwiedzanie", "codziennie 12:00–19:00"), ("Sprzedaż biletów", "do 18:00"), ("Audioprzewodniki", "wydawane do 18:00, zwrot do 19:00")],
-        tickets=[("Zwiedzanie zamku", "10 zł, ulgowy 7 zł"), ("Audioprzewodnik", "20 zł, ulgowy 15 zł"), ("Bilet łączony z wystawą (5.09–6.12.2026)", "40 zł z audioprzewodnikiem, 35 zł z mapką; ulgowy 35 zł i 30 zł")],
+        tickets=[("Zwiedzanie zamku", "10 zł, ulgowy 7 zł"), ("Audioprzewodnik", "20 zł, ulgowy 15 zł")],
         phone="+48 61 646 52 72", www=("ckzamek.pl", "https://ckzamek.pl/podstrony/6071-zwiedzanie-zamku/"),
         credit="zamek-cesarski",
         sources=[("CK Zamek: zwiedzanie i audioprzewodniki", "https://ckzamek.pl/podstrony/6071-zwiedzanie-zamku/"),
@@ -1589,3 +1588,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "lodowisko-malta":
         _a["checked"] = "10.12.2026"
+
+# Zamek Cesarski: usunięta zakończona wystawa i bilet łączony; godziny i ceny porównane ze stroną CK Zamek 11.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "zamek-cesarski":
+        _a["checked"] = "11.12.2026"

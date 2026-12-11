@@ -113,14 +113,12 @@ EN_BATCH2 = {
                 "The audio guide (a device or a phone app with three days' access) has these routes: a basic one (in Polish, English and Ukrainian), one for children (aged 7–14), a barrier-free one (in Polish, by lift instead of stairs) and one with a Polish Sign Language interpreter (in the app only). Devices are issued by the CK Zamek information desk until 18:00 (to be returned by 19:00), and instead of a device you can use an access code in the app.",
             ]),
             ("Good to know", [
-                "From 5 September to 6 December 2026 the exhibition “The World as a Herbarium. Nature in Art from the 17th to the 21st Century” is on. During this time CK Zamek recommends a combined ticket for the exhibition and the historic part of the castle: standard PLN 40 with an audio guide or PLN 35 with a map, reduced PLN 35 or PLN 30.",
                 "The reduced price also applies to holders of the OK Poznań card. You can buy tickets at the ticket office, at the ticket machine in the Great Hall or online at bilety24.pl.",
                 "The visiting page and the contact page give closing time as 19:00 (ticket sales until 18:00), while some other CK Zamek subpages say 20:00, so confirm the closing time with the information desk.",
             ]),
         ],
         hours=[("Sightseeing", "daily 12:00–19:00"), ("Ticket sales", "until 18:00"), ("Audio guides", "issued until 18:00, to be returned by 19:00")],
-        tickets=[("Castle visit", "PLN 10, reduced PLN 7"), ("Audio guide", "PLN 20, reduced PLN 15"),
-                 ("Combined ticket with the exhibition (5 Sep–6 Dec 2026)", "PLN 40 with an audio guide, PLN 35 with a map; reduced PLN 35 and PLN 30")],
+        tickets=[("Castle visit", "PLN 10, reduced PLN 7"), ("Audio guide", "PLN 20, reduced PLN 15")],
     ),
     "stary-browar": dict(
         name="Stary Browar (Old Brewery)",
