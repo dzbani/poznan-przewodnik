@@ -205,8 +205,9 @@ CAL_EN = {
         name="Anniversary of the outbreak of the Greater Poland Uprising",
         place="Centre of Poznań",
         when="Every year on 26 and 27 December",
-        note="The detailed programme for 2026 has not been announced yet.",
-        desc=["27 December is the National Day of the Victorious Greater Poland Uprising. In 2025 the programme was as follows: on 26 December at 15:30 a re-enactment of the arrival of Ignacy Paderewski at the PKP Summer Station, and on 27 December a Mass in the Fara (15:00) and the main ceremony at 16:40, when the alarm sirens are sounded and church bells ring."],
+        note="In 2026 the Uprising Sing-Along (Śpiewanki Powstańcze) is on 27 December at 19:00 on Plac Kolegiacki, with free admission. The rest of the programme has not been announced yet.",
+        desc=["27 December is the National Day of the Victorious Greater Poland Uprising. In 2025 the programme was as follows: on 26 December at 15:30 a re-enactment of the arrival of Ignacy Paderewski at the PKP Summer Station, and on 27 December a Mass in the Fara (15:00) and the main ceremony at 16:40, when the alarm sirens are sounded and church bells ring.",
+              "For 2026, Estrada Poznańska has announced the Uprising Sing-Along (Śpiewanki Powstańcze) on 27 December at 19:00 on Plac Kolegiacki: a concert where the audience sings songs of the Greater Poland Uprising together, free and open to everyone."],
     ),
     "cavaliada": dict(
         name="Perlage CAVALIADA Tour Poznań",

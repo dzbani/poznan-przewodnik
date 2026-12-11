@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "09.12.2026"
+CAL_CHECKED = "11.12.2026"
 
 CALENDAR = [
     dict(
@@ -261,10 +261,12 @@ CALENDAR = [
     dict(
         id="rocznica-powstania", month=12, name="Rocznica wybuchu Powstania Wielkopolskiego", place="Centrum Poznania",
         when="Co roku 26 i 27 grudnia",
-        dates=("2026-12-26", "2026-12-27"), note="Szczegółowy program na 2026 rok nie jest jeszcze ogłoszony.",
-        desc=["27 grudnia to Narodowy Dzień Zwycięskiego Powstania Wielkopolskiego. W 2025 roku program wyglądał tak: 26 grudnia o 15:30 inscenizacja przyjazdu Ignacego Paderewskiego na Dworzec Letni PKP, a 27 grudnia msza w Farze (15:00) i główne uroczystości o 16:40, kiedy uruchamiane są syreny alarmowe i biją dzwony w kościołach."],
+        dates=("2026-12-26", "2026-12-27"), note="W 2026 roku Śpiewanki Powstańcze są 27 grudnia o 19:00 na placu Kolegiackim, wstęp bezpłatny. Reszta programu nie jest jeszcze ogłoszona.",
+        desc=["27 grudnia to Narodowy Dzień Zwycięskiego Powstania Wielkopolskiego. W 2025 roku program wyglądał tak: 26 grudnia o 15:30 inscenizacja przyjazdu Ignacego Paderewskiego na Dworzec Letni PKP, a 27 grudnia msza w Farze (15:00) i główne uroczystości o 16:40, kiedy uruchamiane są syreny alarmowe i biją dzwony w kościołach.",
+              "W 2026 roku Estrada Poznańska zapowiada na 27 grudnia o 19:00 na placu Kolegiackim Śpiewanki Powstańcze: koncert ze wspólnym śpiewaniem pieśni Powstania Wielkopolskiego, bezpłatny i otwarty dla wszystkich."],
         link=("poznan.pl", "https://www.poznan.pl/mim/info/news/107-rocznica-powstania-wielkopolskiego-w-poznaniu-bedzie-sie-dzialo,269074.html"),
-        sources=[("poznan.pl: 107. rocznica Powstania Wielkopolskiego", "https://www.poznan.pl/mim/info/news/107-rocznica-powstania-wielkopolskiego-w-poznaniu-bedzie-sie-dzialo,269074.html")],
+        sources=[("poznan.pl: 107. rocznica Powstania Wielkopolskiego", "https://www.poznan.pl/mim/info/news/107-rocznica-powstania-wielkopolskiego-w-poznaniu-bedzie-sie-dzialo,269074.html"),
+                 ("Estrada Poznańska: Śpiewanki Powstańcze 2026", "https://www.estrada.poznan.pl/event/spiewanki-powstancze-2026/")],
     ),
     # ─── Uzupełnienia 23.11.2026 ───
     dict(
