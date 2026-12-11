@@ -826,7 +826,7 @@ MORE = [
                 "Wystawy stałe „Pokolenie 966”, „Zabytki Ostrowa Tumskiego” i „Przekrój (P)poznania” oraz wystawy czasowe.",
             ]),
             ("Warto wiedzieć", [
-                "Dojazd (według rozkładu ZTM z 10.10.2026): przystanek Katedra obsługują autobusy 167, 213, 223 i 911 oraz linia T7, a tramwaje 5, 6, 7 i 8 zatrzymują się na Rondzie Śródka. Strona rezerwatu podaje starsze numery linii, które nie zgadzają się z obecnym rozkładem.",
+                "Dojazd (według rozkładu ZTM z 11.12.2026): przystanek Katedra obsługują autobusy 167, 213, 223 i 911 oraz linia T7, a tramwaje 5, 6, 7 i 8 zatrzymują się na Rondzie Śródka. Strona rezerwatu podaje starsze numery linii, które nie zgadzają się z obecnym rozkładem.",
                 "Obiekt jest przystosowany dla osób z niepełnosprawnościami.",
                 "Jest bilet na trzy miejsca na Ostrowie Tumskim (Brama Poznania, Genius Loci i Akademia Lubrańskiego): normalny 49 zł, ulgowy 36 zł, rodzinny 109 zł. Kupuje się go w Bramie Poznania.",
                 "Oprowadzanie po polsku (75 zł) i po angielsku (100 zł) dla grup do 25 osób. Bilety wstępu kupuje się osobno.",
@@ -1293,12 +1293,12 @@ for _a in ATTRACTIONS:
     if _a["slug"] == "zamek-cesarski":
         _a["checked"] = "10.10.2026"
 
-# Numery linii ZTM sprawdzone 10.10.2026 w oficjalnym pliku rozkładów (GTFS ważny 10–31.10.2026).
+# Numery linii ZTM sprawdzone 11.12.2026 w oficjalnym pliku rozkładów (GTFS ważny 10–20.12.2026).
 _ZTM_SLUGS = ("genius-loci", "fort-vii", "szachty", "legi-debinskie", "park-chopina",
-              "park-mickiewicza", "muzeum-armii-poznan", "muzeum-uzbrojenia", "park-marcinkowskiego")
+              "park-mickiewicza", "muzeum-armii-poznan", "muzeum-uzbrojenia", "park-marcinkowskiego", "teatr-wielki", "muzeum-historii-ubioru")
 for _a in ATTRACTIONS:
     if _a["slug"] in _ZTM_SLUGS:
-        _a["sources"] = list(_a["sources"]) + [("ZTM Poznań: rozkłady jazdy (plik GTFS ważny 10–31.10.2026)", "https://www.ztm.poznan.pl/")]
+        _a["sources"] = list(_a["sources"]) + [("ZTM Poznań: rozkłady jazdy (plik GTFS ważny 10–20.12.2026)", "https://www.ztm.poznan.pl/")]
 
 # Sezonowość sprawdzona 10.10.2026 w komunikatach MPK (koniec sezonu Maltanki i linii turystycznych), na maltaski.pl i na stronie katedry.
 for _a in ATTRACTIONS:
@@ -1592,4 +1592,9 @@ for _a in ATTRACTIONS:
 # Zamek Cesarski: usunięta zakończona wystawa i bilet łączony; godziny i ceny porównane ze stroną CK Zamek 11.12.2026.
 for _a in ATTRACTIONS:
     if _a["slug"] == "zamek-cesarski":
+        _a["checked"] = "11.12.2026"
+
+# Numery linii porównane z rozkładem ZTM (GTFS 10–20.12.2026); linie 2 i 19 zawieszone, 11.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] in _ZTM_SLUGS:
         _a["checked"] = "11.12.2026"

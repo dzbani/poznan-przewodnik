@@ -121,7 +121,7 @@ THEATRE_ATTR = [
                 "Rezerwacje dotyczą wyłącznie grup zorganizowanych i prowadzi je Biuro Obsługi Widzów (pon–pt 8:00–16:00, tel. +48 61 85 20 825 lub +48 61 65 90 280, bow@opera.poznan.pl).",
             ]),
             ("Dojazd", [
-                "Najbliższe przystanki wg strony teatru: Fredry (tramwaje 3, 7, 8, 11, 16, 19, 202), Zamek (autobusy 163, 168, 169, 171, 212, 222) i Most Teatralny (tramwaje 7, 10, 11, 15, 16, 19, 202). Przed spektaklem można wejść do Tośka Cantine od strony ulicy Wieniawskiego (tel. +48 61 852 00 70).",
+                "Najbliższe przystanki wymienione na stronie teatru to Fredry, Zamek i Most Teatralny. Według rozkładu ZTM z 11.12.2026 w dzień zatrzymują się tam: Fredry (tramwaje 3, 4, 8, 9 i 16), Zamek (autobusy 163, 168, 169 i 171) i Most Teatralny (tramwaje 3, 4, 8, 9, 10, 11, 12, 14, 15, 16 i 18). Przed spektaklem można wejść do Tośka Cantine od strony ulicy Wieniawskiego (tel. +48 61 852 00 70).",
             ]),
         ],
         address="ul. Fredry 9, 61-701 Poznań",

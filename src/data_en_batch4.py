@@ -191,7 +191,7 @@ EN_BATCH4 = {
             ]),
             ("Good to know", [
                 "The park lies opposite the Imperial Castle, so it is easy to combine with a tour of the Imperial Quarter.",
-                "Trams 2, 3, 4, 5, 8, 9, 13, 15, 16, 17 and 19 run to the stop Zamek (according to the ZTM timetable of 10 October 2026).",
+                "Trams 3, 5, 13, 15, 17 and 24 run to the stop Zamek (according to the ZTM timetable of 11 December 2026).",
             ]),
         ],
         hours=[("Park", "open to everyone")],

@@ -56,7 +56,7 @@ EN_BATCH5 = {
             ("Good to know", [
                 "There is a playground by the tower.",
                 "By Edy's Pond you can use a campfire place free of charge after registering by email with the Municipal Greenery Authority.",
-                "Getting there by bus to the stops Kowalewicka n/ż (lines 180, 610 and 702) or Glinianki n/ż (180, 250, 610, 616, 702, 703, 704 and 707), according to the ZTM timetable of 10 October 2026. Car parks are on ul. Mieleszyńska and ul. Witaszka.",
+                "Getting there by bus to the stops Kowalewicka n/ż (lines 180, 610 and 702) or Glinianki n/ż (180, 250, 610, 616, 702, 703, 704 and 707), according to the ZTM timetable of 11 December 2026. Car parks are on ul. Mieleszyńska and ul. Witaszka.",
             ]),
         ],
         hours=[("Grounds and tower", "open to everyone")],

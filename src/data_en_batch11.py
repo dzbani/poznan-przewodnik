@@ -116,7 +116,7 @@ EN_BATCH11 = {
                 "Old trees, among them a small-leaved lime with a girth of about 3 metres, a sycamore, an oak and a plane tree.",
             ]),
             ("Good to know", [
-                "Getting there by tram (according to the ZTM timetable of 10 October 2026): 3, 4, 5, 8, 13, 15, 16 and 17 to the stop Wrocławska, or 2, 9 and 19 to the stop Pl. Wiosny Ludów.",
+                "Getting there by tram (according to the ZTM timetable of 11 December 2026): 3, 4, 5, 8, 13, 15 and 16 to the stop Wrocławska, or 9 and 92 to the stop Pl. Wiosny Ludów.",
             ]),
         ],
         address="ul. Podgórna, 61-829 Poznań",

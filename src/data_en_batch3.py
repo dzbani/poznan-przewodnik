@@ -326,7 +326,7 @@ EN_BATCH3 = {
                 "Reservations are for organised groups only and are handled by the Audience Service Office (Mon–Fri 8:00–16:00, tel. +48 61 85 20 825 or +48 61 65 90 280, bow@opera.poznan.pl).",
             ]),
             ("Getting there", [
-                "The nearest stops according to the theatre’s website: Fredry (trams 3, 7, 8, 11, 16, 19, 202), Zamek (buses 163, 168, 169, 171, 212, 222) and Most Teatralny (trams 7, 10, 11, 15, 16, 19, 202). Before a performance you can visit the Tośka Cantine, entered from the ul. Wieniawskiego side (tel. +48 61 852 00 70).",
+                "The nearest stops named on the theatre’s website are Fredry, Zamek and Most Teatralny. According to the ZTM timetable of 11 December 2026, these serve them in the daytime: Fredry (trams 3, 4, 8, 9 and 16), Zamek (buses 163, 168, 169 and 171) and Most Teatralny (trams 3, 4, 8, 9, 10, 11, 12, 14, 15, 16 and 18). Before a performance you can visit the Tośka Cantine, entered from the ul. Wieniawskiego side (tel. +48 61 852 00 70).",
             ]),
         ],
         hours=[("Box office, Tue–Sat", "13:00–19:00"), ("Box office, Sundays", "2 hours before the performance, only if tickets are available"),
@@ -402,7 +402,7 @@ EN_BATCH3 = {
                 "Visiting is not recommended for children under 13. Children and school groups must be accompanied by adults.",
                 "For a self-guided visit there is an audio guide app, Movi Guide.",
                 "On 1 November the museum is open 9:00–19:00.",
-                "Getting there (according to the ZTM timetable of 10 October 2026): buses 121, 156 and 186 to the stop Polska (request stop), or trams 2, 7, 8 and 18 and buses 191, 193 and 729 to the stop Ogrody, one stop further. The museum's website also lists lines 161 and 834, which are not in the current timetable. There are bicycle racks by the museum.",
+                "Getting there (according to the ZTM timetable of 11 December 2026): buses 121, 156 and 186 to the stop Polska (request stop), or trams 7, 8, 9 and 18 and buses 191, 193 and 729 to the stop Ogrody, one stop further. The museum's website also lists lines 161 and 834, which are not in the current timetable. There are bicycle racks by the museum.",
             ]),
         ],
         hours=[("Monday", "closed"), ("March–October", "Tue–Sat 10:00–17:00, Sun 10:00–16:00"),

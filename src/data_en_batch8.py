@@ -257,7 +257,7 @@ EN_BATCH8 = {
                 "The “Poznań” Army Museum operates in the same park. A combined ticket for both museums costs PLN 20 (reduced PLN 12).",
                 "On Tuesdays admission to the museum is free. Admission is also free with the Poznań Tourist Card (according to Visit Poznań). A guided tour requires advance booking and costs PLN 70 in Polish and PLN 90 in English. A museum lesson costs PLN 100. Tickets can also be bought online (the “Kup bilet” button on the WMN website).",
                 "Opening hours may change (holidays, additional days off, technical breaks), and the museum is sometimes closed during large events in the park, so check the announcements on the WMN website before your visit.",
-                "Getting there (according to the ZTM timetable of 10 October 2026): trams 4 and 19 (stop Murawa) and 3, 4, 10 and 19 (stop Pasieka), or buses to the stops Urząd Marszałkowski, Winogrady, Armii Poznań and Grochowe Łąki. Free parking is near the park, with entry from ul. Garbary.",
+                "Getting there (according to the ZTM timetable of 11 December 2026): tram 4 (stop Murawa) and trams 3, 4 and 10 (stop Pasieka), or buses to the stops Urząd Marszałkowski, Winogrady, Armii Poznań and Grochowe Łąki. Free parking is near the park, with entry from ul. Garbary.",
             ]),
         ],
         address="ul. Armii Poznań 1 (Cytadela Park), 61-663 Poznań",
@@ -287,7 +287,7 @@ EN_BATCH8 = {
             ("Good to know", [
                 "Since 20 January 2026 the museum has been open from Tuesday to Sunday, 10:00–16:00. The last entry to the exhibition is at 15:30.",
                 "The Armament Museum operates in the same park. A combined ticket for both museums costs PLN 20 (reduced PLN 12). On Tuesdays admission is free. A guided tour in Polish costs PLN 30 (WMN price list), and it is worth arranging a date with the museum. Tickets can also be bought online at tobilet.pl.",
-                "Getting there (according to the ZTM timetable of 10 October 2026): trams 4 and 19 (stop Murawa) and 3, 4, 10 and 19 (stop Pasieka), or buses to the stops Urząd Marszałkowski, Winogrady, Armii Poznań and Grochowe Łąki. Free parking is by the park, with entry from ul. Garbary.",
+                "Getting there (according to the ZTM timetable of 11 December 2026): tram 4 (stop Murawa) and trams 3, 4 and 10 (stop Pasieka), or buses to the stops Urząd Marszałkowski, Winogrady, Armii Poznań and Grochowe Łąki. Free parking is by the park, with entry from ul. Garbary.",
             ]),
         ],
         address="al. Armii Poznań, Cytadela Park (Mała Śluza), 61-663 Poznań",

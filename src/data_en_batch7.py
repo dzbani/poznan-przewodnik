@@ -17,7 +17,7 @@ EN_BATCH7 = {
                 "The permanent exhibitions “Generation 966”, “Monuments of Ostrów Tumski” and “Cross-section of (P)oznań”, as well as temporary exhibitions.",
             ]),
             ("Good to know", [
-                "Getting there (according to the ZTM timetable of 10 October 2026): the stop Katedra is served by buses 167, 213, 223 and 911 and line T7, and trams 5, 6, 7 and 8 stop at Rondo Śródka. The reserve's website gives older line numbers, which do not match the current timetable.",
+                "Getting there (according to the ZTM timetable of 11 December 2026): the stop Katedra is served by buses 167, 213, 223 and 911 and line T7, and trams 5, 6, 7 and 8 stop at Rondo Śródka. The reserve's website gives older line numbers, which do not match the current timetable.",
                 "The site is adapted for people with disabilities.",
                 "There is a ticket for three places on Ostrów Tumski (the Gate of Poznań, Genius Loci and the Lubrański Academy): standard PLN 49, reduced PLN 36, family PLN 109. It is bought at the Gate of Poznań.",
                 "Guided tours in Polish (PLN 75) and in English (PLN 100) for groups of up to 25 people. Admission tickets are bought separately.",
@@ -341,7 +341,7 @@ EN_BATCH7 = {
             ]),
             ("For families", [
                 "Two playgrounds, including an inclusive carousel for children with mobility disabilities, and a dog run.",
-                "Getting there by bus 176 (stop Żelazka n/ż) or 603 (stop Droga Dębińska), according to the ZTM timetable of 10 October 2026. The poznan.pl website also mentions trams 2, 9, 18 and 19, but does not name a stop, so check the route in the timetable.",
+                "Getting there by bus 176 (stop Żelazka n/ż) or 603 (stop Droga Dębińska), according to the ZTM timetable of 11 December 2026. The poznan.pl website also mentions trams, but does not name a stop and some of them are not running at present, so check the route in the timetable.",
             ]),
         ],
         hours=[("Park", "open to everyone")],

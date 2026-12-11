@@ -263,7 +263,7 @@ EN_BATCH10 = {
                 "Organised groups (more than 10 people, at most 21) can order a guided tour: PLN 120 in Polish or PLN 150 in English, plus tickets.",
                 "A reduced ticket is available to pupils, students up to 26, seniors over 65, people with disabilities and pensioners. Tickets are bought at the museum's ticket office or on the ToBilet platform. The money from ticket sales goes entirely to the statutory activity of the Foundation.",
                 "With the Ok Poznań card the ticket costs PLN 17 (reduced PLN 12.75), and with the Poznań Tourist Card PLN 14 (reduced PLN 10.50).",
-                "Getting there according to the museum's website: trams 2, 3, 6, 9, 12, 13, 16 and 18 to the stops Wrocławska, Plac Wiosny Ludów or Królowej Jadwigi. Current timetables are on the ZTM Poznań website.",
+                "Getting there (according to the ZTM timetable of 11 December 2026): trams 3, 4, 5, 8, 13, 15 and 16 to the stop Wrocławska, or 9 and 92 to the stop Pl. Wiosny Ludów. Current timetables are on the ZTM Poznań website.",
             ]),
         ],
         hours=[("Tuesday, Wednesday, Friday", "10:00–15:00"), ("Thursday", "15:00–19:00"), ("Saturday", "11:00–16:00"),
