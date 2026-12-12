@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "11.12.2026"
+CAL_CHECKED = "12.12.2026"
 
 CALENDAR = [
     dict(
@@ -327,6 +327,16 @@ CALENDAR = [
               "Pakiety startowe można odebrać 3 i 4 grudnia w godzinach 16:30–19:00 w Zespole Szkolno-Przedszkolnym nr 2 (ul. Łozowa 77), a w dniu zawodów w godzinach 8:30–11:15 w biurze zawodów nad Rusałką. Zapisy i opłaty są na stronie organizatora."],
         link=("biegmikolajkowypoznan.pl", "https://biegmikolajkowypoznan.pl/program"),
         sources=[("Bieg Mikołajkowy Poznań (organizator): program", "https://biegmikolajkowypoznan.pl/program")],
+    ),
+    dict(
+        id="bieg-sylwestrowy", month=12, name="42. Międzynarodowy Bieg Sylwestrowy im. Ryszarda Burgiela", place="Jezioro Maltańskie",
+        when="Co roku pod koniec grudnia",
+        dates=("2026-12-27", "2026-12-27"), note="Start o 12:00. Zgłoszenia internetowe przyjmowane są do 22 grudnia.",
+        desc=["Bieg wokół Jeziora Maltańskiego na dystansach 5,4 km (jedna pętla, od 13 lat) i 10,8 km (dwie pętle, dla osób powyżej 16 lat). Organizatorem jest Wielkopolskie TKKF, a współorganizatorem Wydział Sportu Urzędu Miasta Poznania. Na uczestników czeka też konkurs na najlepsze przebranie.",
+              "Limit wynosi 500 zawodników. Opłata przez internet do 22 grudnia to 89 zł, a w dniu biegu, jeśli zostaną miejsca, 130 zł gotówką. Biuro zawodów w hangarach nad jeziorem działa 27 grudnia od 9:30 do 11:55. Nie wolno startować z kijami, na wózkach, rolkach ani rowerach."],
+        link=("wtkkf.pl", "https://wtkkf.pl/regulamin-biegu-sylwestrowego-2026-nowy-konkurs/"),
+        sources=[("Wielkopolskie TKKF (organizator): regulamin 42. Biegu Sylwestrowego", "https://wtkkf.pl/wp-content/uploads/2026/07/regulamin-2026-linki.pdf"),
+                 ("plus-timing.pl: zgłoszenia", "https://plus-timing.pl/zgloszenia/bieg-sylwestrowy-2026")],
     ),
     dict(
         id="bieg-noworoczny", month=1, name="Poznański Bieg Noworoczny", place="Jezioro Rusałka",

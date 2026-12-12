@@ -257,6 +257,14 @@ CAL_EN = {
         desc=["A charity run over 5 km and 10 km, with a 5 km Nordic walking event and races for children and young people. The races start at 9:00 with the children's runs, Nordic walking starts at 10:30 and the main races at 12:00 (wave start).",
               "Race packs can be collected on 3 and 4 December from 16:30 to 19:00 at School and Nursery Complex no. 2 (ul. Łozowa 77), and on race day from 8:30 to 11:15 at the race office by Lake Rusałka. Registration and fees are on the organiser's website."],
     ),
+    "bieg-sylwestrowy": dict(
+        name="42nd International New Year's Eve Run (Bieg Sylwestrowy)",
+        place="Lake Malta (Jezioro Maltańskie)",
+        when="Every year in late December",
+        note="Start at 12:00. Online registration is open until 22 December.",
+        desc=["A run around Lake Malta over 5.4 km (one lap, age 13 and up) and 10.8 km (two laps, for people over 16). It is organised by Wielkopolskie TKKF (a sports and recreation society) with the Sports Department of Poznań City Hall. There is also a contest for the best costume.",
+              "The limit is 500 runners. The online fee until 22 December is PLN 89, and on race day, if places remain, PLN 130 in cash. The race office in the boathouses by the lake is open on 27 December from 9:30 to 11:55. Poles, wheelchairs, skates and bicycles are not allowed."],
+    ),
     "bieg-noworoczny": dict(
         name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
         place="Lake Rusałka",
