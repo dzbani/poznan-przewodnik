@@ -51,6 +51,11 @@ TITLE_OVERRIDE = {
     "lodowisko-malta": "Lodowisko Malta – cennik, godziny, bilety",
     "stary-browar": "Stary Browar Poznań – godziny otwarcia, dojazd",
     "zamek-goluchow": "Zamek w Gołuchowie – bilety, godziny, dojazd z Poznania",
+    # 12.12.2026: 6 kart z największą liczbą wyświetleń (GSC 13.11–10.12); do porównania w styczniu 2027.
+    "muzeum-iluzji": "Muzeum Iluzji, Nauki i Sztuki w Poznaniu – bilety, cennik",
+    "stadion": "Zwiedzanie stadionu Lecha Poznań – bilety i godziny",
+    "niewidzialna-ulica": "Niewidzialna Ulica Poznań – wystawa w ciemności, bilety",
+    "taras-widokowy-collegium-altum": "Taras widokowy w Poznaniu – Collegium Altum UEP, bilety",
 }
 
 

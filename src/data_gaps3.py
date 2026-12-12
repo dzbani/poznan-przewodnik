@@ -13,6 +13,7 @@ GAPS3 = [
         slug="taras-widokowy-collegium-altum", cat="wspolczesny", name="Taras widokowy Collegium Altum (UEP)",
         img="taras-widokowy-collegium-altum", img_alt="Czerwony wieżowiec Collegium Altum Uniwersytetu Ekonomicznego wśród jesiennych drzew", img_pos="0% center",
         short="Panorama Poznania na cztery strony świata z 18. piętra czerwonego wieżowca Uniwersytetu Ekonomicznego.",
+        desc="18. piętro wieżowca UEP i widok na cztery strony świata. Codziennie 9:00–19:00, bilet 20 zł (ulgowy 15 zł), bez rezerwacji. Lornetki i kawiarnia.",
         badge="Codziennie 9–19",
         status=None,
         lead="Taras widokowy na 18. piętrze Collegium Altum Uniwersytetu Ekonomicznego pokazuje Poznań na cztery strony świata. Po wielu latach przerwy ponownie otwarto go dla zwiedzających 16 czerwca 2025 roku.",

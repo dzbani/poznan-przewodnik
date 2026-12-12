@@ -1072,6 +1072,7 @@ MORE = [
         slug="stadion", cat="wspolczesny", name="Enea Stadion i Muzeum Lecha",
         img="stadion", img_alt="Parowóz przed stadionem miejskim w Poznaniu",
         short="Zwiedzanie stadionu Euro 2012: szatnia, tunel, ławka rezerwowych i muzeum klubu.",
+        desc="Z przewodnikiem: szatnia gości, tunel, ławki rezerwowych i Muzeum Lecha, ok. godziny. Bilet 35 zł, ulgowy 25 zł. Terminy zależą od wydarzeń.",
         badge="Pn–sb",
         status=None,
         lead="Stadion Miejski przy ulicy Bułgarskiej to dom Lecha Poznań. Przebudowany obiekt otwarto 20 września 2010 roku, a w 2012 roku rozegrano tu trzy mecze fazy grupowej Euro 2012. Według Wikipedii mieści 43 269 widzów (po powiększeniu w 2012 roku).",
@@ -1511,6 +1512,12 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "stare-zoo":
         _a["checked"] = "24.11.2026"
+
+# 12.12.2026: nowe tytuły i opisy meta 6 kart; wszystkie godziny i ceny z tabel porównane ze stronami obiektów
+# (muzeumins.pl, rogalowemuzeum.pl, bilety.lechpoznan.pl, niewidzialnaulica.pl, taras.ue.poznan.pl, termymaltanskie.com.pl), bez zmian w danych.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("muzeum-iluzji", "rogalowe-muzeum", "stadion", "niewidzialna-ulica", "taras-widokowy-collegium-altum", "termy-maltanskie"):
+        _a["checked"] = "12.12.2026"
 
 # E-maile w boksie Kontakt (data_emails.py): tylko adresy z oficjalnych stron obiektów. Data „Sprawdzono” bez zmian.
 from data_emails import EMAILS as _EMAILS

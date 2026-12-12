@@ -118,6 +118,7 @@ EN = {
         name="St Martin's Croissant Museum",
         img_alt="St Martin's croissants and ingredients (almonds, raisins, candied peel) around a heart drawn in flour with the words ROGA-LOVE",
         short="A live show about the St Martin's croissant, just off the Old Market Square. Buy tickets in advance.",
+        desc="St Martin's croissant show by the Old Market Square. In English Sat–Sun 14:00 (daily in July and August), PLN 47. Book ahead: shows often sell out.",
         badge="Book ahead",
         status=None,
         lead="The Croissant Museum (Rogalowe Muzeum Poznania) is an interactive show near the Old Market Square. Visitors learn the history of the rogal świętomarciński (St Martin's croissant) and see how it is made following the traditional recipe.",

@@ -188,7 +188,9 @@ def card_en(a, prefix, num=None):
 
 
 TITLE_OVERRIDE_EN = {"muzeum-czekolady": "Chocolate Museum Poznań – hours, tickets, workshop",
-                     "zamek-goluchow": "Gołuchów Castle – tickets, hours, getting there from Poznań"}
+                     "zamek-goluchow": "Gołuchów Castle – tickets, hours, getting there from Poznań",
+                     "rogalowe-muzeum": "Croissant Museum Poznań – tickets, shows in English",
+                     "termy-maltanskie": "Termy Maltańskie Poznań – thermal baths, tickets, hours"}
 
 
 def seo_title(pl, name):
