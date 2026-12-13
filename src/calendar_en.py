@@ -81,7 +81,7 @@ CAL_EN = {
         name="Poznań Game Arena",
         place="Poznań International Fair",
         when="Every year in October",
-        note="In 2026 the 20th, jubilee edition.",
+        note="The organiser has given the dates of the 2027 edition. The 20th, jubilee edition was held in 2026.",
         desc=["A fair of computer games and multimedia entertainment, according to the organiser the largest in Central and Eastern Europe. Admission is ticketed."],
     ),
     "bieg-niepodleglosci": dict(
@@ -205,9 +205,10 @@ CAL_EN = {
         name="Anniversary of the outbreak of the Greater Poland Uprising",
         place="Centre of Poznań",
         when="Every year on 26 and 27 December",
-        note="In 2026 the Uprising Sing-Along (Śpiewanki Powstańcze) is on 27 December at 19:00 on Plac Kolegiacki, with free admission. The rest of the programme has not been announced yet.",
+        note="In 2026: a re-enactment of Paderewski's arrival at the PKP Summer Station on 26 December, then on 27 December celebrations outside the Museum of the Greater Poland Uprising and the Uprising Sing-Along (Śpiewanki Powstańcze) at 19:00 on Plac Kolegiacki. Admission is free. The city has not given times for the first two events.",
         desc=["27 December is the National Day of the Victorious Greater Poland Uprising. In 2025 the programme was as follows: on 26 December at 15:30 a re-enactment of the arrival of Ignacy Paderewski at the PKP Summer Station, and on 27 December a Mass in the Fara (15:00) and the main ceremony at 16:40, when the alarm sirens are sounded and church bells ring.",
-              "For 2026, Estrada Poznańska has announced the Uprising Sing-Along (Śpiewanki Powstańcze) on 27 December at 19:00 on Plac Kolegiacki: a concert where the audience sings songs of the Greater Poland Uprising together, free and open to everyone."],
+              "In 2026, a re-enactment of the arrival of Ignacy Jan Paderewski is planned at the PKP Summer Station on 26 December, with communal singing and a historic train from the Wolsztyn locomotive depot. On 27 December the 108th anniversary is marked outside the Museum of the Greater Poland Uprising on the Old Market Square, with a musical element. Admission to both events is free.",
+              "Estrada Poznańska has also announced the Uprising Sing-Along (Śpiewanki Powstańcze) on 27 December at 19:00 on Plac Kolegiacki: a concert where the audience sings songs of the Greater Poland Uprising together, free and open to everyone."],
     ),
     "cavaliada": dict(
         name="Perlage CAVALIADA Tour Poznań",

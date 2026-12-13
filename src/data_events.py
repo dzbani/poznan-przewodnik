@@ -8,7 +8,7 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "12.12.2026"
+CAL_CHECKED = "13.12.2026"
 
 CALENDAR = [
     dict(
@@ -103,10 +103,11 @@ CALENDAR = [
     dict(
         id="pga", month=10, name="Poznań Game Arena", place="Międzynarodowe Targi Poznańskie",
         when="Co roku w październiku",
-        dates=("2026-10-23", "2026-10-25"), note="W 2026 roku 20., jubileuszowa edycja.",
+        dates=("2027-10-29", "2027-10-31"), note="Termin edycji 2027 podał organizator. W 2026 roku odbyła się 20., jubileuszowa edycja.",
         desc=["Targi gier komputerowych i rozrywki multimedialnej, według organizatora największe w Europie Środkowo-Wschodniej. Wstęp jest biletowany."],
         link=("gamearena.pl", "https://gamearena.pl/pl/"),
-        sources=[("Poznań Game Arena: jubileuszowa edycja już w październiku", "https://gamearena.pl/pl/aktualnosci/jubileuszowa-edycja-juz-w-pazdzierniku/")],
+        sources=[("Poznań Game Arena: znamy datę edycji 2027", "https://gamearena.pl/pl/aktualnosci/znamy-date-poznan-game-arena-2027-zapiszcie-ja-w-kalendarzach/"),
+                 ("Poznań Game Arena: jubileuszowa edycja już w październiku", "https://gamearena.pl/pl/aktualnosci/jubileuszowa-edycja-juz-w-pazdzierniku/")],
     ),
     dict(
         id="bieg-niepodleglosci", month=11, name="Bieg Niepodległości RUNPOLAND", place="Centrum Poznania (start i meta)",
@@ -261,12 +262,14 @@ CALENDAR = [
     dict(
         id="rocznica-powstania", month=12, name="Rocznica wybuchu Powstania Wielkopolskiego", place="Centrum Poznania",
         when="Co roku 26 i 27 grudnia",
-        dates=("2026-12-26", "2026-12-27"), note="W 2026 roku Śpiewanki Powstańcze są 27 grudnia o 19:00 na placu Kolegiackim, wstęp bezpłatny. Reszta programu nie jest jeszcze ogłoszona.",
+        dates=("2026-12-26", "2026-12-27"), note="W 2026 roku: 26 grudnia inscenizacja przyjazdu Paderewskiego na Dworcu Letnim PKP, 27 grudnia obchody przed Muzeum Powstania Wielkopolskiego i Śpiewanki Powstańcze o 19:00 na placu Kolegiackim. Wstęp bezpłatny. Godzin dwóch pierwszych wydarzeń miasto nie podało.",
         desc=["27 grudnia to Narodowy Dzień Zwycięskiego Powstania Wielkopolskiego. W 2025 roku program wyglądał tak: 26 grudnia o 15:30 inscenizacja przyjazdu Ignacego Paderewskiego na Dworzec Letni PKP, a 27 grudnia msza w Farze (15:00) i główne uroczystości o 16:40, kiedy uruchamiane są syreny alarmowe i biją dzwony w kościołach.",
-              "W 2026 roku Estrada Poznańska zapowiada na 27 grudnia o 19:00 na placu Kolegiackim Śpiewanki Powstańcze: koncert ze wspólnym śpiewaniem pieśni Powstania Wielkopolskiego, bezpłatny i otwarty dla wszystkich."],
+              "W 2026 roku 26 grudnia na Dworcu Letnim PKP zaplanowano inscenizację przyjazdu Ignacego Jana Paderewskiego ze wspólnym śpiewaniem pieśni i zabytkowym pociągiem z Parowozowni Wolsztyn, a 27 grudnia obchody 108. rocznicy przed Muzeum Powstania Wielkopolskiego na Starym Rynku, z akcentem muzycznym. Wstęp na oba wydarzenia jest wolny.",
+              "Estrada Poznańska zapowiada też na 27 grudnia o 19:00 na placu Kolegiackim Śpiewanki Powstańcze: koncert ze wspólnym śpiewaniem pieśni Powstania Wielkopolskiego, bezpłatny i otwarty dla wszystkich."],
         link=("poznan.pl", "https://www.poznan.pl/mim/info/news/107-rocznica-powstania-wielkopolskiego-w-poznaniu-bedzie-sie-dzialo,269074.html"),
         sources=[("poznan.pl: 107. rocznica Powstania Wielkopolskiego", "https://www.poznan.pl/mim/info/news/107-rocznica-powstania-wielkopolskiego-w-poznaniu-bedzie-sie-dzialo,269074.html"),
-                 ("Estrada Poznańska: Śpiewanki Powstańcze 2026", "https://www.estrada.poznan.pl/event/spiewanki-powstancze-2026/")],
+                 ("Estrada Poznańska: Śpiewanki Powstańcze 2026", "https://www.estrada.poznan.pl/event/spiewanki-powstancze-2026/"),
+                 ("poznan.pl: wydarzenia w grudniu 2026", "https://www.poznan.pl/mim/main/-,p,89975,89988.html")],
     ),
     # ─── Uzupełnienia 23.11.2026 ───
     dict(
