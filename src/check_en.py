@@ -65,7 +65,7 @@ def event_numbers(parts):
     text = " ".join(parts)
     text = re.sub(r"\b(\d{1,2})\.(\d{1,2})\.(\d{4})\b", r"\1 \3", text)  # 10.10.2026 -> „10 2026” (miesiąc słowami w EN)
     text = re.sub(r"(\d)[ ,.](\d{3})\b", r"\1\2", text)  # separatory tysięcy i przecinek dziesiętny: 13 505 = 13,505, 21,097 = 21.097
-    text = re.sub(r"\b(\d{1,2})\.\d{2}\b", r"\1", text)  # 1.03–15.11 = 1 Mar–15 Nov: porównujemy same dni
+    text = re.sub(r"\b(\d{1,2})[.,]\d{2}\b", r"\1", text)  # 1.03–15.11 = 1 Mar–15 Nov: porównujemy same dni; 52,99 zł = PLN 52.99
     return sorted(re.findall(r"\d+", text))
 
 

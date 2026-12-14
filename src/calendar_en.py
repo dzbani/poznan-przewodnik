@@ -266,6 +266,14 @@ CAL_EN = {
         desc=["A run around Lake Malta over 5.4 km (one lap, age 13 and up) and 10.8 km (two laps, for people over 16). It is organised by Wielkopolskie TKKF (a sports and recreation society) with the Sports Department of Poznań City Hall. There is also a contest for the best costume.",
               "The limit is 500 runners. The online fee until 22 December is PLN 89, and on race day, if places remain, PLN 130 in cash. The race office in the boathouses by the lake is open on 27 December from 9:30 to 11:55. Poles, wheelchairs, skates and bicycles are not allowed."],
     ),
+    "city-trail": dict(
+        name="City Trail Poznań: run by Lake Rusałka",
+        place="Lake Rusałka",
+        when="A series of four runs from October to March",
+        note="The 5 km main run starts at 11:00, the children's runs from 9:30. The next date in the series is 21 March 2027.",
+        desc=["A 5 km cross-country run through the woods around Lake Rusałka, the third of four in the City Trail Grand Prix 2026/2027. The start is near ul. św. Wawrzyńca and the finish by the city beach. On the same day there are City Trail Junior runs for children and young people up to 16, over distances from 200 m to 1 km.",
+              "Main run: PLN 52.99 online until 23:59 on Wednesday 13 January, or PLN 60 on race day. The race office by the lake is open from 8:30 to 10:30. Race numbers are collected in person, with an ID document."],
+    ),
     "bieg-noworoczny": dict(
         name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
         place="Lake Rusałka",

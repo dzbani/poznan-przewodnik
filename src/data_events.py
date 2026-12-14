@@ -353,6 +353,18 @@ CALENDAR = [
                  ("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
     ),
     dict(
+        id="city-trail", month=1, name="City Trail Poznań: bieg nad Rusałką", place="Jezioro Rusałka",
+        when="Cykl czterech biegów od października do marca",
+        dates=("2027-01-17", "2027-01-17"), note="Bieg główny na 5 km startuje o 11:00, biegi dzieci od 9:30. Następny termin cyklu to 21 marca 2027.",
+        desc=["Przełajowy bieg na 5 km po lasach nad jeziorem Rusałka, trzeci z czterech w cyklu Grand Prix City Trail 2026/2027. Start jest w pobliżu ul. św. Wawrzyńca, a meta przy plaży miejskiej. Tego samego dnia są biegi City Trail Junior dla dzieci i młodzieży do 16 lat, na dystansach od 200 m do 1 km.",
+              "Bieg główny: 52,99 zł przez internet do środy 13 stycznia do 23:59 albo 60 zł w dniu biegu. Biuro zawodów nad Rusałką działa od 8:30 do 10:30. Numer startowy odbiera się osobiście, z dokumentem tożsamości."],
+        link=("citytrail.pl", "https://citytrail.pl/strony/miasta/miasto/poznan/id/67/terminy"),
+        sources=[("City Trail (organizator): terminy biegów w Poznaniu", "https://citytrail.pl/strony/miasta/miasto/poznan/id/67/terminy"),
+                 ("City Trail: regulamin biegu głównego 2026/2027", "https://citytrail.pl/strony/stat/id/8/regulamin-bieg-glowny"),
+                 ("City Trail: plan minutowy", "https://citytrail.pl/strony/stat/id/1159/plan-minutowy"),
+                 ("City Trail: trasa w Poznaniu", "https://citytrail.pl/strony/miasta/miasto/poznan/id/14/trasa")],
+    ),
+    dict(
         id="koledowanie", month=12, name="XIX Poznańskie Kolędowanie", place="Kościoły i inne miejsca w Poznaniu",
         when="Co roku od grudnia do połowy stycznia",
         dates=("2026-12-08", "2027-01-17"), note="W 2026 roku 19. edycja Bożonarodzeniowego Festiwalu Muzycznego.",
