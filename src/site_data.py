@@ -1610,3 +1610,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in _ZTM_SLUGS:
         _a["checked"] = "11.12.2026"
+
+# Zamek w Kórniku: koniec sezonu 2026 (14.12), sezon niski do 13.12 wg bkpan.poznan.pl, 14.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "zamek-kornik":
+        _a["checked"] = "14.12.2026"
