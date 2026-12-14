@@ -1615,3 +1615,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "zamek-kornik":
         _a["checked"] = "14.12.2026"
+
+# Termy Maltańskie: z opisu EN w Google usunięta liczba zjeżdżalni (7 z 13 działa tylko latem), 14.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "termy-maltanskie":
+        _a["checked"] = "14.12.2026"
