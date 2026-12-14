@@ -349,6 +349,13 @@ CAL_EN = {
         note="The date for 2027 has not been announced yet.",
         desc=["A weekend for enthusiasts and families: model making, building bricks, games, handicrafts and collecting, with themed zones, workshops and shows. It is the new form of the former Hobby Fair."],
     ),
+    "pre-sylwester": dict(
+        name="Pre-New Year's Eve party for children",
+        place="Plac Wolności",
+        when="In late December, during the Christmas market",
+        note="In 2026 on Wednesday 30 December at 17:00.",
+        desc=["A party for children in the programme of the Betlejem Poznańskie Christmas market. At 18:00 the same day there is a festive wheel of fortune."],
+    ),
     "bieg-noworoczny": dict(
         name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
         place="Lake Rusałka",

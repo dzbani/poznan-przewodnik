@@ -452,6 +452,14 @@ CALENDAR = [
                  ("Pyrkon: HobbyCon 2026", "https://pyrkon.pl/coraz-blizej-pyrkon/hobbycon-2026-zapraszamy/")],
     ),
     dict(
+        id="pre-sylwester", month=12, name="Pre-sylwester dla dzieci", place="Plac Wolności",
+        when="Pod koniec grudnia, w czasie jarmarku",
+        dates=("2026-12-30", "2026-12-30"), note="W 2026 roku w środę 30 grudnia o 17:00.",
+        desc=["Zabawa dla dzieci w programie jarmarku Betlejem Poznańskie. O 18:00 tego samego dnia jest świąteczne koło fortuny."],
+        link=("betlejempoznanskie.pl", "https://betlejempoznanskie.pl/mim/betlejem/program/"),
+        sources=[("Betlejem Poznańskie: program", "https://betlejempoznanskie.pl/mim/betlejem/program/")],
+    ),
+    dict(
         id="koledowanie", month=12, name="XIX Poznańskie Kolędowanie", place="Kościoły i inne miejsca w Poznaniu",
         when="Co roku od grudnia do połowy stycznia",
         dates=("2026-12-08", "2027-01-17"), note="W 2026 roku 19. edycja Bożonarodzeniowego Festiwalu Muzycznego.",
