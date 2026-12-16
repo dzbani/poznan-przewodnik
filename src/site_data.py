@@ -937,19 +937,21 @@ MORE = [
                 "Dzień bezpłatnego wstępu przeniesiono z wtorku na niedzielę.",
                 "Z Poznańską Kartą Turystyczną wstęp jest bezpłatny.",
                 "Oprowadzanie z przewodnikiem: 100 zł dla grupy do 25 osób, 40 zł dla maksymalnie 5 osób. Lekcja muzealna kosztuje 100 zł. Do tych cen trzeba dokupić bilet wstępu.",
+                "Warsztaty dla uczestników indywidualnych kosztują 15 zł.",
                 "Bilet specjalny dla osób ze Wspólnym Biletem Samorządowym: 10 zł (normalny) i 5 zł (ulgowy).",
-                "Z Kartą Dużej Rodziny dorośli kupują bilet ulgowy, a dzieci i młodzież do 18 lat wchodzą bezpłatnie. Bilet ulgowy przysługuje też żołnierzom w czynnej służbie, zasłużonym honorowym dawcom krwi, dawcom szpiku i dawcom przeszczepu.",
+                "Z Kartą Dużej Rodziny dorośli kupują bilet ulgowy, a dzieci i młodzież do 18 lat wchodzą bezpłatnie. Bilet ulgowy przysługuje też żołnierzom w czynnej służbie, zasłużonym honorowym dawcom krwi, dawcom szpiku i dawcom przeszczepu, a także posiadaczom Europejskiej Karty Studenta.",
                 "Rezerwacje grup przyjmuje zwiedzanie@muzeum-czerwiec1956.pl. Aktualny cennik jest do wglądu przy kasie.",
             ]),
         ],
         address="ul. Święty Marcin 80/82 (Zamek Cesarski), 61-809 Poznań",
-        hours=[("Poniedziałek", "nieczynne"), ("Marzec–październik", "wtorek–sobota 10:00–17:00, niedziela 10:00–16:00"), ("Listopad–luty", "wtorek–niedziela 10:00–16:00"), ("Ostatnie wejście", "30 minut przed zamknięciem")],
+        hours=[("Poniedziałek", "nieczynne"), ("Wtorek–niedziela", "10:00–16:00"), ("Ostatnie wejście", "30 minut przed zamknięciem")],
         tickets=[("Normalny", "15 zł"), ("Ulgowy", "10 zł"), ("Niedziela", "wstęp wolny")],
         phone="+48 61 852 94 64", www=("muzeum-czerwiec1956.pl", "https://muzeum-czerwiec1956.pl/"),
         credit="muzeum-czerwca-1956",
         sources=[("Muzeum Powstania Poznańskiego – Czerwiec 1956: strona muzeum", "https://muzeum-czerwiec1956.pl/"),
                  ("WMN: ponowne otwarcie muzeum (1.02.2026)", "https://www.wmn.poznan.pl/moje-aktualnosci/muzeum-powstania-poznanskiego-czerwiec-1956-w-poznaniu-ponownie-otwiera-sie-dla-zwiedzajacych/"),
-                 ("WMN: Muzeum Powstania Poznańskiego – Czerwiec 1956", "https://www.wmn.poznan.pl/lokalizacja_wystaw/muzeum-powstania-poznanskiego/"),
+                 ("Muzeum Powstania Poznańskiego – Czerwiec 1956: godziny otwarcia", "https://muzeum-czerwiec1956.pl/zaplanuj-wizyte/godziny-otwarcia/"),
+                 ("Muzeum Powstania Poznańskiego – Czerwiec 1956: cennik", "https://muzeum-czerwiec1956.pl/zaplanuj-wizyte/cennik/"),
                  ("Visit Poznań: Muzeum Powstania Poznańskiego", "https://visitpoznan.pl/muzeum-powstania-poznanskiego-czerwiec-1956")],
     ),
     dict(
@@ -1620,3 +1622,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "termy-maltanskie":
         _a["checked"] = "14.12.2026"
+
+# Muzeum Czerwca 1956: godziny wg strony muzeum (wt–nd 10–16 cały rok), Europejska Karta Studenta, warsztaty, 16.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "muzeum-czerwca-1956":
+        _a["checked"] = "16.12.2026"
