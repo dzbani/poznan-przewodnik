@@ -524,5 +524,16 @@ CALENDAR = [
         sources=[("Bieg Walentynkowy Poznań (organizator): informacje", "https://biegwalentynkowypoznan.pl/informacje"),
                  ("Regulamin XII Biegu Walentynkowego (PDF)", "https://biegwalentynkowypoznan.pl/pliki/Regulamin_XII_Bieg_Walentynkowy_Poznan_2027.pdf")],
     ),
+    dict(
+        id="lumina-park", month=10, name="Lumina Park – park świetlny „Akademia Magii”", place="Ogród Dendrologiczny Uniwersytetu Przyrodniczego, ul. Warmińska 2",
+        when="Sezon jesienno-zimowy, od października do lutego",
+        dates=("2026-10-23", "2027-02-28"), note="Park jest nieczynny w poniedziałki, a po 10 stycznia 2027 również we wtorki.",
+        desc=["Wieczorny spacer trasą o długości 1,5 km wśród ponad 200 świetlnych instalacji w Ogrodzie Dendrologicznym. Tematem sezonu 2026/2027 jest Akademia Magii.",
+              "Godziny otwarcia zmieniają się w sezonie: otwarcie między 16:00 a 17:30, zamknięcie o 21:00, ostatnie wejście o 20:00. Z psem wejść nie można.",
+              "Bilet normalny przez internet kosztuje od 35 zł w środę i czwartek oraz od 39 zł od piątku do niedzieli i w święta; w kasie jest drożej. Dzieci do 2 lat wchodzą bezpłatnie."],
+        link=("luminapark.pl", "https://luminapark.pl/poznan/"),
+        sources=[("Lumina Park Poznań (organizator): godziny i bilety", "https://luminapark.pl/poznan/"),
+                 ("In Your Pocket Poznań: Lumina Park (termin sezonu)", "https://www.inyourpocket.com/poland/poznan/events/lumina-park")],
+    ),
 ]
 

@@ -420,5 +420,14 @@ CAL_EN = {
               "The children's races start at 10:00, Nordic walking at 11:55 and the main runs at 12:00. The limit is 1,000 participants, and online registration is open until 8 February 2027 or until places run out.",
               "The fee for the main runs and Nordic walking depends on the payment date: PLN 70 until 5 January, PLN 75 from 6 to 26 January, PLN 80 from 27 January to 8 February and PLN 105 at the race office if places remain. Children's races cost PLN 35. The organiser will announce the location of the race office 14 days before the event."],
     ),
+    "lumina-park": dict(
+        name="Lumina Park – the “Magic Academy” light park",
+        place="Dendrological Garden of the University of Life Sciences, ul. Warmińska 2",
+        when="Autumn and winter season, from October to February",
+        note="The park is closed on Mondays, and after 10 January 2027 also on Tuesdays.",
+        desc=["An evening walk along a 1.5 km route among more than 200 light installations in the Dendrological Garden. The theme of the 2026/2027 season is the Magic Academy.",
+              "Opening hours change during the season: the park opens between 16:00 and 17:30 and closes at 21:00, with last entry at 20:00. Dogs are not allowed.",
+              "A standard ticket bought online costs from PLN 35 on Wednesdays and Thursdays and from PLN 39 from Friday to Sunday and on holidays; tickets at the box office cost more. Children up to 2 years old get in free."],
+    ),
 }
 
