@@ -1627,3 +1627,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "muzeum-czerwca-1956":
         _a["checked"] = "16.12.2026"
+
+# Schron przeciwatomowy: e-mail, płatność gotówką, oprowadzanie i dostępność galerii wg muzeum-czerwiec1956.pl/schron/, 16.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "schron-przeciwatomowy":
+        _a["checked"] = "16.12.2026"

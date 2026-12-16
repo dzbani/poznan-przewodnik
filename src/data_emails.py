@@ -38,7 +38,7 @@ EMAILS = {
     "fotoplastykon": "cik@wm.poznan.pl",
     "muzeum-komunikacji-mpk": "muzeum@mpk.poznan.pl",
     "muzeum-prl": "info@prlmuzeum.pl",
-    "schron-przeciwatomowy": "slupska@wmn.poznan.pl",
+    "schron-przeciwatomowy": "slupska@muzeum-czerwiec1956.pl",
     "muzeum-czekolady": "poznan@muzeumczekolady.edu.pl",
     "muzeum-ump": "muzeum@ump.edu.pl",
     "muzeum-ziemi": "muziem@amu.edu.pl",
