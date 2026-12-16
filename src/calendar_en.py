@@ -244,11 +244,12 @@ CAL_EN = {
     ),
     "festiwal-prezentow": dict(
         name="Gift Festival (Festiwal Prezentów)",
-        place="Poznań International Fair, Poznań Congress Center (entrance A)",
+        place="Poznań International Fair (MTP)",
         when="Every year in early December",
-        note="Opening hours given by the organiser: Friday 14:00–20:00, Saturday 11:00–20:00, Sunday 11:00–18:00.",
+        note="The 2027 date is given by the organiser, which has not yet announced the venue within the fairgrounds or the opening hours.",
         desc=["A fair of Christmas gifts organised by the MTP Group. Artists, craftspeople and fashion designers sell handmade items: jewellery, ceramics, glass, leather goods, Christmas decorations, toys, sculptures and paintings.",
-              "According to the organiser the programme also includes a fashion zone and a zone of materials for makers, as well as workshops where you can make a gift yourself. Check ticket information with the organiser."],
+              "According to the organiser the programme also includes a fashion zone and a zone of materials for makers, as well as workshops where you can make a gift yourself. Check ticket information with the organiser.",
+              "In 2026 the festival ran from 4 to 6 December at the Poznań Congress Center (entrance A): Friday 14:00–20:00, Saturday 11:00–20:00, Sunday 11:00–18:00."],
     ),
     "bieg-mikolajkowy": dict(
         name="XIII Poznań Santa Claus Run (Bieg Mikołajkowy)",
@@ -409,6 +410,15 @@ CAL_EN = {
         note="The nationwide date is confirmed. We do not know the places and times of the Poznań events, because the programmes of the local headquarters have not been published yet.",
         desc=["The 35th WOŚP Finale takes place on 31 January 2027 under the motto “Today?! Newborns' health comes first!”, and the money raised will go to equipment for neonatology. More than 1,600 local headquarters operate across the country.",
               "In Poznań the finale is accompanied by events in several places in the city and, traditionally, the “Light to the Sky” in the evening. Check the foundation's and the city's websites for where and when they take place in 2027, because the programme usually appears only in January."],
+    ),
+    "bieg-walentynkowy": dict(
+        name="XII Poznań Valentine's Run (Bieg Walentynkowy)",
+        place="Lake Rusałka",
+        when="Every year around Valentine's Day",
+        note="The date and start times come from the organiser's rules; the organiser may adjust them.",
+        desc=["A run around Lake Rusałka over 5 and 10 km and a 5 km Nordic walking event, plus races for children and young people from 200 to 1500 m. The 5 km and 10 km runs also have a classification for couples. The route is a forest loop of about 5 km.",
+              "The children's races start at 10:00, Nordic walking at 11:55 and the main runs at 12:00. The limit is 1,000 participants, and online registration is open until 8 February 2027 or until places run out.",
+              "The fee for the main runs and Nordic walking depends on the payment date: PLN 70 until 5 January, PLN 75 from 6 to 26 January, PLN 80 from 27 January to 8 February and PLN 105 at the race office if places remain. Children's races cost PLN 35. The organiser will announce the location of the race office 14 days before the event."],
     ),
 }
 

@@ -314,13 +314,15 @@ CALENDAR = [
                  ("eBilet NOW: Bittersweet Festival ogłosił datę przyszłorocznej edycji", "https://www.ebilet.pl/now/bittersweet-festival-oglosil-date-przyszlorocznej-edycji/")],
     ),
     dict(
-        id="festiwal-prezentow", month=12, name="Festiwal Prezentów", place="Międzynarodowe Targi Poznańskie, Poznań Congress Center (wejście A)",
+        id="festiwal-prezentow", month=12, name="Festiwal Prezentów", place="Międzynarodowe Targi Poznańskie",
         when="Co roku na początku grudnia",
-        dates=("2026-12-04", "2026-12-06"), note="Godziny podał organizator: piątek 14:00–20:00, sobota 11:00–20:00, niedziela 11:00–18:00.",
+        dates=("2027-12-03", "2027-12-05"), note="Termin edycji 2027 podał organizator. Miejsca na terenie targów i godzin jeszcze nie ogłosił.",
         desc=["Targi świątecznych prezentów organizowane przez Grupę MTP. Artyści, rzemieślnicy i projektanci mody sprzedają ręcznie robione przedmioty: biżuterię, ceramikę, szkło, galanterię skórzaną, ozdoby świąteczne, zabawki, rzeźby i obrazy.",
-              "Według organizatora w programie są też strefa mody oraz strefa materiałów dla twórców, a także warsztaty, na których można samemu wykonać prezent. Informacje o biletach sprawdź u organizatora."],
+              "Według organizatora w programie są też strefa mody oraz strefa materiałów dla twórców, a także warsztaty, na których można samemu wykonać prezent. Informacje o biletach sprawdź u organizatora.",
+              "W 2026 roku festiwal odbył się od 4 do 6 grudnia w Poznań Congress Center (wejście A): w piątek w godzinach 14:00–20:00, w sobotę 11:00–20:00, w niedzielę 11:00–18:00."],
         link=("festiwalprezentow.pl", "https://festiwalprezentow.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/"),
-        sources=[("Festiwal Prezentów (organizator): co, gdzie, kiedy", "https://festiwalprezentow.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/")],
+        sources=[("Festiwal Prezentów (organizator): termin 2027", "https://festiwalprezentow.pl/pl/aktualnosci/festiwal-prezentow-2026-za-nami-dziekujemy-ze-byliscie-z-nami/"),
+                 ("Festiwal Prezentów (organizator): co, gdzie, kiedy", "https://festiwalprezentow.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/")],
     ),
     dict(
         id="bieg-mikolajkowy", month=12, name="XIII Bieg Mikołajkowy Poznań", place="Jezioro Rusałka (polana od strony ul. Botanicznej)",
@@ -510,6 +512,17 @@ CALENDAR = [
               "W Poznaniu finałowi towarzyszą wydarzenia w kilku miejscach miasta, a wieczorem tradycyjnie „Światełko do nieba”. Gdzie i kiedy odbędą się w 2027 roku, sprawdź na stronie fundacji i miasta, bo program zwykle pojawia się dopiero w styczniu."],
         link=("wosp.org.pl", "https://www.wosp.org.pl/final/final"),
         sources=[("Fundacja WOŚP: 35. Finał", "https://www.wosp.org.pl/final/final")],
+    ),
+    dict(
+        id="bieg-walentynkowy", month=2, name="XII Bieg Walentynkowy Poznań", place="Jezioro Rusałka",
+        when="Co roku w okolicach walentynek",
+        dates=("2027-02-13", "2027-02-13"), note="Termin i godziny startów z regulaminu organizatora, który może je skorygować.",
+        desc=["Bieg wokół Jeziora Rusałka na 5 i 10 km oraz Nordic Walking na 5 km, a także biegi dzieci i młodzieży od 200 do 1500 m. W biegach na 5 i 10 km jest dodatkowa klasyfikacja par. Trasa to leśna pętla około 5 km.",
+              "Biegi dzieci zaczynają się o 10:00, Nordic Walking o 11:55, a biegi główne o 12:00. Limit wynosi 1000 uczestników, zapisy internetowe trwają do 8 lutego 2027 lub do wyczerpania miejsc.",
+              "Opłata za biegi główne i Nordic Walking zależy od terminu: 70 zł do 5 stycznia, 75 zł od 6 do 26 stycznia, 80 zł od 27 stycznia do 8 lutego i 105 zł w biurze zawodów, jeśli zostaną miejsca. Biegi dzieci kosztują 35 zł. Miejsce biura zawodów organizator poda 14 dni przed biegiem."],
+        link=("biegwalentynkowypoznan.pl", "https://biegwalentynkowypoznan.pl/"),
+        sources=[("Bieg Walentynkowy Poznań (organizator): informacje", "https://biegwalentynkowypoznan.pl/informacje"),
+                 ("Regulamin XII Biegu Walentynkowego (PDF)", "https://biegwalentynkowypoznan.pl/pliki/Regulamin_XII_Bieg_Walentynkowy_Poznan_2027.pdf")],
     ),
 ]
 
