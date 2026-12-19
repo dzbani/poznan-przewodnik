@@ -826,7 +826,7 @@ MORE = [
                 "Wystawy stałe „Pokolenie 966”, „Zabytki Ostrowa Tumskiego” i „Przekrój (P)poznania” oraz wystawy czasowe.",
             ]),
             ("Warto wiedzieć", [
-                "Dojazd (według rozkładu ZTM z 11.12.2026): przystanek Katedra obsługują autobusy 167, 213, 223 i 911 oraz linia T7, a tramwaje 5, 6, 7 i 8 zatrzymują się na Rondzie Śródka. Strona rezerwatu podaje starsze numery linii, które nie zgadzają się z obecnym rozkładem.",
+                "Dojazd (według rozkładu ZTM z 20.12.2026): przystanek Katedra obsługują autobusy 167 i 911 oraz linia T7, a tramwaje 5, 6, 7 i 8 zatrzymują się na Rondzie Śródka. Strona rezerwatu podaje starsze numery linii, które nie zgadzają się z obecnym rozkładem.",
                 "Obiekt jest przystosowany dla osób z niepełnosprawnościami.",
                 "Jest bilet na trzy miejsca na Ostrowie Tumskim (Brama Poznania, Genius Loci i Akademia Lubrańskiego): normalny 49 zł, ulgowy 36 zł, rodzinny 109 zł. Kupuje się go w Bramie Poznania.",
                 "Oprowadzanie po polsku (75 zł) i po angielsku (100 zł) dla grup do 25 osób. Bilety wstępu kupuje się osobno.",
@@ -1632,3 +1632,9 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "schron-przeciwatomowy":
         _a["checked"] = "16.12.2026"
+
+# Numery linii porównane z rozkładem ZTM (GTFS 21–22.12.2026, dzień roboczy 8–18), 20.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("genius-loci", "muzeum-historii-ubioru", "park-chopina", "szachty", "legi-debinskie"):
+        _a["sources"] = [(t.replace("10–20.12.2026", "21–22.12.2026"), u) for t, u in _a["sources"]]
+        _a["checked"] = "20.12.2026"

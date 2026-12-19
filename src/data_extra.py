@@ -405,7 +405,7 @@ EXTRA = [
                 "Grupy zorganizowane (powyżej 10 osób, maksymalnie 21) mogą zamówić zwiedzanie z przewodnikiem: 120 zł po polsku lub 150 zł po angielsku, plus bilety.",
                 "Ulga przysługuje uczniom, studentom do 26 lat, seniorom powyżej 65 lat, osobom niepełnosprawnym i rencistom. Bilety kupuje się w kasie muzeum lub na platformie ToBilet. Środki ze sprzedaży biletów w całości trafiają na działalność statutową Fundacji.",
                 "Z kartą Ok Poznań bilet kosztuje 17 zł (ulgowy 12,75 zł), a z Poznańską Kartą Turystyczną 14 zł (ulgowy 10,50 zł).",
-                "Dojazd (według rozkładu ZTM z 11.12.2026): tramwaje 3, 4, 5, 8, 13, 15 i 16 do przystanku Wrocławska albo 9 i 92 do przystanku Pl. Wiosny Ludów. Aktualne rozkłady są na stronie ZTM Poznań.",
+                "Dojazd (według rozkładu ZTM z 20.12.2026): tramwaje 3, 5, 8, 13, 15 i 16 do przystanku Wrocławska albo 9 i 92 do przystanku Pl. Wiosny Ludów. Aktualne rozkłady są na stronie ZTM Poznań.",
             ]),
         ],
         address="ul. Kwiatowa 14/2, 61-886 Poznań",
