@@ -346,12 +346,11 @@ CALENDAR = [
     dict(
         id="bieg-noworoczny", month=1, name="Poznański Bieg Noworoczny", place="Jezioro Rusałka",
         when="Co roku na początku stycznia",
-        dates=("2027-01-03", "2027-01-03"), note="Organizator podaje jedną godzinę startu, 10:00. Start 10 km o 11:00 podaje tylko serwis StrefaBiegu.",
-        desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka na dystansach 5 i 10 km, który można przebiec lub przejść marszem. Według organizatora (Biegi.Wlkp) start i meta są przy kompleksie sportowym na Golęcinie, a start jest o 10:00.",
+        dates=("2027-01-03", "2027-01-03"), note="Godziny z regulaminu organizatora: start na 5 km o 10:00, na 10 km o 11:00.",
+        desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka na dystansach 5 i 10 km, który można przebiec lub przejść marszem. Według regulaminu organizatora (Biegi.Wlkp) start i meta są na terenie POSiR Golęcin. Bieg na 5 km startuje o 10:00, na 10 km o 11:00, a biegi dzieci od 12:30. Biuro zawodów działa od 8:30.",
               "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Według serwisów zapisów limit wynosi 750 opłaconych uczestników, a zapisy trwają do 31 grudnia 2026 lub do wyczerpania miejsc. Opłaty i regulamin sprawdź u organizatora."],
         link=("biegiwlkp.pl", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
-        sources=[("Biegi.Wlkp (organizator): Poznański Bieg Noworoczny 2027", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
-                 ("StrefaBiegu: biegi sylwestrowe i noworoczne 2026/2027", "https://strefabiegu.pl/biegi-sylwestrowe-i-noworoczne/"),
+        sources=[("Biegi.Wlkp (organizator): Poznański Bieg Noworoczny 2027 i regulamin", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
                  ("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
     ),
     dict(
@@ -534,6 +533,16 @@ CALENDAR = [
         link=("luminapark.pl", "https://luminapark.pl/poznan/"),
         sources=[("Lumina Park Poznań (organizator): godziny i bilety", "https://luminapark.pl/poznan/"),
                  ("In Your Pocket Poznań: Lumina Park (termin sezonu)", "https://www.inyourpocket.com/poland/poznan/events/lumina-park")],
+    ),
+    dict(
+        id="british-film-festival", month=11, name="British Film Festival", place="Kina w Poznaniu",
+        when="Co roku w listopadzie",
+        dates=("2027-11-09", "2027-11-14"), note="Termin 4. edycji (2027) podała Estrada Poznańska. Miejsc i biletów na tę edycję jeszcze nie ogłoszono.",
+        desc=["Festiwal filmów brytyjskich organizowany przez Estradę Poznańską. W programie są premiery, retrospektywy, kino gatunkowe i filmy familijne.",
+              "W 2026 roku 3. edycja trwała od 10 do 15 listopada, m.in. w kinach Muza, Pałacowym i Rialto."],
+        link=("britishfilmfestival.pl", "https://britishfilmfestival.pl/"),
+        sources=[("Estrada Poznańska: 4. British Film Festival", "https://www.estrada.poznan.pl/event/4-british-film-festival/"),
+                 ("British Film Festival: o festiwalu", "https://britishfilmfestival.pl/festiwal/o-festiwalu")],
     ),
 ]
 

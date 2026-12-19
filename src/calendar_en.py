@@ -361,8 +361,8 @@ CAL_EN = {
         name="Poznań New Year's Run (Poznański Bieg Noworoczny)",
         place="Lake Rusałka",
         when="Every year in early January",
-        note="The organiser gives a single start time, 10:00. The 11:00 start of the 10 km is given only by the StrefaBiegu website.",
-        desc=["A cross-country run on the paths around Lake Rusałka over 5 and 10 km that can be run or walked. According to the organiser (Biegi.Wlkp) the start and finish are at the sports complex in Golęcin, and the start is at 10:00.",
+        note="Start times from the organiser's rules: 5 km at 10:00, 10 km at 11:00.",
+        desc=["A cross-country run on the paths around Lake Rusałka over 5 and 10 km that can be run or walked. According to the organiser's rules (Biegi.Wlkp) the start and finish are at the POSiR Golęcin sports grounds. The 5 km run starts at 10:00, the 10 km at 11:00 and the children's races from 12:30. The race office is open from 8:30.",
               "The run is part of the Poznań Running Triad 2027. According to the registration services the limit is 750 paid participants, and registration is open until 31 December 2026 or until places run out. Check the fees and the rules with the organiser."],
     ),
     "koledowanie": dict(
@@ -428,6 +428,14 @@ CAL_EN = {
         desc=["An evening walk along a 1.5 km route among more than 200 light installations in the Dendrological Garden. The theme of the 2026/2027 season is the Magic Academy.",
               "Opening hours change during the season: the park opens between 16:00 and 17:30 and closes at 21:00, with last entry at 20:00. Dogs are not allowed.",
               "A standard ticket bought online costs from PLN 35 on Wednesdays and Thursdays and from PLN 39 from Friday to Sunday and on holidays; tickets at the box office cost more. Children up to 2 years old get in free."],
+    ),
+    "british-film-festival": dict(
+        name="British Film Festival",
+        place="Cinemas in Poznań",
+        when="Every year in November",
+        note="The date of the 4th edition (2027) was given by Estrada Poznańska. Venues and tickets for that edition have not been announced yet.",
+        desc=["A festival of British films organised by Estrada Poznańska, with premieres, retrospectives, genre cinema and family films.",
+              "In 2026 the 3rd edition ran from 10 to 15 November, at venues including the Muza, Pałacowe and Rialto cinemas."],
     ),
 }
 
