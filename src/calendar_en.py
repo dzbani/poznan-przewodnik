@@ -333,7 +333,7 @@ CAL_EN = {
         name="Retro Motor Show",
         place="Poznań International Fair (MTP)",
         when="Every year in September",
-        note="The date for 2027 has not been announced yet.",
+        note="The date of the 2027 edition is given by the organiser.",
         desc=["A classic vehicle show: vintage cars, motorcycles and special vehicles, displays, a vehicle market and meetings with enthusiasts."],
     ),
     "caravans-salon": dict(
@@ -436,6 +436,14 @@ CAL_EN = {
         note="The date of the 4th edition (2027) was given by Estrada Poznańska. Venues and tickets for that edition have not been announced yet.",
         desc=["A festival of British films organised by Estrada Poznańska, with premieres, retrospectives, genre cinema and family films.",
               "In 2026 the 3rd edition ran from 10 to 15 November, at venues including the Muza, Pałacowe and Rialto cinemas."],
+    ),
+    "wings-for-life": dict(
+        name="Wings for Life World Run",
+        place="Poznań (the route has not been announced yet)",
+        when="Every year in early May, on a Sunday",
+        note="Start at 13:00. The date of the 2027 edition is given by the organiser, whose page for the Poznań run shows it as sold out.",
+        desc=["A charity run that starts at the same moment all over the world. There is no fixed finish line: a Catcher Car sets off after the participants and your run ends when it catches you. Wheelchair users are welcome too.",
+              "According to the organiser, 100% of entry fees go to research into treating spinal cord injuries. The Poznań route will be announced closer to the run."],
     ),
 }
 

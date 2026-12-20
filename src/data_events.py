@@ -430,7 +430,7 @@ CALENDAR = [
     dict(
         id="retro-motor-show", month=9, name="Retro Motor Show", place="Międzynarodowe Targi Poznańskie",
         when="Co roku we wrześniu",
-        dates=("2026-09-18", "2026-09-20"), note="Termin na 2027 rok nie jest jeszcze ogłoszony.",
+        dates=("2027-09-17", "2027-09-19"), note="Termin edycji 2027 podał organizator.",
         desc=["Targi pojazdów zabytkowych: klasyczne samochody, motocykle i pojazdy specjalne, pokazy, giełda pojazdów i spotkania z pasjonatami."],
         link=("retromotorshow.pl", "https://retromotorshow.pl/pl/"),
         sources=[("Retro Motor Show (organizator)", "https://retromotorshow.pl/pl/")],
@@ -543,6 +543,15 @@ CALENDAR = [
         link=("britishfilmfestival.pl", "https://britishfilmfestival.pl/"),
         sources=[("Estrada Poznańska: 4. British Film Festival", "https://www.estrada.poznan.pl/event/4-british-film-festival/"),
                  ("British Film Festival: o festiwalu", "https://britishfilmfestival.pl/festiwal/o-festiwalu")],
+    ),
+    dict(
+        id="wings-for-life", month=5, name="Wings for Life World Run", place="Poznań (trasa nie jest jeszcze ogłoszona)",
+        when="Co roku na początku maja, w niedzielę",
+        dates=("2027-05-09", "2027-05-09"), note="Start o 13:00. Termin edycji 2027 podał organizator, który przy biegu w Poznaniu pokazuje „Brak miejsc”.",
+        desc=["Bieg charytatywny, który na całym świecie startuje w tym samym czasie. Nie ma stałej mety: za uczestnikami rusza Samochód Pościgowy i bieg kończy się, gdy ich dogoni. Na trasie mile widziane są też osoby na wózkach.",
+              "Według organizatora 100% opłat startowych trafia na badania nad leczeniem urazów rdzenia kręgowego. Trasę w Poznaniu organizator ogłosi bliżej biegu."],
+        link=("wingsforlifeworldrun.com", "https://www.wingsforlifeworldrun.com/pl/locations/poznan"),
+        sources=[("Wings for Life World Run (organizator): Poznań", "https://www.wingsforlifeworldrun.com/pl/locations/poznan")],
     ),
 ]
 
