@@ -193,7 +193,7 @@ TRIPS2 = [
         img="giecz", img_alt="Rekonstrukcja osady wczesnośredniowiecznej w Gieczu o zachodzie słońca: palisada, drewniane chaty, namioty i odwiedzający",
         short="Gród pierwszych Piastów z fundamentami palatium, drewnianym kościołem z XVIII wieku i rekonstrukcją osady. We wtorki wstęp bezpłatny.",
         badge="Wt wstęp wolny",
-        status=("warning", "Od 2 listopada do 20 grudnia rezerwat jest czynny tylko od wtorku do piątku, w godz. 9:00–15:00. W soboty i niedziele oraz od 21 grudnia do 2 marca jest zamknięty."),
+        status=("warning", "Od 21 grudnia do 2 marca rezerwat jest zamknięty."),
         desc="Rezerwat archeologiczny z grodem pierwszych Piastów w Gieczu. We wtorki wstęp bezpłatny. Bilety: normalny 13 zł, ulgowy 8 zł. Adres: Giecz 100, Dominowo.",
         lead="Rezerwat Archeologiczny Gród Wczesnopiastowski w Gieczu to oddział Muzeum Pierwszych Piastów na Lednicy. Muzeum opisuje Giecz jako potężny gród piastowski, jedyny z warowni pierwszych Piastów o archeologicznie poświadczonych korzeniach sprzed powstania państwa.",
         sections=[

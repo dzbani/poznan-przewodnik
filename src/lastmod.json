@@ -124,8 +124,8 @@
 "hash": "226a313d58d9054030d54679d3472022"
 },
 "atrakcje/giecz.html": {
-"date": "2026-12-09",
-"hash": "436ba625e7d360688bf096ff1cf30799"
+"date": "2026-12-21",
+"hash": "8742e43b3daefd42563898d98a8d1b70"
 },
 "atrakcje/grod-pobiedziska.html": {
 "date": "2026-12-09",
@@ -816,8 +816,8 @@
 "hash": "572289406bb4ae81b62ad7cb0d3ff459"
 },
 "en/attractions/giecz.html": {
-"date": "2026-12-09",
-"hash": "94201de439e753c9c391abb8f362cfe3"
+"date": "2026-12-21",
+"hash": "47f76635f78730351bfb7a4eb1df7832"
 },
 "en/attractions/grod-pobiedziska.html": {
 "date": "2026-12-09",
@@ -1380,24 +1380,24 @@
 "hash": "2d0cfd49f77e6669eaa59934962e255c"
 },
 "en/calendar.html": {
-"date": "2026-12-20",
-"hash": "03b96e52675b1074a7aa1039ec61893b"
+"date": "2026-12-21",
+"hash": "85e05a713f4f149da1a85b8fb194eca6"
 },
 "en/changes.html": {
-"date": "2026-12-14",
-"hash": "2577b80a60b22f5bd2d36f3cfeae3008"
+"date": "2026-12-21",
+"hash": "f44e14b76231e140c78b0e510a561a12"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-09",
 "hash": "8f22fbcc760339e16c7296dd015eb203"
 },
 "en/how-we-verify.html": {
-"date": "2026-12-20",
-"hash": "60a6fe113b1f9dd4d4e97c6b15b4c17e"
+"date": "2026-12-21",
+"hash": "ffbbd23db65ca381a9ea8046c0dd2c65"
 },
 "en/index.html": {
-"date": "2026-12-20",
-"hash": "fad147fdb968e0c4ba1a626562337455"
+"date": "2026-12-21",
+"hash": "80a039b1b2008309eea0f538e8e9fe8d"
 },
 "en/map.html": {
 "date": "2026-12-09",
@@ -1432,24 +1432,24 @@
 "hash": "111b1550c69ce52c99c69244838aef3e"
 },
 "index.html": {
-"date": "2026-12-20",
-"hash": "39ba270d8908d8ce81c8e071b68304ac"
+"date": "2026-12-21",
+"hash": "4d1b930782af74aa7f36b54623b3b72e"
 },
 "informacje.html": {
 "date": "2026-12-09",
 "hash": "295869dec3ec22e93c1d4ab92e0d7dca"
 },
 "jak-weryfikujemy.html": {
-"date": "2026-12-20",
-"hash": "6d8c128354e75a1f9a5248b75bcdfc47"
+"date": "2026-12-21",
+"hash": "40c5afb52089dc401a6b62965fef5063"
 },
 "jarmark-swiateczny.html": {
 "date": "2026-12-09",
 "hash": "56b0cbbd65dac21aed27a65e45474f11"
 },
 "kalendarz.html": {
-"date": "2026-12-20",
-"hash": "9479e35b61e92977f9aedb78d7ee8951"
+"date": "2026-12-21",
+"hash": "16d9a529fd571f8b371776d672a77eef"
 },
 "mapa.html": {
 "date": "2026-12-09",
@@ -1484,7 +1484,7 @@
 "hash": "b89b3131823611c792a034cda5f7156d"
 },
 "zmiany.html": {
-"date": "2026-12-14",
-"hash": "afbf5304d1b9d91e4edb8001393b7751"
+"date": "2026-12-21",
+"hash": "0014dca5f8be440d222d37f3961bc8bb"
 }
 }
