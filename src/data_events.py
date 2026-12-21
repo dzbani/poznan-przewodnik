@@ -553,5 +553,15 @@ CALENDAR = [
         link=("wingsforlifeworldrun.com", "https://www.wingsforlifeworldrun.com/pl/locations/poznan"),
         sources=[("Wings for Life World Run (organizator): Poznań", "https://www.wingsforlifeworldrun.com/pl/locations/poznan")],
     ),
+    dict(
+        id="recordowa-dziesiatka", month=3, name="Recordowa Dziesiątka i Nocna Recordowa Piątka", place="ul. abpa Baraniaka i tor regatowy Malta",
+        when="Co roku w marcu",
+        dates=("2027-03-13", "2027-03-14"), note="W 2027 roku 23. Recordowa Dziesiątka (14 marca, start o 12:00) i 13. Nocna Recordowa Piątka (13 marca).",
+        desc=["Bieg uliczny na 10 km po asfalcie, z trasą z atestem PZLA i AIMS. Start jest na ul. abpa Baraniaka, a meta na torze regatowym Malta. Limit czasu to 100 minut. Dzień wcześniej odbywa się bieg na 5 km, a medale z obu dystansów tworzą komplet.",
+              "Według regulaminu jest 6000 pakietów, razem z rywalizacją wirtualną, a zapisy internetowe na 10 km trwają do 10 marca 2027. Opłata za 10 km w Poznaniu wynosi od 75 do 99 zł, zależnie od kolejności zgłoszeń, za 5 km 65 zł, a za oba dystanse 140 zł.",
+              "W dniu biegu na 10 km ulice na trasie mają być zamknięte w godzinach 10:00–14:00."],
+        link=("recordowadziesiatka.pl", "https://recordowadziesiatka.pl/"),
+        sources=[("Recordowa Dziesiątka (organizator): regulamin 2027", "http://maniacka.kbmaniac.pl/wp-content/uploads/2026/10/23Recordowaregulamin2027akt1.pdf")],
+    ),
 ]
 

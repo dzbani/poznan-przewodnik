@@ -445,5 +445,14 @@ CAL_EN = {
         desc=["A charity run that starts at the same moment all over the world. There is no fixed finish line: a Catcher Car sets off after the participants and your run ends when it catches you. Wheelchair users are welcome too.",
               "According to the organiser, 100% of entry fees go to research into treating spinal cord injuries. The Poznań route will be announced closer to the run."],
     ),
+    "recordowa-dziesiatka": dict(
+        name="Recordowa Dziesiątka and Night Recordowa Piątka",
+        place="Abp. Baraniaka Street and the Malta regatta course",
+        when="Every year in March",
+        note="In 2027: the 23rd Recordowa Dziesiątka (14 March, start at 12:00) and the 13th Night Recordowa Piątka (13 March).",
+        desc=["A 10 km road race on asphalt, on a course certified by PZLA (the Polish Athletics Association) and AIMS. It starts on Abp. Baraniaka Street and finishes at the Malta regatta course. The time limit is 100 minutes. A 5 km race is held the day before, and the medals from the two distances form a set.",
+              "According to the rules there are 6,000 entries, including the virtual race, and online registration for the 10 km is open until 10 March 2027. The 10 km in Poznań costs PLN 75 to 99 depending on the order of registration, the 5 km PLN 65, and both distances PLN 140.",
+              "On the day of the 10 km race, streets on the route are expected to be closed from 10:00 to 14:00."],
+    ),
 }
 
