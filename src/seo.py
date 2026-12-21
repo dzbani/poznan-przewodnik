@@ -56,6 +56,17 @@ TITLE_OVERRIDE = {
     "stadion": "Zwiedzanie stadionu Lecha Poznań – bilety i godziny",
     "niewidzialna-ulica": "Niewidzialna Ulica Poznań – wystawa w ciemności, bilety",
     "taras-widokowy-collegium-altum": "Taras widokowy w Poznaniu – Collegium Altum UEP, bilety",
+    # 21.12.2026: skrócone tytuły kart z długimi tytułami (>65 zn.), poza grupą porównawczą (plac-wolnosci, okraglak, teatr-wielki, termy-maltanskie).
+    "ostrow-tumski": "Ostrów Tumski i Archikatedra – godziny, bilety, dojazd",
+    "zamek-krolewski": "Zamek Królewski w Poznaniu – bilety, godziny, wieża widokowa",
+    "brama-poznania": "Brama Poznania ICHOT – bilety, godziny, dojazd",
+    "rogalowe-muzeum": "Rogalowe Muzeum Poznania – bilety, godziny, dojazd",
+    "fort-vii": "Fort VII – Muzeum Martyrologii Wielkopolan, bilety i godziny",
+    "rogalin": "Pałac w Rogalinie – bilety, godziny, dojazd z Poznania",
+    "kolejka-maltanka": "Kolejka Parkowa Maltanka – godziny, bilety, dojazd",
+    "muzeum-wojskowe": "Wielkopolskie Muzeum Wojskowe – bilety, godziny, dojazd",
+    "muzeum-narodowe": "Muzeum Narodowe w Poznaniu – godziny, bilety, dojazd",
+    "zamek-cesarski": "Zamek Cesarski w Poznaniu – godziny, bilety, dojazd",
 }
 
 
