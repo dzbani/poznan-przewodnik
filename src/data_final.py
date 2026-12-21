@@ -67,10 +67,9 @@ FINAL = [
         address="ul. Lechicka 59, 60-681 Poznań (naprzeciwko Poznań Plazy)",
         hours=[("Zwiedzanie", "ostatnia sobota miesiąca, wejścia 12:00 i 15:00"), ("Termin", "potwierdź telefonicznie lub mailowo: źródła różnią się co do sezonu"), ("Grupy (od 15 osób)", "inne dni po kontakcie")],
         tickets=[("Normalny", "15 zł"), ("Ulgowy", "10 zł")],
-        phone="+48 506 737 222", www=("kernwerk.pl", "https://www.kernwerk.pl/"),
+        phone="+48 506 737 222", www=None,
         credit="fort-va",
         sources=[("poznan.pl: Fort Va Bonin", "https://www.poznan.pl/mim/turystyka/fortyfikacje,poi,2575/-,52714.html"),
-                 ("Stowarzyszenie Kernwerk: Fort Va", "https://www.kernwerk.pl/"),
                  ("Poznański Szlak Forteczny: Fort Va", "http://www.twierdza.poznan.pl/fort5a/")],
     ),
     dict(

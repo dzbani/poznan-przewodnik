@@ -66,9 +66,9 @@ SOURCES = [
     ("Betlejem Poznańskie (organizator): terminy i program 2026/27", "https://betlejempoznanskie.pl/"),
     ("PIK Poznań: Jarmark Bożonarodzeniowy – Betlejem Poznańskie", "https://pik.poznan.pl/jarmark-bozonarodzeniowy-betlejem-poznanskie/"),
     ("Jarmark Świąteczny na Targach (organizator)", "https://jarmark.poznan.pl/pl/"),
-    ("Jarmark na Targach: atrakcje i ceny", "http://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/atrakcje-na-jarmarku/"),
-    ("Jarmark na Targach: kalendarium wydarzeń", "http://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/kalendarium-wydarzen/"),
-    ("Jarmark na Targach: co, gdzie, kiedy (godziny, parking)", "http://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/co-gdzie-kiedy/"),
+    ("Jarmark na Targach: atrakcje i ceny", "https://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/atrakcje-na-jarmarku/"),
+    ("Jarmark na Targach: kalendarium wydarzeń", "https://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/kalendarium-wydarzen/"),
+    ("Jarmark na Targach: co, gdzie, kiedy (godziny, parking)", "https://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/co-gdzie-kiedy/"),
     ("Estrada Poznańska: warunki konkursu na Betlejem 2026–2029 (terminy edycji)", "https://www.estrada.poznan.pl/content/uploads/2026/06/warunki-konkursu-Betlejem-2026-2029.doc"),
 ]
 

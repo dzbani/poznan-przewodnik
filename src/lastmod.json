@@ -44,8 +44,8 @@
 "hash": "cf70da5e5a65a32af641a1a7269ec9bb"
 },
 "atrakcje/cytadela.html": {
-"date": "2026-12-09",
-"hash": "8feb77c73db5a18cc65ad706b13d8e93"
+"date": "2026-12-21",
+"hash": "4b4a1c6c31c664abeb09ace7f8c4d193"
 },
 "atrakcje/czmoniec-bobrowy-szlak.html": {
 "date": "2026-12-09",
@@ -104,8 +104,8 @@
 "hash": "0af6c2c712898265db12cb1864571d58"
 },
 "atrakcje/fort-va.html": {
-"date": "2026-12-09",
-"hash": "0f54cda9a39f8d847bda4d20e6e92e30"
+"date": "2026-12-21",
+"hash": "e95d305ba39f88a738a5ece96d674baa"
 },
 "atrakcje/fort-vii.html": {
 "date": "2026-12-11",
@@ -148,8 +148,8 @@
 "hash": "59d27d83f219534349acb7ab303974dc"
 },
 "atrakcje/jezyce.html": {
-"date": "2026-12-09",
-"hash": "eee08e6deb89a69a958df324899548a2"
+"date": "2026-12-21",
+"hash": "700d443eeb25322620d5fae0b89ae2f2"
 },
 "atrakcje/katedra-gniezno.html": {
 "date": "2026-12-09",
@@ -272,8 +272,8 @@
 "hash": "fdee57d353b10961eee75b7eb0dc0a53"
 },
 "atrakcje/most-biskupa-jordana.html": {
-"date": "2026-12-09",
-"hash": "d46661a7a74ea081c76bb346ae7dfcf8"
+"date": "2026-12-21",
+"hash": "5b81a4479ab621b727a28e1a299dd483"
 },
 "atrakcje/mppp-gniezno.html": {
 "date": "2026-12-09",
@@ -736,8 +736,8 @@
 "hash": "fd003e523ff8321a973f14e974e74ba7"
 },
 "en/attractions/cytadela.html": {
-"date": "2026-12-09",
-"hash": "9ea06fa7d8e1447a0c929f3ba787fff6"
+"date": "2026-12-21",
+"hash": "a82b29ed08a05deff94b0e8ed76e5684"
 },
 "en/attractions/czmoniec-bobrowy-szlak.html": {
 "date": "2026-12-09",
@@ -796,8 +796,8 @@
 "hash": "8125b1d6474816f7f02c9f7909d843e0"
 },
 "en/attractions/fort-va.html": {
-"date": "2026-12-09",
-"hash": "0c9e23e445d3355c857c8c60f2fd638a"
+"date": "2026-12-21",
+"hash": "f6ad641aa771533d0df7c56f29d042c8"
 },
 "en/attractions/fort-vii.html": {
 "date": "2026-12-11",
@@ -840,8 +840,8 @@
 "hash": "bd5f265ace789dcb5fa9218887b4896d"
 },
 "en/attractions/jezyce.html": {
-"date": "2026-12-09",
-"hash": "f3f415ceb186d641ee3c05192e507d7a"
+"date": "2026-12-21",
+"hash": "d121f831df3e7e6f9f9ab44ed3e15b21"
 },
 "en/attractions/katedra-gniezno.html": {
 "date": "2026-12-09",
@@ -964,8 +964,8 @@
 "hash": "ae0641df7f06cf5c2e765453c8628951"
 },
 "en/attractions/most-biskupa-jordana.html": {
-"date": "2026-12-09",
-"hash": "7b4784844849578a62c71fc6e16ad28a"
+"date": "2026-12-21",
+"hash": "8136dbba093638cf6f6de3135f785ea5"
 },
 "en/attractions/mppp-gniezno.html": {
 "date": "2026-12-09",
@@ -1381,7 +1381,7 @@
 },
 "en/calendar.html": {
 "date": "2026-12-21",
-"hash": "9e6f9b353f00be69ca6eb807735867cf"
+"hash": "0e2bcb2ebab3bb38fe80d31091d08444"
 },
 "en/changes.html": {
 "date": "2026-12-21",
@@ -1389,7 +1389,7 @@
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
-"hash": "49a5106646db05b48f5b8fe6536ca92f"
+"hash": "597bcc2b9cc4427890cd53298d0335b5"
 },
 "en/how-we-verify.html": {
 "date": "2026-12-21",
@@ -1408,8 +1408,8 @@
 "hash": "585fb8f5e3d96785fc9c80a8fa25cf4b"
 },
 "en/photo-credits.html": {
-"date": "2026-12-10",
-"hash": "92d96ca6b0d50dd361a4373991a6ca6d"
+"date": "2026-12-21",
+"hash": "b7080a8b10a504947f6eb7b018cc5b20"
 },
 "en/plans.html": {
 "date": "2026-12-21",
@@ -1445,11 +1445,11 @@
 },
 "jarmark-swiateczny.html": {
 "date": "2026-12-21",
-"hash": "6065e4e3f77f3c5fcea2d114815345c5"
+"hash": "efb756d64fbf1356cbcdd691d1f2d2ef"
 },
 "kalendarz.html": {
 "date": "2026-12-21",
-"hash": "ee87d07985f271d342ca74680aee197a"
+"hash": "639c0029c0603efc6c6d7882495e6d34"
 },
 "mapa.html": {
 "date": "2026-12-09",
@@ -1480,8 +1480,8 @@
 "hash": "c7d9450e2d8d4d1151deff405f500872"
 },
 "zdjecia.html": {
-"date": "2026-12-10",
-"hash": "b89b3131823611c792a034cda5f7156d"
+"date": "2026-12-21",
+"hash": "854d22c5626f9809e9d510aa1d5522fc"
 },
 "zmiany.html": {
 "date": "2026-12-21",

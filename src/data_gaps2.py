@@ -86,7 +86,7 @@ GAPS2 = [
         credit="most-biskupa-jordana",
         sources=[
             ("poznan.pl: Most Cybiński (Most Biskupa Jordana) – projekt ZPORR", "https://www.poznan.pl/mim/wortals/czerwiec56/-,p,1025,5634,9345.html"),
-            ("Urząd Miasta Poznania: folder „Most Biskupa Jordana szansą dla Śródki” (PDF)", "https://www.poznan.pl/mim/public/wortals/attachments.att?co=show&instance=1017&parent=35557&lang=pl&id=72403"),
+            ("Urząd Miasta Poznania: folder „Most Biskupa Jordana szansą dla Śródki” (PDF)", "https://www.poznan.pl/mim/wortals/attachments.att?co=show&instance=1017&parent=35557&lang=pl&id=72403"),
         ],
         checked="06.10.2026",
     ),

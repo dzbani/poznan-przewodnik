@@ -341,7 +341,7 @@ CALENDAR = [
               "Limit wynosi 500 zawodników. Opłata przez internet do 22 grudnia to 89 zł, a w dniu biegu, jeśli zostaną miejsca, 130 zł gotówką. Biuro zawodów w hangarach nad jeziorem działa 27 grudnia od 9:30 do 11:55. Nie wolno startować z kijami, na wózkach, rolkach ani rowerach."],
         link=("wtkkf.pl", "https://wtkkf.pl/regulamin-biegu-sylwestrowego-2026-nowy-konkurs/"),
         sources=[("Wielkopolskie TKKF (organizator): regulamin 42. Biegu Sylwestrowego", "https://wtkkf.pl/wp-content/uploads/2026/07/regulamin-2026-linki.pdf"),
-                 ("plus-timing.pl: zgłoszenia", "https://plus-timing.pl/zgloszenia/bieg-sylwestrowy-2026")],
+                 ("plus-timing.pl: zgłoszenia", "https://plus-timing.pl/zgloszenia/bieg-sylwestrowy-2026/")],
     ),
     dict(
         id="bieg-noworoczny", month=1, name="Poznański Bieg Noworoczny", place="Jezioro Rusałka",
@@ -540,9 +540,9 @@ CALENDAR = [
         dates=("2027-11-09", "2027-11-14"), note="Termin 4. edycji (2027) podała Estrada Poznańska. Miejsc i biletów na tę edycję jeszcze nie ogłoszono.",
         desc=["Festiwal filmów brytyjskich organizowany przez Estradę Poznańską. W programie są premiery, retrospektywy, kino gatunkowe i filmy familijne.",
               "W 2026 roku 3. edycja trwała od 10 do 15 listopada, m.in. w kinach Muza, Pałacowym i Rialto."],
-        link=("britishfilmfestival.pl", "https://britishfilmfestival.pl/"),
+        link=("britishfilmfestival.pl", "https://www.britishfilmfestival.pl/"),
         sources=[("Estrada Poznańska: 4. British Film Festival", "https://www.estrada.poznan.pl/event/4-british-film-festival/"),
-                 ("British Film Festival: o festiwalu", "https://britishfilmfestival.pl/festiwal/o-festiwalu")],
+                 ("British Film Festival: o festiwalu", "https://www.britishfilmfestival.pl/festiwal/o-festiwalu")],
     ),
     dict(
         id="wings-for-life", month=5, name="Wings for Life World Run", place="Poznań (trasa nie jest jeszcze ogłoszona)",
