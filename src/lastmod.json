@@ -404,8 +404,8 @@
 "hash": "fc2376e2c82ebf73a76d73d2bf1dda45"
 },
 "atrakcje/ostrow-lednicki.html": {
-"date": "2026-12-09",
-"hash": "9e8e5ac2f3711145860a15fd6de9c47d"
+"date": "2026-12-21",
+"hash": "8e92c2e5e31105ecc4031f73651832b5"
 },
 "atrakcje/ostrow-tumski.html": {
 "date": "2026-12-09",
@@ -656,8 +656,8 @@
 "hash": "da8b0782733b6e870179fadce400a319"
 },
 "atrakcje/wpe-dziekanowice.html": {
-"date": "2026-12-09",
-"hash": "8bbb4b98f6dbd78628b51f306ae86071"
+"date": "2026-12-21",
+"hash": "7aa68fa193df6985da424751b2906683"
 },
 "atrakcje/wpn.html": {
 "date": "2026-12-09",
@@ -1096,8 +1096,8 @@
 "hash": "2592782e70cce464d8d206386a01b71b"
 },
 "en/attractions/ostrow-lednicki.html": {
-"date": "2026-12-09",
-"hash": "b931f4a57805ccd9c1d5d991dcb260c4"
+"date": "2026-12-21",
+"hash": "cc67688024cf5cb823dcce0be0be2c8d"
 },
 "en/attractions/ostrow-tumski.html": {
 "date": "2026-12-09",
@@ -1348,8 +1348,8 @@
 "hash": "7d42971e093290cf2eb2d754123d462c"
 },
 "en/attractions/wpe-dziekanowice.html": {
-"date": "2026-12-09",
-"hash": "775b7e063f7ac0af8a10370eac49d529"
+"date": "2026-12-21",
+"hash": "95a35204d8851bc62fa27f0062c79f81"
 },
 "en/attractions/wpn.html": {
 "date": "2026-12-09",
@@ -1385,11 +1385,11 @@
 },
 "en/changes.html": {
 "date": "2026-12-21",
-"hash": "f44e14b76231e140c78b0e510a561a12"
+"hash": "bf31ae2b71ee52eb69ba650abfda9bf8"
 },
 "en/christmas-markets.html": {
-"date": "2026-12-09",
-"hash": "8f22fbcc760339e16c7296dd015eb203"
+"date": "2026-12-21",
+"hash": "49a5106646db05b48f5b8fe6536ca92f"
 },
 "en/how-we-verify.html": {
 "date": "2026-12-21",
@@ -1412,8 +1412,8 @@
 "hash": "92d96ca6b0d50dd361a4373991a6ca6d"
 },
 "en/plans.html": {
-"date": "2026-12-09",
-"hash": "5826f847369e6d728860d0750f2eade8"
+"date": "2026-12-21",
+"hash": "d84c1c60addb44383e81b7485b1c7cab"
 },
 "en/practical.html": {
 "date": "2026-12-09",
@@ -1433,7 +1433,7 @@
 },
 "index.html": {
 "date": "2026-12-21",
-"hash": "4d9feb30ab7c54a5e7b522daffce2c6e"
+"hash": "f2770db1d02de6a5837b1b7a49227d15"
 },
 "informacje.html": {
 "date": "2026-12-09",
@@ -1444,8 +1444,8 @@
 "hash": "40c5afb52089dc401a6b62965fef5063"
 },
 "jarmark-swiateczny.html": {
-"date": "2026-12-09",
-"hash": "56b0cbbd65dac21aed27a65e45474f11"
+"date": "2026-12-21",
+"hash": "6065e4e3f77f3c5fcea2d114815345c5"
 },
 "kalendarz.html": {
 "date": "2026-12-21",
@@ -1464,8 +1464,8 @@
 "hash": "ed4c6c9d4169c4836aa90889581ab703"
 },
 "plany.html": {
-"date": "2026-12-09",
-"hash": "acd88fb1507f3e015469251118004345"
+"date": "2026-12-21",
+"hash": "f837ede1854cdf1f40aeb3edcdb8f856"
 },
 "prywatnosc.html": {
 "date": "2026-12-09",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2026-12-21",
-"hash": "0014dca5f8be440d222d37f3961bc8bb"
+"hash": "2234201fe06586cd1f01183208cf828d"
 }
 }

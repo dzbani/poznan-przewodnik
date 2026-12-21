@@ -94,7 +94,7 @@ PLANS = [
       ("ostrow-tumski", "popołudnie", "Archikatedrę zwiedzisz w dni powszednie do 16:00, więc zacznij od niej przed zmrokiem. Godzin zwiedzania krypt i wieży po 15 listopada nie ma w naszych źródłach, więc zapytaj na miejscu."),
       ("brama-poznania", "późne popołudnie", "Multimedialna ekspozycja o początkach państwa, otwarta do 18:00 lub 19:00."),
       ("stary-browar", "wieczór", "Czynny od poniedziałku do soboty do 21:00, w niedziele większość lokali jest zamknięta. Jest tu Pop Culture Gallery i rzeźby.")],
-     "Maltanka po sezonie nie kursuje, a Nowe Zoo w listopadzie–lutym jest czynne tylko 9:00–16:00. W poniedziałek Zamek Królewski i Brama Poznania są nieczynne, a w święta godziny bywają inne. Jarmark Świąteczny na Targach trwa od 14.11.2026 do 20.12.2026."),
+     "Maltanka po sezonie nie kursuje, a Nowe Zoo w listopadzie–lutym jest czynne tylko 9:00–16:00. W poniedziałek Zamek Królewski i Brama Poznania są nieczynne, a w święta godziny bywają inne. Jarmark Świąteczny na Targach trwał od 14.11.2026 do 20.12.2026 i już się zakończył."),
     ("za-darmo", "Za darmo",
      "Przy ograniczonym budżecie",
      "Wiele najpiękniejszych miejsc zwiedzisz bez biletu. We wtorki część muzeów ma wstęp wolny.",

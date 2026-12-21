@@ -456,7 +456,7 @@ def build_index():
                     for pid, t, who, *_ in PLANS)
     season_end = "2027-01-06"
     season_banner = (f'''<section class="wrap season-banner" data-season-end="{season_end}" aria-label="Sezon świąteczny">
-  <p><strong>Jarmarki świąteczne w Poznaniu:</strong> Betlejem Poznańskie na Placu Wolności i Starym Rynku do 6 stycznia, jarmark na Targach do 20 grudnia.
+  <p><strong>Jarmarki świąteczne w Poznaniu:</strong> Betlejem Poznańskie na Placu Wolności i Starym Rynku do 6 stycznia (jarmark na Targach zakończył się 20 grudnia).
   <a href="jarmark-swiateczny.html">Terminy, godziny i program {icon('arrow')}</a></p>
 </section>''' if datetime.date.today().isoformat() <= season_end else "")
     body = f"""

@@ -8,14 +8,14 @@ MARKETS_CHECKED = "07.12.2026"
 # Każdy jarmark: (id, nazwa, slug karty miejsca albo None, terminy, godziny, adres/dojazd)
 PL = dict(
     title="Jarmark świąteczny Poznań 2026 – terminy, godziny, atrakcje",
-    desc="Jarmarki bożonarodzeniowe w Poznaniu 2026/27: Betlejem Poznańskie na Placu Wolności i Starym Rynku (do 6 stycznia) i Jarmark na Targach (do 20 grudnia). Godziny, atrakcje, ceny.",
+    desc="Jarmarki bożonarodzeniowe w Poznaniu 2026/27: Betlejem Poznańskie na Placu Wolności i Starym Rynku (do 6 stycznia). Jarmark na Targach zakończył się 20 grudnia. Godziny, atrakcje, ceny.",
     h1="Jarmarki świąteczne w Poznaniu 2026/27",
-    lead="W Poznaniu działają dwa duże jarmarki bożonarodzeniowe: Betlejem Poznańskie w ścisłym centrum, na Placu Wolności i Starym Rynku (do 6 stycznia 2027), oraz Jarmark Świąteczny na Targach, przy dworcu Poznań Główny (do 20 grudnia 2026).",
+    lead="W Poznaniu działają dwa duże jarmarki bożonarodzeniowe: Betlejem Poznańskie w ścisłym centrum, na Placu Wolności i Starym Rynku (do 6 stycznia 2027), oraz Jarmark Świąteczny na Targach, przy dworcu Poznań Główny (zakończył się 20 grudnia 2026).",
     summary_h="W skrócie",
     summary=[
         ("Plac Wolności (Betlejem Poznańskie)", "20 listopada 2026 – 6 stycznia 2027", "Stoiska czynne 11:00–21:00 (według PIK).", "plac-wolnosci"),
         ("Stary Rynek (Betlejem Poznańskie)", "21 listopada 2026 – 6 stycznia 2027", "Godzin organizator nie podaje na stronie.", "stary-rynek"),
-        ("Międzynarodowe Targi Poznańskie (Jarmark Świąteczny na Targach)", "14 listopada – 20 grudnia 2026", "Wt–czw 15:00–21:00, pt–sob 11:00–22:00, nd 11:00–21:00, w poniedziałki nieczynne.", None),
+        ("Międzynarodowe Targi Poznańskie (Jarmark Świąteczny na Targach)", "14 listopada – 20 grudnia 2026 (zakończony)", "Wt–czw 15:00–21:00, pt–sob 11:00–22:00, nd 11:00–21:00, w poniedziałki nieczynne.", None),
     ],
     entry_note="Strony organizatorów nie podają biletu wstępu na teren jarmarków. Płatne są poszczególne atrakcje, np. karuzele i koło widokowe.",
     sections=[
@@ -33,7 +33,7 @@ PL = dict(
             "Organizator nie przypisuje każdego wydarzenia do konkretnego placu. Pełny program jest na betlejempoznanskie.pl.",
         ]),
         ("targi", "Jarmark Świąteczny na Targach (MTP)", [
-            "Jarmark na terenie Międzynarodowych Targów Poznańskich, ul. Głogowska 10, kilka minut pieszo od dworca Poznań Główny. Organizuje go Grupa MTP. Obok jest parking PWK (ul. Głogowska 12, 650 miejsc na trzech poziomach).",
+            "Jarmark na terenie Międzynarodowych Targów Poznańskich, ul. Głogowska 10, kilka minut pieszo od dworca Poznań Główny. Organizuje go Grupa MTP. Edycja 2026 zakończyła się 20 grudnia; poniżej zostawiamy jej opis jako punkt odniesienia. Obok jest parking PWK (ul. Głogowska 12, 650 miejsc na trzech poziomach).",
             "Atrakcje i ceny według organizatora (cennik może się zmienić): Młyńskie Koło o wysokości 50 m (30 zł, dzieci do 6 lat 25 zł), Booster Maxxx o wysokości 55 m (60 zł), karuzele Choinka i Reniferki (25 zł od osoby), Pociąg z Mikołajem (25 zł), autodrom (30 zł za samochód) i 16-metrowa choinka.",
             "Na scenie: w środy 9 i 16 grudnia Silent Disco (19:00–21:00), w czwartki 10 i 17 grudnia karaoke (18:30–20:30), w piątki 11 i 18 grudnia DJ set (18:30), a w weekendy 12–13 i 19–20 grudnia koncerty i pokazy (od 13:00).",
         ]),
@@ -52,7 +52,7 @@ PL = dict(
     card_link="Godziny, dojazd i opis miejsca",
     faq=[
         ("Do kiedy trwa jarmark świąteczny w Poznaniu w 2026 roku?",
-         "Betlejem Poznańskie trwa na Placu Wolności od 20 listopada 2026 do 6 stycznia 2027, a na Starym Rynku od 21 listopada 2026 do 6 stycznia 2027. Jarmark Świąteczny na Targach trwa od 14 listopada do 20 grudnia 2026."),
+         "Betlejem Poznańskie trwa na Placu Wolności od 20 listopada 2026 do 6 stycznia 2027, a na Starym Rynku od 21 listopada 2026 do 6 stycznia 2027. Jarmark Świąteczny na Targach trwał od 14 listopada do 20 grudnia 2026 i już się zakończył."),
         ("Czy wstęp na jarmarki w Poznaniu jest płatny?",
          "Strony organizatorów nie podają biletu wstępu na teren jarmarków. Płatne są poszczególne atrakcje, np. karuzele i koło widokowe."),
         ("W jakich godzinach działa Jarmark Świąteczny na Targach?",
@@ -74,14 +74,14 @@ SOURCES = [
 
 EN = dict(
     title="Poznań Christmas markets 2026 – dates, opening hours, attractions",
-    desc="Christmas markets in Poznań 2026/27: Betlejem Poznańskie on Plac Wolności and the Old Market Square (until 6 January) and the market at the Poznań fairgrounds (until 20 December). Hours, rides, prices.",
+    desc="Christmas markets in Poznań 2026/27: Betlejem Poznańskie on Plac Wolności and the Old Market Square (until 6 January). The market at the Poznań fairgrounds ended on 20 December. Hours, rides, prices.",
     h1="Christmas markets in Poznań 2026/27",
-    lead="Poznań has two large Christmas markets: Betlejem Poznańskie (Poznań Bethlehem) right in the centre, on Plac Wolności and the Old Market Square (until 6 January 2027), and the Christmas Market at the Poznań International Fair, next to Poznań Główny station (until 20 December 2026).",
+    lead="Poznań has two large Christmas markets: Betlejem Poznańskie (Poznań Bethlehem) right in the centre, on Plac Wolności and the Old Market Square (until 6 January 2027), and the Christmas Market at the Poznań International Fair, next to Poznań Główny station (ended on 20 December 2026).",
     summary_h="At a glance",
     summary=[
         ("Plac Wolności (Betlejem Poznańskie)", "20 November 2026 – 6 January 2027", "Stalls open 11:00–21:00 (according to the city tourist information centre).", "plac-wolnosci"),
         ("Old Market Square (Betlejem Poznańskie)", "21 November 2026 – 6 January 2027", "The organiser does not give opening hours on its website.", "stary-rynek"),
-        ("Poznań International Fair (Christmas Market at the fairgrounds)", "14 November – 20 December 2026", "Tue–Thu 15:00–21:00, Fri–Sat 11:00–22:00, Sun 11:00–21:00, closed on Mondays.", None),
+        ("Poznań International Fair (Christmas Market at the fairgrounds)", "14 November – 20 December 2026 (ended)", "Tue–Thu 15:00–21:00, Fri–Sat 11:00–22:00, Sun 11:00–21:00, closed on Mondays.", None),
     ],
     entry_note="The organisers' websites do not mention an entrance ticket to the market grounds. Individual attractions, such as the carousels and the observation wheel, are paid.",
     sections=[
@@ -99,7 +99,7 @@ EN = dict(
             "The organiser does not assign every event to a specific square. The full programme is on betlejempoznanskie.pl (in Polish).",
         ]),
         ("targi", "Christmas Market at the Poznań International Fair (MTP)", [
-            "The market is held on the grounds of the Poznań International Fair, ul. Głogowska 10, a few minutes' walk from Poznań Główny station. It is organised by the MTP Group. Next to it is the PWK car park (ul. Głogowska 12, 650 spaces on three levels).",
+            "The market is held on the grounds of the Poznań International Fair, ul. Głogowska 10, a few minutes' walk from Poznań Główny station. It is organised by the MTP Group. The 2026 edition ended on 20 December; the description below is kept for reference. Next to it is the PWK car park (ul. Głogowska 12, 650 spaces on three levels).",
             "Attractions and prices according to the organiser (prices may change): the 50-metre Młyńskie Koło observation wheel (30 zł, children up to 6 years 25 zł), the 55-metre Booster Maxxx (60 zł), the Choinka and Reniferki carousels (25 zł per person), the Santa train (25 zł), bumper cars (30 zł per car) and a 16-metre Christmas tree.",
             "On the stage: Silent Disco on Wednesdays 9 and 16 December (19:00–21:00), karaoke on Thursdays 10 and 17 December (18:30–20:30), a DJ set on Fridays 11 and 18 December (18:30), and concerts and shows on the weekends of 12–13 and 19–20 December (from 13:00).",
         ]),
@@ -118,7 +118,7 @@ EN = dict(
     card_link="Hours, directions and description",
     faq=[
         ("When do the Christmas markets in Poznań run in 2026?",
-         "Betlejem Poznańskie runs on Plac Wolności from 20 November 2026 to 6 January 2027 and on the Old Market Square from 21 November 2026 to 6 January 2027. The Christmas Market at the Poznań International Fair runs from 14 November to 20 December 2026."),
+         "Betlejem Poznańskie runs on Plac Wolności from 20 November 2026 to 6 January 2027 and on the Old Market Square from 21 November 2026 to 6 January 2027. The Christmas Market at the Poznań International Fair ran from 14 November to 20 December 2026 and has ended."),
         ("Is there an entrance fee for the Christmas markets in Poznań?",
          "The organisers' websites do not mention an entrance ticket to the market grounds. Individual attractions, such as the carousels and the observation wheel, are paid."),
         ("What are the opening hours of the Christmas Market at the fairgrounds?",

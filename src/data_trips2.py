@@ -112,7 +112,7 @@ TRIPS2 = [
                 "Bilety sprzedaje się do 45 minut przed zamknięciem ekspozycji, a bilety z audioprzewodnikiem do godziny przed zamknięciem. Przerwy w kasie: wt–pt 12:40–13:00, w weekendy i święta 13:40–14:00.",
                 "Parking jest bezpłatny. Przewodnika i lekcje muzealne rezerwuje się mailowo (wpe@lednica.pl).",
                 "Ostrów Lednicki jest w tym samym muzeum, ma podobne godziny, ale własne bilety.",
-                "Siedziba muzeum w Dziekanowicach 32, z nową wystawą stałą, jest otwarta od 28.08.2026, do 20.12 w godz. 9–17 (we wtorki–niedziele według tabeli godzin). Bilet kosztuje 30 zł, ulgowy 20 zł.",
+                "Siedziba muzeum w Dziekanowicach 32, z nową wystawą stałą, była otwarta od 28.08 do 20.12.2026 w godz. 9–17 (we wtorki–niedziele według tabeli godzin). Od 21 grudnia do 2 marca wszystkie oddziały muzeum są nieczynne. Bilet kosztuje 30 zł, ulgowy 20 zł.",
             ]),
         ],
         address="Dziekanowice 23b, 62-261 Lednogóra",

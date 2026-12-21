@@ -101,7 +101,7 @@ PLANS_EN = {
             ("late afternoon", "A multimedia exhibition on the beginnings of the state, open until 18:00 or 19:00."),
             ("evening", "Open Monday to Saturday until 21:00; on Sundays most venues are closed. It has the Pop Culture Gallery and sculptures."),
         ],
-        note="The Maltanka does not run off season, and the New Zoo is open only 9:00–16:00 from November to February. On Mondays the Royal Castle and the Gate of Poznań are closed, and on public holidays hours may differ. The Christmas Fair at the Fairgrounds runs from 14 November 2026 to 20 December 2026.",
+        note="The Maltanka does not run off season, and the New Zoo is open only 9:00–16:00 from November to February. On Mondays the Royal Castle and the Gate of Poznań are closed, and on public holidays hours may differ. The Christmas Fair at the Fairgrounds ran from 14 November 2026 to 20 December 2026 and has ended.",
     ),
     "za-darmo": dict(
         title="For free",

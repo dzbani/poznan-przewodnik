@@ -1638,3 +1638,8 @@ for _a in ATTRACTIONS:
     if _a["slug"] in ("genius-loci", "muzeum-historii-ubioru", "park-chopina", "szachty", "legi-debinskie"):
         _a["sources"] = [(t.replace("10–20.12.2026", "21–22.12.2026"), u) for t, u in _a["sources"]]
         _a["checked"] = "20.12.2026"
+
+# Ostrów Lednicki i WPE Dziekanowice: siedziba muzeum do 20.12, od 21.12 do 2.03 wszystkie oddziały nieczynne (grafika godzin lednicamuzeum.pl), 21.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("ostrow-lednicki", "wpe-dziekanowice"):
+        _a["checked"] = "21.12.2026"

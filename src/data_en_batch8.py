@@ -141,7 +141,7 @@ EN_BATCH8 = {
                 "Tickets are sold until 45 minutes before the exhibition closes, and tickets with an audio guide until an hour before closing. The ticket office closes for a break Tue–Fri 12:40–13:00, and at weekends and on public holidays 13:40–14:00.",
                 "Parking is free. Guides and museum lessons are booked by email (wpe@lednica.pl).",
                 "Ostrów Lednicki belongs to the same museum and has similar hours, but its own tickets.",
-                "The museum's main building at Dziekanowice 32, with a new permanent exhibition, has been open since 28 August 2026 and until 20 December it is open 9:00–17:00 (Tuesday to Sunday according to the opening-hours table). A ticket costs PLN 30, reduced PLN 20.",
+                "The museum's main building at Dziekanowice 32, with a new permanent exhibition, was open from 28 August to 20 December 2026, 9:00–17:00 (Tuesday to Sunday according to the opening-hours table). From 21 December to 2 March all branches of the museum are closed. A ticket costs PLN 30, reduced PLN 20.",
             ]),
         ],
         hours=[("Tue–Fri, 12 Apr–31 Oct", "9:00–17:00"), ("Sat–Sun and public holidays, 12–30 Apr and 1 Sep–31 Oct", "10:00–17:00"),
