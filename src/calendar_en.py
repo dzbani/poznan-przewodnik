@@ -455,5 +455,21 @@ CAL_EN = {
               "According to the rules there are 6,000 entries, including the virtual race, and online registration for the 10 km is open until 10 March 2027. The 10 km in Poznań costs PLN 75 to 99 depending on the order of registration, the 5 km PLN 65, and both distances PLN 140.",
               "On the day of the 10 km race, streets on the route are expected to be closed from 10:00 to 14:00."],
     ),
+    "letnie-brzmienia": dict(
+        name="Letnie Brzmienia (Summer Sounds) in Poznań",
+        place="Plac Marka, Poznań International Fair",
+        when="In summer, over two days",
+        note="The days and venue are given by the organiser; the year 2027 is confirmed by the Kulturalne Media website.",
+        desc=["Open-air concerts by Polish artists, part of a tour of several cities: in 2027 these are Warsaw, Kraków, Wrocław and Poznań.",
+              "The organiser's Poznań line-up includes Zalewski, LemON with an orchestra, Dawid Kwiatkowski, Natalia Szroeder and Margaret. Admission is ticketed: one-day tickets and two-day passes are sold by Eventim."],
+    ),
+    "biennale-dla-dziecka": dict(
+        name="26th Art Biennale for Children",
+        place="Poznań; organiser: the Children's Art Centre, ul. Św. Marcin 80/82",
+        when="Every two years, in late May and early June",
+        note="The date was given by the organiser, which has not yet published the full programme or ticket prices.",
+        desc=["An arts festival for children held since 1973: theatre, dance, music, literature, film and visual arts. The programme has performances, concerts, installations and art and movement workshops.",
+              "It is designed for children aged 1 to 12, above all preschoolers and pupils in the first years of primary school."],
+    ),
 }
 

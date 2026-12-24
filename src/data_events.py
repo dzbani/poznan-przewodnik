@@ -565,5 +565,28 @@ CALENDAR = [
         link=("recordowadziesiatka.pl", "https://recordowadziesiatka.pl/"),
         sources=[("Recordowa Dziesiątka (organizator): regulamin 2027", "http://maniacka.kbmaniac.pl/wp-content/uploads/2026/10/23Recordowaregulamin2027akt1.pdf")],
     ),
+    # ─── Uzupełnienia 24.12.2026 ───
+    dict(
+        id="letnie-brzmienia", month=8, name="Letnie Brzmienia w Poznaniu", place="Plac Marka, Międzynarodowe Targi Poznańskie",
+        when="Latem, przez dwa dni",
+        dates=("2027-08-27", "2027-08-28"), note="Dni i miejsce podaje organizator, rok 2027 potwierdza serwis Kulturalne Media.",
+        desc=["Plenerowe koncerty polskich wykonawców, część trasy po kilku miastach: w 2027 roku to Warszawa, Kraków, Wrocław i Poznań.",
+              "Organizator zapowiada w Poznaniu m.in. Zalewskiego, LemON z orkiestrą, Dawida Kwiatkowskiego, Natalię Szroeder i Margaret. Wstęp jest biletowany: bilety na jeden dzień i karnety na dwa dni sprzedaje Eventim."],
+        link=("letniebrzmienia.pl", "https://letniebrzmienia.pl/"),
+        sources=[("Letnie Brzmienia (organizator)", "https://letniebrzmienia.pl/"),
+                 ("Letnie Brzmienia (organizator): bilety", "https://letniebrzmienia.pl/bilety/"),
+                 ("Kulturalne Media: Letnie Brzmienia 2027 (19.12.2026)", "https://kulturalnemedia.pl/strona-glowna/cztery-miasta-i-wielkie-gwiazdy-polskiej-muzyki-oto-pierwsze-ogloszenie-letnich-brzmien-2027/")],
+    ),
+    dict(
+        id="biennale-dla-dziecka", month=5, name="26. Biennale Sztuki dla Dziecka", place="Poznań, organizator: Centrum Sztuki Dziecka, ul. Św. Marcin 80/82",
+        when="Co dwa lata, na przełomie maja i czerwca",
+        dates=("2027-05-30", "2027-06-06"), note="Termin podał organizator. Pełnego programu i cen biletów jeszcze nie opublikował.",
+        desc=["Festiwal sztuki dla dzieci, organizowany od 1973 roku: teatr, taniec, muzyka, literatura, film i sztuki wizualne. W programie są spektakle, koncerty, instalacje oraz warsztaty plastyczne i ruchowe.",
+              "Program powstaje z myślą o dzieciach od 1 do 12 lat, przede wszystkim o przedszkolakach i uczniach młodszych klas."],
+        link=("biennaledladziecka.pl", "https://biennaledladziecka.pl/"),
+        sources=[("Biennale Sztuki dla Dziecka (organizator)", "https://biennaledladziecka.pl/"),
+                 ("Biennale Sztuki dla Dziecka: dla rodzin", "https://biennaledladziecka.pl/dla-rodzin/"),
+                 ("Biennale Sztuki dla Dziecka: o biennale", "https://biennaledladziecka.pl/o-nas/biennale/")],
+    ),
 ]
 
