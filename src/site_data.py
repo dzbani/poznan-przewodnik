@@ -1643,3 +1643,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("ostrow-lednicki", "wpe-dziekanowice"):
         _a["checked"] = "21.12.2026"
+
+# Ostrów Lednicki i WPE Dziekanowice: zdanie o siedzibie muzeum wg tabel godzin 2026 (m-WPE.jpg, m-OL.jpg, SM-new na lednicamuzeum.pl): daty, wtorek bezpłatny, brak godzin na 2027, 24.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("ostrow-lednicki", "wpe-dziekanowice"):
+        _a["checked"] = "24.12.2026"

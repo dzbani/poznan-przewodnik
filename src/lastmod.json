@@ -404,8 +404,8 @@
 "hash": "fc2376e2c82ebf73a76d73d2bf1dda45"
 },
 "atrakcje/ostrow-lednicki.html": {
-"date": "2026-12-21",
-"hash": "8e92c2e5e31105ecc4031f73651832b5"
+"date": "2026-12-24",
+"hash": "a1df65ce3ac602c4afea6fc9b73491d1"
 },
 "atrakcje/ostrow-tumski.html": {
 "date": "2026-12-21",
@@ -656,8 +656,8 @@
 "hash": "da8b0782733b6e870179fadce400a319"
 },
 "atrakcje/wpe-dziekanowice.html": {
-"date": "2026-12-21",
-"hash": "7aa68fa193df6985da424751b2906683"
+"date": "2026-12-24",
+"hash": "36e9efdc45994062a4aa090940a5feef"
 },
 "atrakcje/wpn.html": {
 "date": "2026-12-09",
@@ -1096,8 +1096,8 @@
 "hash": "2592782e70cce464d8d206386a01b71b"
 },
 "en/attractions/ostrow-lednicki.html": {
-"date": "2026-12-21",
-"hash": "cc67688024cf5cb823dcce0be0be2c8d"
+"date": "2026-12-24",
+"hash": "3a7b03098834cbedbd08bf376312311d"
 },
 "en/attractions/ostrow-tumski.html": {
 "date": "2026-12-09",
@@ -1348,8 +1348,8 @@
 "hash": "7d42971e093290cf2eb2d754123d462c"
 },
 "en/attractions/wpe-dziekanowice.html": {
-"date": "2026-12-21",
-"hash": "95a35204d8851bc62fa27f0062c79f81"
+"date": "2026-12-24",
+"hash": "53bd034176f1001a159815daa944a7d7"
 },
 "en/attractions/wpn.html": {
 "date": "2026-12-09",
@@ -1384,16 +1384,16 @@
 "hash": "e008ad952ceded2a580fa1a7ce7191e3"
 },
 "en/changes.html": {
-"date": "2026-12-21",
-"hash": "bf31ae2b71ee52eb69ba650abfda9bf8"
+"date": "2026-12-24",
+"hash": "e7d4fb59e4a36b06fc017ce3ca703a17"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
 "hash": "597bcc2b9cc4427890cd53298d0335b5"
 },
 "en/how-we-verify.html": {
-"date": "2026-12-21",
-"hash": "ffbbd23db65ca381a9ea8046c0dd2c65"
+"date": "2026-12-24",
+"hash": "9f1e1ba03b0cfaf5ac1b66f19430e26c"
 },
 "en/index.html": {
 "date": "2026-12-24",
@@ -1440,8 +1440,8 @@
 "hash": "295869dec3ec22e93c1d4ab92e0d7dca"
 },
 "jak-weryfikujemy.html": {
-"date": "2026-12-21",
-"hash": "40c5afb52089dc401a6b62965fef5063"
+"date": "2026-12-24",
+"hash": "428db07aa59952129746ca3f17c09ee2"
 },
 "jarmark-swiateczny.html": {
 "date": "2026-12-21",
@@ -1484,7 +1484,7 @@
 "hash": "854d22c5626f9809e9d510aa1d5522fc"
 },
 "zmiany.html": {
-"date": "2026-12-21",
-"hash": "2234201fe06586cd1f01183208cf828d"
+"date": "2026-12-24",
+"hash": "0f6fd6ac1db15662cd9da0ed9751f0d5"
 }
 }

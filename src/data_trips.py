@@ -257,7 +257,7 @@ TRIPS = [
                 "Na wyspę płynie się promem, który kursuje co pół godziny w godzinach otwarcia. Ostatni prom na wyspę odpływa 40 minut przed zamknięciem.",
                 "Bilety sprzedawane są do 45 minut przed zamknięciem, a bilety z audioprzewodnikiem do godziny przed zamknięciem. Przerwy w kasie: wt–pt 12:30–12:50, w weekendy i święta 13:30–13:50.",
                 "W środy wstęp jest bezpłatny. Parking jest bezpłatny.",
-                "Siedziba muzeum w Dziekanowicach 32, z nową wystawą stałą, była otwarta od 28.08 do 20.12.2026 w godz. 9–17 (we wtorki–niedziele według tabeli godzin). Od 21 grudnia do 2 marca wszystkie oddziały muzeum są nieczynne. Bilet kosztuje 30 zł, ulgowy 20 zł.",
+                "Siedziba muzeum w Dziekanowicach 32, z nową wystawą stałą, była w 2026 roku otwarta od 28 sierpnia do 20 grudnia (wtorki–niedziele, 9–17; do 31 sierpnia w weekendy 10–18). Według tabeli godzin na 2026 rok wszystkie oddziały muzeum są nieczynne od 1 stycznia do 2 marca i od 21 do 31 grudnia. Na stronie muzeum są na razie tylko godziny na 2026 rok. Bilet do siedziby kosztuje 30 zł, ulgowy 20 zł, we wtorki wstęp jest bezpłatny.",
             ]),
         ],
         address="Dziekanowice 34, 62-261 Lednogóra",
