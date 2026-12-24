@@ -83,7 +83,7 @@ EN_BATCH3 = {
     "termy-maltanskie": dict(
         name="Malta Thermal Baths",
         img_alt="The outdoor pool with water slides and the Malta Thermal Baths hall, seen from above, by the Warta",
-        short="A water park with 13 slides, sports pools and the Sauny & Wellness zone on Lake Malta, open until 23:00.",
+        short="A water park with 13 slides (7 of them in summer only), sports pools and the Sauny & Wellness zone on Lake Malta, open until 23:00.",
         desc="Malta Thermal Baths: water slides, sports pools and adult saunas on Lake Malta. Water park 9:00–23:00, 1 hour PLN 46, reduced PLN 37.",
         badge="Daily",
         status=None,

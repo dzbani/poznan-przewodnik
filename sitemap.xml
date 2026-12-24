@@ -5,7 +5,7 @@
   <url><loc>https://odkrywajpoznan.pl/plany</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/kalendarz</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/teatry</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/atrakcje</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/atrakcje</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/prywatnosc</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/jak-weryfikujemy</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/muzea</loc><lastmod>2026-12-20</lastmod></url>
@@ -14,7 +14,7 @@
   <url><loc>https://odkrywajpoznan.pl/jarmark-swiateczny</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/o-poznaniu</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/zdjecia</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/mapa</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/mapa</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/stary-rynek</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/ostrow-tumski</loc><lastmod>2026-12-21</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/brama-poznania</loc><lastmod>2026-12-21</lastmod></url>
@@ -151,10 +151,10 @@
   <url><loc>https://odkrywajpoznan.pl/atrakcje/ogrod-zamkowy</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/morasko</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/lasek-marcelinski</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/atrakcje/nowe-zoo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/atrakcje/stare-zoo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/atrakcje/kolejka-maltanka</loc><lastmod>2026-12-21</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/atrakcje/termy-maltanskie</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/atrakcje/nowe-zoo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/atrakcje/stare-zoo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/atrakcje/kolejka-maltanka</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/atrakcje/termy-maltanskie</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/malta-ski</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/linie-turystyczne</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/lodowisko-malta</loc><lastmod>2026-12-10</lastmod></url>
@@ -186,8 +186,8 @@
   <url><loc>https://odkrywajpoznan.pl/atrakcje/puszcza-zielonka</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/atrakcje/czmoniec-bobrowy-szlak</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/</loc><lastmod>2026-12-24</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/attractions</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/map</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/attractions</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/map</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/privacy</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/practical</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/plans</loc><lastmod>2026-12-21</lastmod></url>
@@ -336,10 +336,10 @@
   <url><loc>https://odkrywajpoznan.pl/en/attractions/ogrod-zamkowy</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/attractions/morasko</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/attractions/lasek-marcelinski</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/attractions/nowe-zoo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/attractions/stare-zoo</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/attractions/kolejka-maltanka</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://odkrywajpoznan.pl/en/attractions/termy-maltanskie</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/attractions/nowe-zoo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/attractions/stare-zoo</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/attractions/kolejka-maltanka</loc><lastmod>2026-12-24</lastmod></url>
+  <url><loc>https://odkrywajpoznan.pl/en/attractions/termy-maltanskie</loc><lastmod>2026-12-24</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/attractions/malta-ski</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/attractions/linie-turystyczne</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://odkrywajpoznan.pl/en/attractions/lodowisko-malta</loc><lastmod>2026-12-10</lastmod></url>

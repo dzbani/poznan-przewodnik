@@ -619,7 +619,7 @@ ATTRACTIONS = [
     dict(
         slug="termy-maltanskie", cat="rodzina", name="Termy Maltańskie",
         img="termy-maltanskie", img_alt="Zewnętrzny basen ze zjeżdżalniami i hala Term Maltańskich, widok z góry, nad Wartą",
-        short="Aquapark z 13 zjeżdżalniami, baseny sportowe i Sauny & Wellness nad Jeziorem Maltańskim, czynne do 23:00.",
+        short="Aquapark z 13 zjeżdżalniami (7 tylko latem), baseny sportowe i Sauny & Wellness nad Jeziorem Maltańskim, czynne do 23:00.",
         badge="Codziennie",
         status=None,
         lead="Termy Maltańskie to kompleks sportowo-rekreacyjny nad Jeziorem Maltańskim. Woda w basenach pochodzi z odwiertu geotermalnego o głębokości 1306 metrów. Kompleks ma aquapark, baseny sportowe i strefę Sauny & Wellness.",
@@ -1647,4 +1647,9 @@ for _a in ATTRACTIONS:
 # Ostrów Lednicki i WPE Dziekanowice: zdanie o siedzibie muzeum wg tabel godzin 2026 (m-WPE.jpg, m-OL.jpg, SM-new na lednicamuzeum.pl): daty, wtorek bezpłatny, brak godzin na 2027, 24.12.2026.
 for _a in ATTRACTIONS:
     if _a["slug"] in ("ostrow-lednicki", "wpe-dziekanowice"):
+        _a["checked"] = "24.12.2026"
+
+# Termy Maltańskie: w krótkim opisie „13 zjeżdżalni (7 tylko latem)”; 7 zewnętrznych sezonowych potwierdzone na termymaltanskie.com.pl/aquapark/ (Kamikadze, Dzika Rzeka zewn., 3x Wielotorowa, klasyczna zewn., Rodzinna zewn.), 24.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "termy-maltanskie":
         _a["checked"] = "24.12.2026"
