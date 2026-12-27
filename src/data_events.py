@@ -310,7 +310,7 @@ CALENDAR = [
         when="Co roku w sierpniu",
         dates=("2027-08-12", "2027-08-14"), note="Termin 3. edycji i miejsce potwierdził organizator (19.11.2026).",
         desc=["Trzydniowy festiwal muzyczny zbudowany na nostalgii, na kilku scenach. Według organizatora zagra ponad 40 artystów, a festiwal ma cztery sceny.",
-              "W 2027 roku, w trzeciej edycji, pierwsze ogłoszone nazwiska to Macklemore, Kelis i DJ Pee .Wee (czwartek 12 sierpnia) oraz Royel Otis (sobota 14 sierpnia). Organizator sprzedaje karnety i bilety jednodniowe."],
+              "W 2027 roku, w trzeciej edycji, organizator ogłosił m.in.: w czwartek 12 sierpnia Macklemore, Kelly Rowland, Kelis, Jaden i DJ Pee .Wee, w piątek 13 sierpnia Alicia Keys, Bebe Rexha, Artemas, Rag’n’Bone Man i Craig David (TS5), a w sobotę 14 sierpnia Jonas Brothers, Joji, Royel Otis i Paris Jackson. Organizator sprzedaje karnety i bilety jednodniowe."],
         link=("bittersweetfestival.pl", "https://bittersweetfestival.pl/"),
         sources=[("BitterSweet Festival (organizator)", "https://bittersweetfestival.pl/"),
                  ("eBilet NOW: Bittersweet Festival ogłosił datę przyszłorocznej edycji", "https://www.ebilet.pl/now/bittersweet-festival-oglosil-date-przyszlorocznej-edycji/")],

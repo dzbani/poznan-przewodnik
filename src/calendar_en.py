@@ -241,7 +241,7 @@ CAL_EN = {
         when="Every year in August",
         note="The date of the 3rd edition and the venue were confirmed by the organiser (19.11.2026).",
         desc=["A three-day music festival built on nostalgia, on several stages. According to the organiser more than 40 artists will play, and the festival has four stages.",
-              "In 2027, in its third edition, the first names announced are Macklemore, Kelis and DJ Pee .Wee (Thursday 12 August) and Royel Otis (Saturday 14 August). The organiser sells passes and one-day tickets."],
+              "For 2027, the third edition, the organiser has announced among others: Macklemore, Kelly Rowland, Kelis, Jaden and DJ Pee .Wee on Thursday 12 August; Alicia Keys, Bebe Rexha, Artemas, Rag’n’Bone Man and Craig David (TS5) on Friday 13 August; and Jonas Brothers, Joji, Royel Otis and Paris Jackson on Saturday 14 August. The organiser sells passes and one-day tickets."],
     ),
     "festiwal-prezentow": dict(
         name="Gift Festival (Festiwal Prezentów)",
