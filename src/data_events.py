@@ -588,5 +588,16 @@ CALENDAR = [
                  ("Biennale Sztuki dla Dziecka: dla rodzin", "https://biennaledladziecka.pl/dla-rodzin/"),
                  ("Biennale Sztuki dla Dziecka: o biennale", "https://biennaledladziecka.pl/o-nas/biennale/")],
     ),
+    # ─── Uzupełnienia 28.12.2026 ───
+    dict(
+        id="beefest", month=1, name="BeeFest: targi pszczelarskie i Festiwal Miodu", place="Poznań Congress Center, Międzynarodowe Targi Poznańskie",
+        when="W styczniu (termin edycji 2027)",
+        dates=("2027-01-16", "2027-01-17"), note="Dla odwiedzających: sobota 10:00–17:00, niedziela 10:00–16:00.",
+        desc=["Targi pszczelarskie połączone z otwartym dla publiczności Festiwalem Miodu i Ekoproduktów. Są miody z całej Polski, miody pitne, produkty pszczele i ekologiczna żywność, a także degustacje i atrakcje edukacyjne, również dla dzieci.",
+              "Część branżowa jest skierowana do pszczelarzy i firm z tej branży. Wstęp jest biletowany, bilety sprzedaje serwis ToBilet."],
+        link=("zooevents.pl/beefest", "https://zooevents.pl/beefest/"),
+        sources=[("BeeFest (organizator)", "https://zooevents.pl/beefest/"),
+                 ("BeeFest: regulamin z godzinami", "https://zooevents.pl/beefest/regulamin-dla-wystawcow-beefest/")],
+    ),
 ]
 

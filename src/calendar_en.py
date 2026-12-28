@@ -471,5 +471,13 @@ CAL_EN = {
         desc=["An arts festival for children held since 1973: theatre, dance, music, literature, film and visual arts. The programme has performances, concerts, installations and art and movement workshops.",
               "It is designed for children aged 1 to 12, above all preschoolers and pupils in the first years of primary school."],
     ),
+    "beefest": dict(
+        name="BeeFest: beekeeping trade fair and Honey Festival",
+        place="Poznań Congress Center, Poznań International Fair",
+        when="In January (the 2027 edition)",
+        note="For visitors: Saturday 10:00–17:00, Sunday 10:00–16:00.",
+        desc=["A beekeeping trade fair combined with a Honey and Eco-Products Festival open to the public. There is honey from all over Poland, mead, bee products and organic food, as well as tastings and educational attractions, for children too.",
+              "The trade part is aimed at beekeepers and businesses in the sector. Admission is ticketed; tickets are sold by ToBilet."],
+    ),
 }
 
