@@ -373,7 +373,7 @@ ATTRACTIONS = [
     ),
     dict(
         slug="muzeum-powstania", cat="muzea", name="Muzeum Powstania Wielkopolskiego",
-        img="muzeum-powstania", img_alt="Klasycystyczny Odwach na Starym Rynku",
+        img="muzeum-powstania", img_alt="Klasycystyczny Odwach na Starym Rynku z flagami na fasadzie",
         short="Historia zwycięskiego powstania 1918–1919 w klasycystycznym Odwachu na rynku.",
         badge="Wt wstęp wolny",
         status=None,
@@ -1653,3 +1653,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "termy-maltanskie":
         _a["checked"] = "24.12.2026"
+
+# Muzeum Powstania Wielkopolskiego: nowe zdjęcie za zgodą muzeum, 31.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "muzeum-powstania":
+        _a["checked"] = "31.12.2026"

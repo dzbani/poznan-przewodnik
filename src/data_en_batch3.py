@@ -30,7 +30,7 @@ EN_BATCH3 = {
     ),
     "muzeum-powstania": dict(
         name="Museum of the Greater Poland Uprising",
-        img_alt="The neoclassical Guardhouse on the Old Market Square",
+        img_alt="The neoclassical Guardhouse on the Old Market Square with flags on its façade",
         short="The story of the victorious uprising of 1918–1919 in the neoclassical Guardhouse on the square.",
         badge="Tue free",
         status=None,
