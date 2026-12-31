@@ -1285,7 +1285,7 @@ COPYRIGHT_YEAR = datetime.date.today().year
 
 # Kontakt w sprawie strony i prywatności (strona prowadzona pod nazwą serwisu, decyzja z 30.09.2026).
 CONTACT_EMAIL = "kontakt@odkrywajpoznan.pl"
-LINKS_CHECKED = "05.12.2026"   # data ostatniego uruchomienia src/check_links.py; podbić po kolejnej kontroli
+LINKS_CHECKED = "31.12.2026"   # data ostatniego uruchomienia src/check_links.py; podbić po kolejnej kontroli
 PRIVACY_UPDATED = "05.10.2026"
 
 

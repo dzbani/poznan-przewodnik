@@ -1192,9 +1192,9 @@ MORE = [
         address="Park Sołacki, 60-631 Poznań",
         hours=[("Park", "ogólnodostępny")],
         tickets=[("Wstęp", "bezpłatnie")],
-        phone=None, www=("poznan.pl", "https://www.poznan.pl/mim/smartcity/infoteka,1016/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
+        phone=None, www=("poznan.pl", "https://www.poznan.pl/mim/info/news/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
         credit="park-solacki",
-        sources=[("poznan.pl: Park Sołacki – zieleń z ponad 100-letnią historią", "https://www.poznan.pl/mim/smartcity/infoteka,1016/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
+        sources=[("poznan.pl: Park Sołacki – zieleń z ponad 100-letnią historią", "https://www.poznan.pl/mim/info/news/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
                  ("Wikipedia: Park Sołacki", "https://pl.wikipedia.org/wiki/Park_Sołacki")],
     ),
     dict(
@@ -1657,4 +1657,9 @@ for _a in ATTRACTIONS:
 # Muzeum Powstania Wielkopolskiego: nowe zdjęcie za zgodą muzeum, 31.12.2026.
 for _a in ATTRACTIONS:
     if _a["slug"] == "muzeum-powstania":
+        _a["checked"] = "31.12.2026"
+
+# Park Sołacki: nowy adres artykułu poznan.pl (stary przekierowywał na stronę ogólną); fakty porównane ze stronami poznan.pl i Wikipedią, 31.12.2026.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "park-solacki":
         _a["checked"] = "31.12.2026"

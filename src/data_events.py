@@ -8,7 +8,9 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 """
 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
-CAL_CHECKED = "13.12.2026"
+# 31.12.2026: terminy porównane ze stronami organizatorów. Wyjątki: WOŚP i Recordowa Dziesiątka potwierdzone
+# przez wyszukiwarkę (strony odmawiają automatom), Męskie Granie 2027 wg eBilet, Festiwal Nauki bez daty.
+CAL_CHECKED = "31.12.2026"
 
 CALENDAR = [
     dict(
@@ -39,7 +41,7 @@ CALENDAR = [
     dict(
         id="enter-enea", month=5, name="Enter Enea Festival", place="Jezioro Strzeszyńskie",
         when="Co roku na przełomie maja i czerwca",
-        dates=("2027-05-23", "2027-05-26"), note="Termin edycji 2027 podał organizator. Miejsca tej edycji organizator jeszcze nie potwierdził.",
+        dates=("2027-05-23", "2027-05-26"), note="Termin i miejsce edycji 2027 podał organizator.",
         desc=["Festiwal jazzu i muzyki improwizowanej nad Jeziorem Strzeszyńskim. Dyrektorem artystycznym jest pianista Leszek Możdżer. W 2026 roku odbyła się 16. edycja: 11 koncertów w cztery dni."],
         link=("media.enea.pl", "https://media.enea.pl/pr/870010/enter-enea-festival-swiatowy-jazz-w-poznaniu"),
         sources=[("Enter Enea Festival (organizator): termin 2027", "https://entereneafestival.pl/"),
@@ -76,7 +78,7 @@ CALENDAR = [
     dict(
         id="maraton", month=10, name="Poznań Maraton", place="Ulice Poznania",
         when="Co roku w październiku, w niedzielę",
-        dates=("2027-10-24", "2027-10-24"), note="Termin edycji 2027, ogłoszony przez organizatora, podał serwis Biegowe.pl.",
+        dates=("2027-10-24", "2027-10-24"), note="Termin edycji 2027 podał organizator.",
         desc=["Bieg maratoński ulicami miasta, nazwany imieniem Macieja Frankiewicza, byłego zastępcy prezydenta Poznania.",
               "W dniu biegu w wielu częściach miasta są utrudnienia w ruchu i zmiany tras komunikacji miejskiej."],
         link=("marathon.poznan.pl", "https://marathon.poznan.pl/"),
@@ -201,9 +203,9 @@ CALENDAR = [
         id="scena-nad-rusalka", month=6, name="Scena nad Rusałką", place="Jezioro Rusałka",
         when="Latem, w czwartkowe wieczory (w 2026 roku od czerwca do końca sierpnia)",
         dates=("2026-06-04", "2026-08-27"), note="Program na 2027 rok nie jest jeszcze ogłoszony.",
-        desc=["Cykl bezpłatnych koncertów plenerowych nad jeziorem Rusałka. W 2026 roku: trzydniowe otwarcie 4–6 czerwca, a potem koncerty w każdy czwartek od 11 czerwca do 27 sierpnia, razem 33 koncerty."],
+        desc=["Cykl bezpłatnych koncertów plenerowych nad jeziorem Rusałka. W 2026 roku: trzydniowe otwarcie 4–6 czerwca, a potem koncerty w każdy czwartek od 11 czerwca do 27 sierpnia. W programie było ponad 30 zespołów i solistów."],
         link=("rusalka.poznan.pl", "https://rusalka.poznan.pl/wydarzenia/"),
-        sources=[("poznan.pl: koncerty nad Rusałką", "https://www.poznan.pl/mim/smartcity/infoteka,1042/koncerty-nad-rusalka,279900.html"),
+        sources=[("poznan.pl: koncerty nad Rusałką", "https://www.poznan.pl/mim/info/news/koncerty-nad-rusalka,279900.html"),
                  ("PIK Poznań: Scena nad Rusałką", "https://pik.poznan.pl/scena-nad-rusalka/")],
     ),
     dict(

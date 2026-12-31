@@ -30,7 +30,7 @@ CAL_EN = {
         name="Enter Enea Festival",
         place="Lake Strzeszyńskie",
         when="Every year around the turn of May and June",
-        note="The date of the 2027 edition was given by the organiser. The organiser has not yet confirmed the venue for this edition.",
+        note="The date and venue of the 2027 edition were given by the organiser.",
         desc=["A festival of jazz and improvised music on Lake Strzeszyńskie. The artistic director is the pianist Leszek Możdżer. In 2026 the 16th edition took place: 11 concerts over four days."],
     ),
     "ethno-port": dict(
@@ -58,7 +58,7 @@ CAL_EN = {
         name="Poznań Marathon",
         place="Streets of Poznań",
         when="Every year in October, on a Sunday",
-        note="The date of the 2027 edition, announced by the organiser, was reported by Biegowe.pl.",
+        note="The date of the 2027 edition was given by the organiser.",
         desc=["A marathon run through the streets of the city, named after Maciej Frankiewicz, a former deputy mayor of Poznań.",
               "On the day of the race there is disruption to traffic in many parts of the city and public transport routes are changed."],
     ),
@@ -156,7 +156,7 @@ CAL_EN = {
         place="Lake Rusałka",
         when="In summer, on Thursday evenings (in 2026 from June to the end of August)",
         note="The 2027 programme has not been announced yet.",
-        desc=["A series of free open-air concerts by Lake Rusałka. In 2026: a three-day opening on 4–6 June, then concerts every Thursday from 11 June to 27 August, 33 concerts in all."],
+        desc=["A series of free open-air concerts by Lake Rusałka. In 2026: a three-day opening on 4–6 June, then concerts every Thursday from 11 June to 27 August. More than 30 bands and solo artists were on the bill."],
     ),
     "animator": dict(
         name="Animator International Animated Film Festival",
