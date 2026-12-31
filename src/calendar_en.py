@@ -479,5 +479,29 @@ CAL_EN = {
         desc=["A beekeeping trade fair combined with a Honey and Eco-Products Festival open to the public. There is honey from all over Poland, mead, bee products and organic food, as well as tastings and educational attractions, for children too.",
               "The trade part is aimed at beekeepers and businesses in the sector. Admission is ticketed; tickets are sold by ToBilet."],
     ),
+    "tour-salon": dict(
+        name="Tour Salon – travel fair",
+        place="Poznań International Fair (MTP)",
+        when="Every year in October",
+        note="The date of the 2027 edition is given by the organiser, which has not yet announced the hall or the opening hours.",
+        desc=["A fair for travel lovers: offers from Polish regions, cities and municipalities, travel agencies and travel gear companies, plus meetings with travellers.",
+              "Also on at the fair at the same time are, among others, the “Śladami Marzeń” (In the Footsteps of Dreams) travel festival, the Tup Tup family festival and the Caravans Salon Poland motorhome show. In 2026 Tour Salon ran from 16 to 18 October and admission was ticketed."],
+    ),
+    "rybomania": dict(
+        name="Rybomania – angling fair",
+        place="Poznań International Fair (MTP)",
+        when="Every year; in 2027 in early March",
+        note="Opening hours: Friday and Saturday 10:00–18:00, Sunday 10:00–16:00.",
+        desc=["The 15th edition of the fishing tackle fair in Poznań: carp fishing, spinning, feeder and other methods, plus meetings with angling champions and experts.",
+              "The organiser intends Friday mainly for shops and wholesalers from the trade, but anyone can buy a ticket for that day. Children who have not yet turned 11 enter free. Admission is ticketed."],
+    ),
+    "sladami-marzen": dict(
+        name="“Śladami Marzeń” Travel Festival",
+        place="Poznań (the venue of the 2027 edition has not been announced yet)",
+        when="Every year in October",
+        note="The date of the 15th edition is given by the organiser, which has not yet announced the venue.",
+        desc=["Meetings with travellers who spend three days talking about journeys all over the world. In 2026 there were more than 20 of them, and the festival was held at the Poznań International Fair.",
+              "It is joined by the Tup Tup family travel festival, with workshops and games for children. According to the organiser of the Tour Salon fair, the festival takes place during the fair, which in 2027 runs on the same days. Admission is ticketed."],
+    ),
 }
 

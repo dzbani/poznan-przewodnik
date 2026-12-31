@@ -601,5 +601,38 @@ CALENDAR = [
         sources=[("BeeFest (organizator)", "https://zooevents.pl/beefest/"),
                  ("BeeFest: regulamin z godzinami", "https://zooevents.pl/beefest/regulamin-dla-wystawcow-beefest/")],
     ),
+    # ─── Uzupełnienia 31.12.2026 ───
+    dict(
+        id="tour-salon", month=10, name="Tour Salon – targi turystyczne", place="Międzynarodowe Targi Poznańskie",
+        when="Co roku w październiku",
+        dates=("2027-10-08", "2027-10-10"), note="Termin edycji 2027 podał organizator. Hali i godzin jeszcze nie ogłosił.",
+        desc=["Targi dla miłośników podróży: oferty polskich regionów, miast i gmin, biur podróży oraz firm ze sprzętem turystycznym, a do tego spotkania z podróżnikami.",
+              "W tym samym czasie na targach są m.in. Festiwal Podróżniczy „Śladami Marzeń”, rodzinny festiwal Tup Tup i targi kamperów Caravans Salon Poland. W 2026 roku Tour Salon trwał od 16 do 18 października, a wstęp był biletowany."],
+        link=("tour-salon.pl", "https://tour-salon.pl/pl/o-wydarzeniu/o-targach/"),
+        sources=[("Tour Salon (organizator): o targach, termin 2027", "https://tour-salon.pl/pl/o-wydarzeniu/o-targach/"),
+                 ("Tour Salon (organizator): co, gdzie, kiedy (edycja 2026)", "https://tour-salon.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/")],
+    ),
+    dict(
+        id="rybomania", month=3, name="Rybomania – targi wędkarskie", place="Międzynarodowe Targi Poznańskie",
+        when="Co roku, w 2027 roku na początku marca",
+        dates=("2027-03-05", "2027-03-07"), note="Godziny otwarcia: piątek i sobota 10:00–18:00, niedziela 10:00–16:00.",
+        desc=["15. edycja targów sprzętu wędkarskiego w Poznaniu: karpiarstwo, spinning, feeder i inne metody połowu, a także spotkania z mistrzami wędkarstwa i ekspertami.",
+              "Piątek organizator przeznacza przede wszystkim dla sklepów i hurtowni z branży, ale bilety na ten dzień może kupić każdy. Dzieci, które nie ukończyły 11 lat, wchodzą bezpłatnie. Wstęp jest biletowany."],
+        link=("rybomania.com.pl", "https://rybomania.com.pl/"),
+        sources=[("Rybomania (organizator)", "https://rybomania.com.pl/"),
+                 ("Rybomania (organizator): godziny otwarcia", "https://rybomania.com.pl/pl/dla-zwiedzajacych/poznan/godziny-otwarcia/"),
+                 ("Rybomania (organizator): bilety", "https://rybomania.com.pl/pl/dla-zwiedzajacych/poznan/bilety-targi-rybomania-poznan/")],
+    ),
+    dict(
+        id="sladami-marzen", month=10, name="Festiwal Podróżniczy „Śladami Marzeń”", place="Poznań (miejsce edycji 2027 nie jest jeszcze ogłoszone)",
+        when="Co roku w październiku",
+        dates=("2027-10-08", "2027-10-10"), note="Termin 15. edycji podał organizator. Miejsca jeszcze nie ogłosił.",
+        desc=["Spotkania z podróżnikami, którzy przez trzy dni opowiadają o wyprawach po całym świecie. W 2026 roku było ich ponad 20, a festiwal odbył się na Międzynarodowych Targach Poznańskich.",
+              "Towarzyszy mu rodzinny festiwal podróżniczy Tup Tup, z warsztatami i zabawami dla dzieci. Według organizatora targów Tour Salon festiwal odbywa się podczas targów, które w 2027 roku trwają w te same dni. Wstęp jest biletowany."],
+        link=("sladamimarzen.pl", "https://sladamimarzen.pl/"),
+        sources=[("Śladami Marzeń (organizator): termin 2027", "https://sladamimarzen.pl/"),
+                 ("Śladami Marzeń (organizator): edycja 2026", "https://sladamimarzen.pl/archiwym-festiwali/sladami-marzen/"),
+                 ("Tour Salon (organizator): festiwal podczas targów", "https://tour-salon.pl/pl/o-wydarzeniu/o-targach/")],
+    ),
 ]
 
