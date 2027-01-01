@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
 "date": "2027-01-01",
-"hash": "5b3f682ce83ebed267b0a3be0b531db4"
+"hash": "c233be70d9b516a4d5ea8e9222b83294"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -165,7 +165,7 @@
 },
 "atrakcje/kosciol-bernardynow.html": {
 "date": "2027-01-01",
-"hash": "299248ae902ca39320e0718393fbdf9a"
+"hash": "cef21d107e6231778163606b47ab8045"
 },
 "atrakcje/kosciol-bozego-ciala.html": {
 "date": "2027-01-01",
@@ -181,15 +181,15 @@
 },
 "atrakcje/kosciol-jana-vianneya.html": {
 "date": "2027-01-01",
-"hash": "2bb9816dfef064e5058c9459b16987a4"
+"hash": "23f6b4a072268f6bb0a027227245394f"
 },
 "atrakcje/kosciol-maryi-krolowej.html": {
 "date": "2027-01-01",
-"hash": "f980ad85ea993c55cadd68456816a34b"
+"hash": "e76529139450fe040a6759d0fa5d65bd"
 },
 "atrakcje/kosciol-mb-bolesnej.html": {
 "date": "2027-01-01",
-"hash": "110168cbdc61577b3a5572922b89a9a1"
+"hash": "04579c902f50e57b74a3a711110466a0"
 },
 "atrakcje/kosciol-najsw-krwi.html": {
 "date": "2027-01-01",
@@ -213,7 +213,7 @@
 },
 "atrakcje/kosciol-sw-malgorzaty.html": {
 "date": "2027-01-01",
-"hash": "088405ce6bf78576a9e2fa03e638d972"
+"hash": "b05750d346caef6ff806f53c408d0844"
 },
 "atrakcje/kosciol-sw-marcina.html": {
 "date": "2027-01-01",
@@ -233,7 +233,7 @@
 },
 "atrakcje/kosciol-zmartwychwstania.html": {
 "date": "2027-01-01",
-"hash": "ae689b13a202a396629fb56b7d9eea69"
+"hash": "bcd86f2818c6f4582b39d1672185a100"
 },
 "atrakcje/lasek-katynski.html": {
 "date": "2027-01-01",
@@ -693,7 +693,7 @@
 },
 "en/attractions.html": {
 "date": "2027-01-01",
-"hash": "afe8efa2d0e1b2487830edbf84b1f41b"
+"hash": "7929ea0d7a3da7bb9f44232918f38cb0"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -857,7 +857,7 @@
 },
 "en/attractions/kosciol-bernardynow.html": {
 "date": "2027-01-01",
-"hash": "ba1d1d31d9a1e79f8cac799e2f2dda82"
+"hash": "5a8aa672b20a2f853eeba1a262d17ec3"
 },
 "en/attractions/kosciol-bozego-ciala.html": {
 "date": "2027-01-01",
@@ -873,15 +873,15 @@
 },
 "en/attractions/kosciol-jana-vianneya.html": {
 "date": "2027-01-01",
-"hash": "946f2c95151f92bec6f901c95f771264"
+"hash": "0a3ed3958e9290cab53000b5f15182f2"
 },
 "en/attractions/kosciol-maryi-krolowej.html": {
 "date": "2027-01-01",
-"hash": "a6f8671c8d1b5cdb1114f5e5c07b3d39"
+"hash": "3b4fb84a89ff2c8f0cb01f2f2b6d7a35"
 },
 "en/attractions/kosciol-mb-bolesnej.html": {
 "date": "2027-01-01",
-"hash": "24dafa0d5252010e1e1affd1f703a53f"
+"hash": "6024384594cfb076b1e17758527cf6b2"
 },
 "en/attractions/kosciol-najsw-krwi.html": {
 "date": "2027-01-01",
@@ -905,7 +905,7 @@
 },
 "en/attractions/kosciol-sw-malgorzaty.html": {
 "date": "2027-01-01",
-"hash": "8cfb5f550eb529aea15449a049ac162c"
+"hash": "265bbefc215781a43053724d5afc35c9"
 },
 "en/attractions/kosciol-sw-marcina.html": {
 "date": "2027-01-01",
@@ -925,7 +925,7 @@
 },
 "en/attractions/kosciol-zmartwychwstania.html": {
 "date": "2027-01-01",
-"hash": "e9bb1dbc54d4f5334db9dbf59982b074"
+"hash": "a375f29cccdda41b6d0d5a97b666e5c9"
 },
 "en/attractions/lasek-katynski.html": {
 "date": "2027-01-01",
@@ -1273,7 +1273,7 @@
 },
 "en/attractions/rynek-srodecki.html": {
 "date": "2027-01-01",
-"hash": "cd246315d2c42a266e4009887242f696"
+"hash": "29762f2dcaba5bbf81f4da2611f2cad3"
 },
 "en/attractions/salon-nowowiejskiego.html": {
 "date": "2027-01-01",
@@ -1401,7 +1401,7 @@
 },
 "en/map.html": {
 "date": "2027-01-01",
-"hash": "e8cf39228f35796a339332940e664796"
+"hash": "cd74602bc63da70bf1ef4000f6038aa2"
 },
 "en/museums.html": {
 "date": "2027-01-01",
@@ -1453,7 +1453,7 @@
 },
 "mapa.html": {
 "date": "2027-01-01",
-"hash": "92a36be7a43f1d3bef1e3fe73473fe0d"
+"hash": "1ac99ee84bc5c9bb9533d5f542136a0d"
 },
 "muzea.html": {
 "date": "2027-01-01",

@@ -80,17 +80,17 @@ EN_BATCH9 = {
         short="A 14th-century Gothic church on Śródka Market Square, right next to the mural.",
         badge="Free entry",
         status=None,
-        lead="The first church in Śródka was probably built before 1231. The present church was raised in the 14th century. In 1671–1805 it belonged to the Philippines (Oratorians).",
+        lead="The first church in Śródka was probably built before 1231. The present church was raised in the 14th century. In 1671–1805 it belonged to the Oratorians of St Philip Neri.",
         sections=[
             ("History", [
                 "In the 15th century the Chapel of St Barbara was added, and around 1652 the Chapel of St Philip Neri.",
-                "The church, burned during the Swedish Deluge, was rebuilt in 1658 and at that time partly lost its medieval character.",
+                "The church, burned during the Swedish Deluge, was rebuilt in 1658 and at that time lost its medieval character.",
             ]),
             ("What to see", [
                 "A single-aisled interior with a late Gothic star vault.",
                 "The high altar with an image of Our Lady in a silver dress from the end of the 17th century.",
                 "A painting of Our Lady with the Child on a crescent from the early 17th century and a painting with music-making angels from about 1603 in the Chapel of St Barbara.",
-                "The former house of the Congregation of the Philippines of 1746–1777 next to the church.",
+                "The former house of the Congregation of the Oratory of 1746–1777 next to the church.",
             ]),
             ("Good to know", [
                 "The church stands in Śródka, a few steps from the three-dimensional mural and the Gate of Poznań.",
@@ -305,7 +305,7 @@ EN_BATCH9 = {
     "rynek-srodecki": dict(
         name="Śródka Market Square (Rynek Śródecki)",
         img_alt="Śródka Market Square and ul. Filipińska in Śródka",
-        short="The former main square of Śródka with St Margaret's Church, the Philippines' monastery and a 3D mural.",
+        short="The former main square of Śródka with St Margaret's Church, the Oratorians' monastery and a 3D mural.",
         badge="Free",
         status=None,
         lead="Śródka Market Square was the central square of Śródka, a former separate town that is now a district of Poznań. Centuries ago it had its own town hall, and until the 1960s the square had a larger area than the Old Market Square.",
@@ -315,7 +315,7 @@ EN_BATCH9 = {
                 "Until 2010 the Malta cinema stood by the square.",
             ]),
             ("What to see", [
-                "St Margaret's Church and the Philippines' monastery by the square.",
+                "St Margaret's Church and the Oratorians' monastery by the square.",
                 "The three-dimensional mural “A Śródka Tale with a Trumpeter on the Roof and a Cat in the Background”, unveiled on 1 October 2015 on the townhouse at the corner of ul. Śródka and Rynek Śródecki. It was based on a photograph from the 1920s.",
                 "A plaque unveiled on 27 December 1998, on the 80th anniversary of the Greater Poland Uprising, on the building at no. 15.",
             ]),
