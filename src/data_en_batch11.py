@@ -72,7 +72,7 @@ EN_BATCH11 = {
             ]),
             ("Good to know", [
                 "Not far away, in Krzyżowniki, is the Nuclear Shelter and Poster Gallery.",
-                "Sources give different dimensions of the lake. The city portal writes of a length of 4.8 km and a width of 2.1 km, while Wikipedia gives a length of about 4.3–4.5 km and a width of up to 0.8 km. A width of 2.1 km does not fit an area of 285 ha, so in this description we have used the Wikipedia data.",
+                "Sources give different dimensions of the lake. The city portal gives a length of 4.8 km and a width of 2.1 km, while other sources give a length of about 4.5 km and a width of up to 0.8 km. A width of 2.1 km does not fit an area of 285 ha, so in this description we have used the smaller values.",
             ]),
         ],
         address="Lake Kierskie, Poznań-Kiekrz 60-480",
@@ -192,7 +192,7 @@ EN_BATCH11 = {
                 "An avenue of memorial trees, walking and cycling paths and a picnic clearing.",
             ]),
             ("For families", [
-                "A playground with a large colourful toy train next to the open-air museum, a parkour track, a pumptrack, an outdoor gym, a sports pitch and a dog run.",
+                "A playground with a large colourful toy train next to the open-air museum, a parkour track, an off-road bike park, an outdoor gym, a sports pitch and a dog run.",
             ]),
         ],
         address="os. Rzeczypospolitej / os. Polan, 61-239 Poznań",

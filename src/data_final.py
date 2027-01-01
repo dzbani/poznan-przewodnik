@@ -88,7 +88,7 @@ FINAL = [
             ]),
             ("Warto wiedzieć", [
                 "Niedaleko, w Krzyżownikach, znajduje się Przeciwatomowy Schron i Galeria Plakatu.",
-                "Źródła podają różne wymiary jeziora. Portal miasta pisze o długości 4,8 km i szerokości 2,1 km, a Wikipedia o około 4,3–4,5 km długości i szerokości do 0,8 km. Szerokość 2,1 km nie pasuje do powierzchni 285 ha, dlatego w opisie przyjęliśmy dane z Wikipedii.",
+                "Źródła podają różne wymiary jeziora. Portal miasta pisze o długości 4,8 km i szerokości 2,1 km, inne źródła o około 4,5 km długości i szerokości do 0,8 km. Szerokość 2,1 km nie pasuje do powierzchni 285 ha, dlatego w opisie przyjęliśmy mniejsze wartości.",
             ]),
         ],
         address="Jezioro Kierskie, Poznań-Kiekrz 60-480",

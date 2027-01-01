@@ -356,7 +356,7 @@ EN_BATCH7 = {
         lead="The Morasko Meteorite nature reserve, established in 1976, lies on the northern edge of Poznań, by the border with Suchy Las. It protects craters that, according to most researchers, were formed by the fall of iron meteorites about 5,000 years ago, and a fragment of oak-hornbeam forest.",
         sections=[
             ("Craters and meteorites", [
-                "There are six craters in the reserve. The largest is about 90 metres across and 11.5 metres deep, and some of them are filled with water.",
+                "There are six craters in the reserve (the “Salamandra” society gives seven). The largest is about 90 metres across and 11.5 metres deep, and some of them are filled with water.",
                 "The first meteorite was found here in 1914. More are found to this day. In 2012 a meteorite of about 261 kg was dug up, the largest known in Poland.",
                 "Poznań is one of the few cities in the world that have meteorite craters within their boundaries.",
             ]),

@@ -53,7 +53,7 @@ PARKS = [
                 "Aleję drzew pamięci, alejki spacerowe i rowerowe oraz polanę piknikową.",
             ]),
             ("Dla rodzin", [
-                "Plac zabaw z dużą kolorową ciuchcią obok skansenu, tor parkour, terenowy park rowerowy (pumptrack), siłownia plenerowa, boisko i wybieg dla psów.",
+                "Plac zabaw z dużą kolorową ciuchcią obok skansenu, tor parkour, terenowy park rowerowy, siłownia plenerowa, boisko i wybieg dla psów.",
             ]),
         ],
         address="os. Rzeczypospolitej / os. Polan, 61-239 Poznań",
@@ -255,7 +255,7 @@ PARKS = [
         lead="Rezerwat przyrody Meteoryt Morasko, utworzony w 1976 roku, leży na północnym skraju Poznania, przy granicy z Suchym Lasem. Chroni kratery, które według większości badaczy powstały po upadku żelaznych meteorytów około 5 tysięcy lat temu, oraz fragment lasu dębowo-grabowego.",
         sections=[
             ("Kratery i meteoryty", [
-                "W rezerwacie jest sześć kraterów. Największy ma około 90 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
+                "W rezerwacie jest sześć kraterów (Towarzystwo „Salamandra” podaje siedem). Największy ma około 90 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
                 "Pierwszy meteoryt znaleziono tu w 1914 roku. Kolejne odnajdywane są do dziś. W 2012 roku wykopano meteoryt o masie około 261 kg, największy znany w Polsce.",
                 "Poznań to jedno z nielicznych miast na świecie, które mają w swoich granicach kratery meteorytowe.",
             ]),
