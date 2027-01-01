@@ -154,7 +154,7 @@ MONUMENTS = [
       [("Pierwszy pomnik Mickiewicza", [
           "Po śmierci poety poznaniacy zebrali pieniądze na pomnik i zamówili go u Władysława Oleszczyńskiego w Paryżu. Władze pruskie długo nie zgadzały się na lokalizację.",
           "Pomnik odsłonięto 7 maja 1859 roku w ogrodzie przy kościele św. Marcina. Był to pierwszy pomnik Mickiewicza na ziemiach polskich. Później zastąpiono go odlewem z brązu, a Niemcy zniszczyli oba monumenty.",
-          "Miejsce pierwszego pomnika przy kościele św. Marcina upamiętnia dziś tablica.",
+          "Miejsce pierwszego pomnika przy kościele św. Marcina upamiętnia dziś skromny cokół z 1957 roku.",
       ]),
        ("Warto wiedzieć", [
           "Na tym samym placu stoi Pomnik Poznańskiego Czerwca 1956, a obok rozciąga się Park Mickiewicza przed Teatrem Wielkim.",

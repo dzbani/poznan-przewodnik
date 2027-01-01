@@ -33,7 +33,7 @@ EN_BATCH13 = {
             ("The first Mickiewicz monument", [
                 "After the poet's death the people of Poznań collected money for a monument and ordered it from Władysław Oleszczyński in Paris. The Prussian authorities long refused to agree to the location.",
                 "The monument was unveiled on 7 May 1859 in the garden by St Martin's Church. It was the first monument to Mickiewicz on Polish lands. Later it was replaced by a bronze cast, and the Germans destroyed both monuments.",
-                "The site of the first monument by St Martin's Church is today marked by a plaque.",
+                "The site of the first monument by St Martin's Church is today marked by a modest plinth from 1957.",
             ]),
             ("Good to know", [
                 "On the same square stands the Poznań June 1956 Monument, and next to it stretches Mickiewicz Park in front of the Grand Theatre.",
@@ -434,7 +434,7 @@ EN_BATCH13 = {
         sections=[
             ("Oaks of Remembrance", [
                 "116 red oaks were planted in the grove, one for each of the 116 people from Poznań and Greater Poland murdered in Katyn, Kharkiv and Mednoye. That is how many families of the “Katyń” Association in Poznań were waiting for their loved ones to be commemorated.",
-                "The oaks were planted in 2020 at the request of the “Katyń” Association in Poznań, with city money. The trees stand in a chessboard layout that symbolises military order. In autumn the leaves of red oaks turn shades of red, brown and gold.",
+                "The oaks were planted at the end of 2019 at the request of the “Katyń” Association in Poznań, with city money. The trees stand in a chessboard layout that symbolises military order. In autumn the leaves of red oaks turn shades of red, brown and gold.",
             ]),
             ("Plaques", [
                 "By the road to Fort VII stands an information board funded by the Poznań Branch of the Institute of National Remembrance.",

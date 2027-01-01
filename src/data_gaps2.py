@@ -133,7 +133,7 @@ GAPS2 = [
         sections=[
             ("Dęby Pamięci", [
                 "W lasku posadzono 116 dębów czerwonych, po jednym dla każdej z 116 osób z Poznania i Wielkopolski zamordowanych w Katyniu, Charkowie i Miednoje. Tyle rodzin ze Stowarzyszenia „Katyń” w Poznaniu czekało na upamiętnienie swoich bliskich.",
-                "Dęby posadzono w 2020 roku na prośbę Stowarzyszenia „Katyń” w Poznaniu, za pieniądze miasta. Drzewa stoją w szachownicowym układzie, który symbolizuje wojskowy porządek. Jesienią liście dębów czerwonych przybierają odcienie czerwieni, brązu i złota.",
+                "Dęby posadzono pod koniec 2019 roku na prośbę Stowarzyszenia „Katyń” w Poznaniu, za pieniądze miasta. Drzewa stoją w szachownicowym układzie, który symbolizuje wojskowy porządek. Jesienią liście dębów czerwonych przybierają odcienie czerwieni, brązu i złota.",
             ]),
             ("Tablice", [
                 "Przy drodze do Fortu VII stoi tablica informacyjna ufundowana przez Poznański Oddział IPN.",
