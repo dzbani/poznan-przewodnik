@@ -22,6 +22,7 @@ EMAILS = {
     "fort-va": "kontakt@kernwerk.pl",
     "teatr-wielki": "sekretariat@opera.poznan.pl",
     "kosciol-nmp-in-summo": "parkat@archpoznan.pl",
+    "kosciol-mb-bolesnej": "mbbolesna@archpoznan.pl",
     "rogalowe-muzeum": "muzeum@rogalowemuzeum.pl",
     "muzeum-powstania": "odwach@wmn.poznan.pl",
     "muzeum-archeologiczne": "sekretariat@muzarp.poznan.pl",

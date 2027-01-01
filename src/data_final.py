@@ -70,7 +70,8 @@ FINAL = [
         phone="+48 506 737 222", www=None,
         credit="fort-va",
         sources=[("poznan.pl: Fort Va Bonin", "https://www.poznan.pl/mim/turystyka/fortyfikacje,poi,2575/-,52714.html"),
-                 ("Poznański Szlak Forteczny: Fort Va", "http://www.twierdza.poznan.pl/fort5a/")],
+                 ("Poznański Szlak Forteczny: Fort Va", "http://www.twierdza.poznan.pl/fort5a/"),
+                 ("Stowarzyszenie Kernwerk: Fort Va (kopia z archiwum internetu)", "https://web.archive.org/web/20260813150749/https://www.kernwerk.pl/fortva.php")],
     ),
     dict(
         slug="jezioro-kierskie", cat="przyroda", name="Jezioro Kierskie",

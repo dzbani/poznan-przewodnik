@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
 "date": "2027-01-01",
-"hash": "5cc9dc0b4b1d2bc7477f2ddd13499273"
+"hash": "add7a229938d987e069c54a14fc83f46"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -105,7 +105,7 @@
 },
 "atrakcje/fort-va.html": {
 "date": "2027-01-01",
-"hash": "53271b57270461e088d4ac46e74260f5"
+"hash": "3b41193c122ead0ac782f55b2dba37f9"
 },
 "atrakcje/fort-vii.html": {
 "date": "2027-01-01",
@@ -129,7 +129,7 @@
 },
 "atrakcje/grod-pobiedziska.html": {
 "date": "2027-01-01",
-"hash": "38c3cded5dcce9ef45117680bf6f0ba2"
+"hash": "ecb8d115c0c1cc9abd1202d357ae7f21"
 },
 "atrakcje/izba-prl-w7.html": {
 "date": "2027-01-01",
@@ -157,7 +157,7 @@
 },
 "atrakcje/kolegium-jezuickie.html": {
 "date": "2027-01-01",
-"hash": "bda4ba046dd5bc0004b02fea64bd2a59"
+"hash": "b718282c7f8960156d7c078083dff49e"
 },
 "atrakcje/kolejka-maltanka.html": {
 "date": "2027-01-01",
@@ -189,7 +189,7 @@
 },
 "atrakcje/kosciol-mb-bolesnej.html": {
 "date": "2027-01-01",
-"hash": "04579c902f50e57b74a3a711110466a0"
+"hash": "3cde428ff3c922b2c276e2ad1ef55372"
 },
 "atrakcje/kosciol-najsw-krwi.html": {
 "date": "2027-01-01",
@@ -293,7 +293,7 @@
 },
 "atrakcje/muzeum-bambrow.html": {
 "date": "2027-01-01",
-"hash": "420f5450495c6bec1382581dd98591fc"
+"hash": "149a103d413dfcc96101a290859da2b7"
 },
 "atrakcje/muzeum-bizuterii-moja.html": {
 "date": "2027-01-01",
@@ -301,7 +301,7 @@
 },
 "atrakcje/muzeum-broni-pancernej.html": {
 "date": "2027-01-01",
-"hash": "038d9864b98b3788236a971c4412deb9"
+"hash": "ef9d223a1f22a3870ddf41a660090b9b"
 },
 "atrakcje/muzeum-czekolady.html": {
 "date": "2027-01-01",
@@ -321,7 +321,7 @@
 },
 "atrakcje/muzeum-iluzji.html": {
 "date": "2027-01-01",
-"hash": "07429fa39ff2c955293b20e7db531bfb"
+"hash": "e235cdaab23e907fff02c65d4f1e169e"
 },
 "atrakcje/muzeum-instrumentow.html": {
 "date": "2027-01-01",
@@ -453,7 +453,7 @@
 },
 "atrakcje/park-solacki.html": {
 "date": "2027-01-01",
-"hash": "fddb6e62b67ebda1601b2b53f4b722d5"
+"hash": "750a1b749b31d244c33f22393e30c81d"
 },
 "atrakcje/park-szelagowski.html": {
 "date": "2027-01-01",
@@ -493,7 +493,7 @@
 },
 "atrakcje/pomnik-cegielskiego.html": {
 "date": "2027-01-01",
-"hash": "38bad6e4720942157ea804a0ea7e00f6"
+"hash": "7ccc834ca5f27efd693231fdccf539fe"
 },
 "atrakcje/pomnik-czerwca-1956.html": {
 "date": "2027-01-01",
@@ -533,11 +533,11 @@
 },
 "atrakcje/pomnik-marcinkowskiego.html": {
 "date": "2027-01-01",
-"hash": "0371dc1dbc6ae3d90a85035ce96aaec3"
+"hash": "106656238c89d53bfc2abb4856d942fe"
 },
 "atrakcje/pomnik-mickiewicza.html": {
 "date": "2027-01-01",
-"hash": "3a36d881065d7b98f0ce5eea682f1079"
+"hash": "1880bee9e2c6181d0c139363462f0d81"
 },
 "atrakcje/pomnik-paderewskiego.html": {
 "date": "2027-01-01",
@@ -545,7 +545,7 @@
 },
 "atrakcje/pomnik-panstwa-podziemnego.html": {
 "date": "2027-01-01",
-"hash": "54f8d73c213b8c689d0a385df4800b01"
+"hash": "5619a14ae37bfd6d9e8df975dbc07074"
 },
 "atrakcje/pomnik-powstancow.html": {
 "date": "2027-01-01",
@@ -553,7 +553,7 @@
 },
 "atrakcje/pomnik-ratajskiego.html": {
 "date": "2027-01-01",
-"hash": "9b267474fd3cd49f943b2c3fe7ffe0a2"
+"hash": "9ffbd061e0b0ddb3b5d1d9dea1836eb1"
 },
 "atrakcje/pomnik-starego-marycha.html": {
 "date": "2027-01-01",
@@ -585,7 +585,7 @@
 },
 "atrakcje/salon-nowowiejskiego.html": {
 "date": "2027-01-01",
-"hash": "8d29b39bd109ec686aa8d678fa121d95"
+"hash": "8c6a09ca1020ddbb812b5632ab577bfc"
 },
 "atrakcje/schron-przeciwatomowy.html": {
 "date": "2027-01-01",
@@ -661,11 +661,11 @@
 },
 "atrakcje/wpn.html": {
 "date": "2027-01-01",
-"hash": "c3d63e864d58bd06836f556d2c3a6e14"
+"hash": "8964468811e3a3022602ab1a3d70f06c"
 },
 "atrakcje/wzgorze-sw-wojciecha.html": {
 "date": "2027-01-01",
-"hash": "c208200d2acb29c7b10d339525316944"
+"hash": "1a0e13c2322aa958632ef41ff3ffc19a"
 },
 "atrakcje/zagroda-zwierzat-goluchow.html": {
 "date": "2027-01-01",
@@ -693,7 +693,7 @@
 },
 "en/attractions.html": {
 "date": "2027-01-01",
-"hash": "830caea209bf3fe17f39d98362ae6274"
+"hash": "78fda279f592f5967bb75e5e49e4f040"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -797,7 +797,7 @@
 },
 "en/attractions/fort-va.html": {
 "date": "2027-01-01",
-"hash": "b588492d4bcb19233c080d10e8a0e68d"
+"hash": "fbafb5f09a0fad4c8a24f8ee5f192f12"
 },
 "en/attractions/fort-vii.html": {
 "date": "2027-01-01",
@@ -821,7 +821,7 @@
 },
 "en/attractions/grod-pobiedziska.html": {
 "date": "2027-01-01",
-"hash": "d83a517368d4a4b9f85ef8e6cc4e0f0c"
+"hash": "83107cb63019fd5d6d52b2fb9ce3ea3a"
 },
 "en/attractions/izba-prl-w7.html": {
 "date": "2027-01-01",
@@ -849,7 +849,7 @@
 },
 "en/attractions/kolegium-jezuickie.html": {
 "date": "2027-01-01",
-"hash": "bfdc03aff4048ee05dea2e500fbaf6d4"
+"hash": "78c3e610adcdc959b1738bfdf046bc47"
 },
 "en/attractions/kolejka-maltanka.html": {
 "date": "2027-01-01",
@@ -881,7 +881,7 @@
 },
 "en/attractions/kosciol-mb-bolesnej.html": {
 "date": "2027-01-01",
-"hash": "6024384594cfb076b1e17758527cf6b2"
+"hash": "70eddef615cc19d44a2fc9608112c2fd"
 },
 "en/attractions/kosciol-najsw-krwi.html": {
 "date": "2027-01-01",
@@ -985,7 +985,7 @@
 },
 "en/attractions/muzeum-bambrow.html": {
 "date": "2027-01-01",
-"hash": "1672288b39046172841dfc5e9dc35d50"
+"hash": "041786f2f6cebb48aa0f1ac4cba00081"
 },
 "en/attractions/muzeum-bizuterii-moja.html": {
 "date": "2027-01-01",
@@ -993,7 +993,7 @@
 },
 "en/attractions/muzeum-broni-pancernej.html": {
 "date": "2027-01-01",
-"hash": "1ca341fccec4cc75773c88f2d979be71"
+"hash": "c20d9fddc055c7d06f858e7ccbbb9104"
 },
 "en/attractions/muzeum-czekolady.html": {
 "date": "2027-01-01",
@@ -1013,7 +1013,7 @@
 },
 "en/attractions/muzeum-iluzji.html": {
 "date": "2027-01-01",
-"hash": "ef655d20f1ff042778e1ea36188c865c"
+"hash": "42666dbda35b278e5023ee7623e4330d"
 },
 "en/attractions/muzeum-instrumentow.html": {
 "date": "2027-01-01",
@@ -1145,7 +1145,7 @@
 },
 "en/attractions/park-solacki.html": {
 "date": "2027-01-01",
-"hash": "92074a0300d2134f6a32a9747411d043"
+"hash": "1279a24d14fa60a557a9b29657d822e1"
 },
 "en/attractions/park-szelagowski.html": {
 "date": "2027-01-01",
@@ -1185,7 +1185,7 @@
 },
 "en/attractions/pomnik-cegielskiego.html": {
 "date": "2027-01-01",
-"hash": "b01b3a50736975c9a80b12d01e8bb7ca"
+"hash": "c2ce3285f8f883b8ff565ae29e894cc0"
 },
 "en/attractions/pomnik-czerwca-1956.html": {
 "date": "2027-01-01",
@@ -1225,11 +1225,11 @@
 },
 "en/attractions/pomnik-marcinkowskiego.html": {
 "date": "2027-01-01",
-"hash": "3297bf623412f53e9a78de24b903c67b"
+"hash": "61c8d1de7ba534d957f2fc35d7be9267"
 },
 "en/attractions/pomnik-mickiewicza.html": {
 "date": "2027-01-01",
-"hash": "a4c9449992bd513503364ff73cf2f277"
+"hash": "8fec4f1f622ac11bf130b73a0e06ab9b"
 },
 "en/attractions/pomnik-paderewskiego.html": {
 "date": "2027-01-01",
@@ -1237,7 +1237,7 @@
 },
 "en/attractions/pomnik-panstwa-podziemnego.html": {
 "date": "2027-01-01",
-"hash": "8562335da8510e4f7714c3744e7169cf"
+"hash": "f204d85c4b6c12ef8bce431d0ec5e614"
 },
 "en/attractions/pomnik-powstancow.html": {
 "date": "2027-01-01",
@@ -1245,7 +1245,7 @@
 },
 "en/attractions/pomnik-ratajskiego.html": {
 "date": "2027-01-01",
-"hash": "3796e51048cacaa5c45df754cfc27962"
+"hash": "6f51cb2ad660bd8b087b03d883388ccf"
 },
 "en/attractions/pomnik-starego-marycha.html": {
 "date": "2027-01-01",
@@ -1277,7 +1277,7 @@
 },
 "en/attractions/salon-nowowiejskiego.html": {
 "date": "2027-01-01",
-"hash": "e62e9cab94306e97bbbab53deed276af"
+"hash": "56661ee0bd4deca9dc06062cd6f3df39"
 },
 "en/attractions/schron-przeciwatomowy.html": {
 "date": "2027-01-01",
@@ -1353,11 +1353,11 @@
 },
 "en/attractions/wpn.html": {
 "date": "2027-01-01",
-"hash": "6f3b89541f53af4d4afc63721da25258"
+"hash": "2d7a36f5eecf99c3dc98f47044f19288"
 },
 "en/attractions/wzgorze-sw-wojciecha.html": {
 "date": "2027-01-01",
-"hash": "bfa38499e812b73a307ab6ab1fe01fc5"
+"hash": "346b0542fcc721eedfd8ad4b7f35c31a"
 },
 "en/attractions/zagroda-zwierzat-goluchow.html": {
 "date": "2027-01-01",
@@ -1385,7 +1385,7 @@
 },
 "en/changes.html": {
 "date": "2027-01-01",
-"hash": "0bb7d525453529589a42e7db143e3411"
+"hash": "05baad49766103a5a3c9ee04affaba4a"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
@@ -1397,15 +1397,15 @@
 },
 "en/index.html": {
 "date": "2027-01-01",
-"hash": "0081c8642dbfc94014ea8bafdced7bc3"
+"hash": "23553bca645f556055bed03112cdbaa4"
 },
 "en/map.html": {
 "date": "2027-01-01",
-"hash": "3afed565b0e88361f8badaa72957b64d"
+"hash": "985f44cafbd0f05947a1e5a993ce6da7"
 },
 "en/museums.html": {
 "date": "2027-01-01",
-"hash": "d381e19a9c6fe1339bfc2c8fc5f047c2"
+"hash": "c832527d3f9096dece392a38fe1eaec6"
 },
 "en/photo-credits.html": {
 "date": "2026-12-31",
@@ -1433,7 +1433,7 @@
 },
 "index.html": {
 "date": "2027-01-01",
-"hash": "3ee137c6cdb2c3b891ef370fb05276fc"
+"hash": "762456aed2e904c5b3cc25a18fb3e6b8"
 },
 "informacje.html": {
 "date": "2027-01-01",
@@ -1453,11 +1453,11 @@
 },
 "mapa.html": {
 "date": "2027-01-01",
-"hash": "c47f4ef96f324d8027ffa83b02e4b086"
+"hash": "4c43fe45c906d40adb08baa66971d6c2"
 },
 "muzea.html": {
 "date": "2027-01-01",
-"hash": "440080602b7695f773b0a3fb79e1a0c2"
+"hash": "6b9731341bff95f1ca89eb60afc5e8cc"
 },
 "o-poznaniu.html": {
 "date": "2026-12-09",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-01",
-"hash": "901cd823da1dfd407bd11817e5358e59"
+"hash": "65dcf7118286dc503e870047118f1589"
 }
 }

@@ -367,7 +367,7 @@ TRIPS2 = [
         img="grod-pobiedziska", img_alt="Brama i palisada Grodu Pobiedziska z kładką i wieżą",
         short="Rodzinny park z drewnianym grodem z czasów Piastów: szermierka na piankowe miecze, łucznictwo i katapulta. Sezon: maj–wrzesień.",
         badge="Sezonowo",
-        status=("warning", "Dla zwiedzających indywidualnych Gród jest czynny od maja do września, w soboty i niedziele oraz w lipcu i sierpniu codziennie. Od października grupy mogą zwiedzać go tylko po wcześniejszej rezerwacji (do końca października)."),
+        status=("warning", "Gród jest teraz poza sezonem. Zwiedzający indywidualni wejdą od maja do września: w weekendy i wybrane święta, a w lipcu i sierpniu codziennie. Grupy są przyjmowane od kwietnia do października po wcześniejszej rezerwacji."),
         lead="Gród Pobiedziska to rodzinny park rozrywki, w którym dzieci i dorośli poznają życie we wczesnym średniowieczu. Do dyspozycji są arena walk na piankowe miecze, strzelanie z łuku i kuszy oraz z katapulty, wypożyczalnia strojów średniowiecznych i ognisko ze średniowiecznym gotowaniem.",
         sections=[
             ("Co robić", [
@@ -384,9 +384,9 @@ TRIPS2 = [
         address="ul. Fabryczna 68, 62-010 Pobiedziska",
         hours=[
             ("Weekendy, maj, czerwiec i wrzesień", "10:00–16:00"),
-            ("Weekend majowy (1–3.05) i czerwcowy (4–7.06)", "10:00–17:00"),
+            ("Weekend majowy i czerwcowy", "10:00–17:00 (dat na 2027 rok strona jeszcze nie podaje)"),
             ("Lipiec i sierpień, codziennie", "10:00–16:00"),
-            ("Poza sezonem", "tylko grupy po rezerwacji"),
+            ("Kwiecień i październik", "tylko grupy po rezerwacji"),
         ],
         tickets=[
             ("Normalny", "20 zł"), ("Ulgowy", "15 zł"),

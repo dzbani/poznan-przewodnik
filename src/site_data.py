@@ -864,7 +864,7 @@ MORE = [
             ]),
             ("Kościół i dzwonnica", [
                 "Według niepotwierdzonej tradycji na wzgórzu głosił Słowo Boże św. Wojciech. Najstarsza pewna wzmianka o kościele pochodzi z 1244 roku. Hipoteza łączy początki świątyni z nieudaną wyprawą chrystianizacyjną do Prusów w 1222 roku. Pierwszy kościół był niewielką budowlą romańską, a obecny, gotycki, pochodzi z XV wieku (parafia podaje jego pierwszą połowę). Do połowy XVI wieku dobudowano nawy boczne, a na przełomie XVI i XVII wieku szczyty renesansowe. Od południa przylega kaplica św. Antoniego.",
-                "Świątynia jest trójnawowa, ma 26,5 m długości i 17,6 m szerokości. Nawy główną i północną przykrywają sklepienia gwiaździste, a południową sieciowo-gwiaździste. Wnętrze zdobi secesyjna polichromia Antoniego Procajłowicza z lat 1911–1912. Ołtarz główny z 1953 roku, stylizowany na gotycki, ma w środku gotycką płaskorzeźbę Wniebowzięcia NMP z XVI wieku, przypisywaną uczniowi Wita Stwosza. W nawach bocznych stoją trzy ołtarze późnorenesansowe.",
+                "Świątynia jest trójnawowa, a jej wnętrze ma 26,5 m długości i 17,6 m szerokości. Nawy główną i północną przykrywają sklepienia gwiaździste, a południową sieciowo-gwiaździste. Wnętrze zdobi secesyjna polichromia Antoniego Procajłowicza, malowana od 1911 roku. Ołtarz główny z 1953 roku, stylizowany na gotycki, ma w środku gotycką płaskorzeźbę Wniebowzięcia NMP z XVI wieku, przypisywaną uczniowi Wita Stwosza. W nawach bocznych stoją trzy ołtarze późnorenesansowe.",
                 "W czasie II wojny światowej był to jeden z dwóch poznańskich kościołów dostępnych dla ludności polskiej. W 1945 roku kościół zniszczono w walkach o Poznań, ale wkrótce go odbudowano.",
                 "Przy kościele stoi drewniana dzwonnica z XVII wieku, kryta gontem, z trzema dzwonami. W latach 80. XV wieku do południowo-zachodniego narożnika kościoła dostawiono też wieżę pełniącą funkcję dzwonnicy, dziś wtopioną w mury.",
                 "Na ścianach kościoła i na otaczającym go murze wiszą liczne tablice pamiątkowe zasłużonych wielkopolan.",
@@ -885,6 +885,7 @@ MORE = [
         phone="+48 793 842 860", www=("swietywojciech.archpoznan.pl", "http://www.swietywojciech.archpoznan.pl/"),
         credit="wzgorze-sw-wojciecha",
         sources=[("Parafia św. Wojciecha: strona parafii (msze, historia kościoła, dzwonnica, krypta, kontakt)", "http://www.swietywojciech.archpoznan.pl/"),
+                 ("Parafia św. Wojciecha: historia kościoła (wymiary i polichromia)", "http://www.swietywojciech.archpoznan.pl/historia/historia.html"),
                  ("kultura.poznan.pl: Krypta Zasłużonych Wielkopolan", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/krypta-zasluzonych-wielkopolan,35331.html"),
                  ("Poznan.pl: Kościół św. Wojciecha", "https://www.poznan.pl/mim/wortals/turystyka/-,p,37,50,92.html"),
                  ("zabytek.pl: Kościół parafialny pw. św. Wojciecha", "https://zabytek.pl/pl/obiekty/poznan-kosciol-par-pw-sw-wojciecha")],
@@ -1045,6 +1046,7 @@ MORE = [
         phone="+48 602 658 961", www=("bambrzy.poznan.pl", "https://www.bambrzy.poznan.pl/"),
         credit="muzeum-bambrow",
         sources=[("Towarzystwo Bambrów Poznańskich: informacje dla zwiedzających", "https://www.bambrzy.poznan.pl/node/7"),
+                 ("Towarzystwo Bambrów Poznańskich: historia (lata osiedlania)", "https://www.bambrzy.poznan.pl/node/2"),
                  ("Wikipedia: Bambrzy", "https://pl.wikipedia.org/wiki/Bambrzy")],
     ),
     dict(
@@ -1198,6 +1200,7 @@ MORE = [
         phone=None, www=("poznan.pl", "https://www.poznan.pl/mim/info/news/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
         credit="park-solacki",
         sources=[("poznan.pl: Park Sołacki – zieleń z ponad 100-letnią historią", "https://www.poznan.pl/mim/info/news/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
+                 ("Rada Osiedla Sołacz: Na Sołaczu (wpis do rejestru zabytków)", "https://solacz.poznan.pl/solacz/"),
                  ("Wikipedia: Park Sołacki", "https://pl.wikipedia.org/wiki/Park_Sołacki")],
     ),
     dict(
@@ -1544,7 +1547,8 @@ def _source_tier(_url):
     _h = _h[4:] if _h.startswith("www.") else _h
     if _h in ("pl.wikipedia.org", "en.wikipedia.org", "dzieje.pl", "poznan.tvp.pl", "turturi.com", "woia.pl"):
         return 2
-    if _h in ("poznan.pl", "kultura.poznan.pl", "visitpoznan.pl", "regionwielkopolska.pl", "ztm.poznan.pl", "mpk.poznan.pl", "bracz.edu.pl"):
+    if _h in ("poznan.pl", "kultura.poznan.pl", "visitpoznan.pl", "regionwielkopolska.pl", "ztm.poznan.pl", "mpk.poznan.pl", "bracz.edu.pl",
+              "sm.poznan.pl", "poznan.uw.gov.pl", "solacz.poznan.pl"):
         return 1
     return 0
 for _a in ATTRACTIONS:

@@ -243,7 +243,7 @@ EN_BATCH6 = {
         img_alt="The gate and palisade of the Pobiedziska Stronghold with a footbridge and tower",
         short="A family park with a wooden stronghold from Piast times: foam-sword fencing, archery and a catapult. Season: May–September.",
         badge="Seasonal",
-        status="For individual visitors the Stronghold is open from May to September, on Saturdays and Sundays and every day in July and August. From October groups can visit only by prior booking (until the end of October).",
+        status="The Stronghold is now out of season. Individual visitors can come from May to September: at weekends and on selected holidays, and every day in July and August. Groups are accepted from April to October by prior booking.",
         lead="The Pobiedziska Stronghold is a family amusement park in which children and adults learn about life in the early Middle Ages. It offers an arena for foam-sword fights, archery and crossbow shooting and a catapult, a hire shop for medieval costumes and a campfire with medieval cooking.",
         sections=[
             ("What to do", [
@@ -257,8 +257,8 @@ EN_BATCH6 = {
                 "A catapult shot costs PLN 10, and a campfire PLN 150. Organised groups are accepted from April to October, 8:00–20:00, by prior booking (601 377 802 or biuro@grodpobiedziska.pl).",
             ]),
         ],
-        hours=[("Weekends, May, June and September", "10:00–16:00"), ("May holiday weekend (1–3 May) and June weekend (4–7 June)", "10:00–17:00"),
-               ("July and August, daily", "10:00–16:00"), ("Off season", "groups only, by booking")],
+        hours=[("Weekends, May, June and September", "10:00–16:00"), ("May holiday weekend and June weekend", "10:00–17:00 (the site does not yet give the 2027 dates)"),
+               ("July and August, daily", "10:00–16:00"), ("April and October", "groups only, by booking")],
         tickets=[("Standard", "PLN 20"), ("Reduced", "PLN 15"), ("Family 2+2", "PLN 60"), ("Family 2+3", "PLN 65"),
                  ("Children under 3", "free"), ("Catapult shot", "PLN 10")],
         getting=[("Train", "Pobiedziska lies on the Poznań–Gniezno line, at the station Pobiedziska Letnisko."),

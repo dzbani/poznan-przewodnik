@@ -28,7 +28,7 @@ EN_BATCH13 = {
         short="A monument of 1960 by the Poznań Crosses. The first monument to the poet on Polish lands stood in Poznań in 1859.",
         badge="Free",
         status=None,
-        lead="The present monument to Adam Mickiewicz, by Bazyli Wojtowicz, was unveiled in 1960 on Plac Mickiewicza. It is a four-metre figure on a two-metre plinth.",
+        lead="The present monument to Adam Mickiewicz, by Bazyli Wojtowicz, was unveiled in 1960 on Plac Mickiewicza.",
         sections=[
             ("The first Mickiewicz monument", [
                 "After the poet's death the people of Poznań collected money for a monument and ordered it from Władysław Oleszczyński in Paris. The Prussian authorities long refused to agree to the location.",
@@ -85,14 +85,14 @@ EN_BATCH13 = {
     "pomnik-panstwa-podziemnego": dict(
         name="Monument to the Polish Underground State",
         img_alt="The Monument to the Polish Underground State with eagle silhouettes",
-        short="A modern monument of 2007: symbolic ruins, a glass crypt and eagles taking flight.",
+        short="A modern monument of 2007: the symbolic ruins of a house, from which Polish eagles fly out to freedom.",
         badge="Free",
         status=None,
         lead="The Monument to the Polish Underground State and the Home Army stands behind the Grand Theatre, at the corner of Aleje Niepodległości and ul. Libelta, on the edge of Wieniawski Park.",
         sections=[
             ("About the monument", [
                 "It was designed by Prof. Mariusz Kulpa of the Academy of Fine Arts in Gdańsk, winner of the competition. It was unveiled on 26 September 2007 in the presence of, among others, the last President of the Republic of Poland in exile, Ryszard Kaczorowski.",
-                "It consists of six memorial pillars with plaques, a glazed crypt symbolising the descent into the underground, and the silhouettes of eagles rising above them. The rust-coloured sheet metal was brought from Finland.",
+                "It is an allegory of a destroyed house: eagles, symbols of freedom, fly out of the rubble of heavy slabs, and memorial pillars stand around.",
             ]),
         ],
         hours=OUTSIDE,
@@ -210,8 +210,8 @@ EN_BATCH13 = {
         lead="The monument to Karol Marcinkowski, physician and social activist, stands where Aleje Marcinkowskiego meets ul. 23 Lutego. It was unveiled in 2005.",
         sections=[
             ("About the monument", [
-                "It was designed by the Gdańsk sculptor Stanisław Radwański. Marcinkowski stands in a long coat of the period, with a cane in his hand, on a tall granite plinth.",
-                "The inscription on the plinth reads: “Karol Marcinkowski – creator of organic work”.",
+                "It was designed by the Gdańsk sculptor Stanisław Radwański. Marcinkowski sits on top of a tall red plinth, in a long coat of the period, with a cane.",
+                "The inscription on the plinth reads: “Karol Marcinkowski 1800–1846, creator of organic work”.",
             ]),
             ("Good to know", [
                 "Marcinkowski initiated the building of the Hotel Bazar, a centre of Polish life in 19th-century Poznań.",
@@ -282,9 +282,8 @@ EN_BATCH13 = {
         lead="The monument to Hipolit Cegielski, industrialist and creator of Polish economic patriotism, stands at the corner of ul. Święty Marcin and ul. Podgórna, by Plac Wiosny Ludów.",
         sections=[
             ("About the monument", [
-                "It was designed by the Poznań sculptor Krzysztof Jakubik, and the donor was the Hipolit Cegielski Society.",
+                "It was designed by the sculptor Prof. Krzysztof Jakubik. The monument was built on the initiative of the Hipolit Cegielski Society, thanks to the generosity of donors, and was unveiled on 19 September 2009.",
                 "Cegielski stands leaning on a steam engine, a symbol of his works, from which the famous Cegielski Works (HCP) grew.",
-                "The idea of commemorating Cegielski had already appeared in the interwar period, but the monument was created only much later.",
             ]),
             ("Good to know", [
                 "Cegielski's first works operated on nearby ul. Kozia, and later on ul. Strzelecka.",
@@ -321,8 +320,8 @@ EN_BATCH13 = {
         lead="The monument to Cyryl Ratajski, the pre-war mayor of Poznań, stands on Plac Andersa in front of the Poznań Financial Centre, on the ul. Półwiejska side.",
         sections=[
             ("About the monument", [
-                "It was unveiled on 23 April 2002 in the presence of Ratajski's granddaughter and three post-war mayors of the city. The author is the Warsaw sculptor Jan Kucz.",
-                "The names of the sponsors were entered in a commemorative book, later handed to the city history museum.",
+                "It was unveiled on 26 April 2002 by Ratajski's granddaughter, Zofia Ratajska-Thaler, and three post-war mayors of the city, and blessed by Archbishop Stanisław Gądecki. The author is the Warsaw sculptor Jan Kucz.",
+                "The names of the sponsors were listed in a commemorative book, which was to go to the Museum of Poznań.",
             ]),
             ("Good to know", [
                 "It is a few steps from Stary Browar and the Półwiejska pedestrian street with the Old Marych Monument.",

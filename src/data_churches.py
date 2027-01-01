@@ -8,7 +8,7 @@ POI = "https://www.poznan.pl/mim/wortals/turystyka/koscioly-zabytkowe,poi,2471/-
 
 
 def church(slug, name, poi_id, address, short, lead, history, see, img_alt,
-           extra=None, phone=None, www=None, badge="Wstęp wolny"):
+           extra=None, phone=None, www=None, badge="Wstęp wolny", extra_sources=()):
     """Wpis kościoła: wstęp wolny, zwiedzanie poza nabożeństwami, źródło z poznan.pl."""
     sections = [("Historia", history), ("Co zobaczyć", see)]
     sections.append(("Warto wiedzieć", (extra or []) + [
@@ -22,7 +22,7 @@ def church(slug, name, poi_id, address, short, lead, history, see, img_alt,
         hours=[("Zwiedzanie", "poza nabożeństwami"), ("Godziny mszy", "w ogłoszeniach parafii")],
         tickets=[("Wstęp", "bezpłatnie")],
         phone=phone, www=www or ("poznan.pl", src), credit=slug,
-        sources=[("poznan.pl: " + name, src)],
+        sources=[("poznan.pl: " + name, src), *extra_sources],
     )
 
 
@@ -180,7 +180,8 @@ CHURCHES = [
          "Kamienną chrzcielnicę z rzeźbą chrztu Chrystusa i ambonę z figurami ewangelistów.",
          "Symboliczny grób z pomnikiem ks. Jerzego Popiełuszki przy bramie."],
         "Neoromański kościół Matki Boskiej Bolesnej",
-        phone="+48 61 866 87 38"),
+        phone="+48 61 866 54 82",
+        extra_sources=[("Parafia Matki Boskiej Bolesnej: biuro parafialne", "https://mbbolesna.archpoznan.pl/biuro-parafialne/")]),
     church(
         "kosciol-zmartwychwstania", "Kościół Zmartwychwstania Pańskiego", 66162,
         "ul. Dąbrówki 4/7, 61-501 Poznań",

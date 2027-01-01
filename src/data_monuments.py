@@ -150,7 +150,7 @@ MONUMENTS = [
     M("pomnik-mickiewicza", "Pomnik Adama Mickiewicza",
       "Pomnik Adama Mickiewicza na placu Mickiewicza",
       "Pomnik z 1960 roku przy Poznańskich Krzyżach. Pierwszy pomnik poety na ziemiach polskich stanął w Poznaniu w 1859 roku.",
-      "Obecny pomnik Adama Mickiewicza, dzieło Bazylego Wojtowicza, odsłonięto w 1960 roku na placu Mickiewicza. To czterometrowa figura na dwumetrowym cokole.",
+      "Obecny pomnik Adama Mickiewicza, dzieło Bazylego Wojtowicza, odsłonięto w 1960 roku na placu Mickiewicza.",
       [("Pierwszy pomnik Mickiewicza", [
           "Po śmierci poety poznaniacy zebrali pieniądze na pomnik i zamówili go u Władysława Oleszczyńskiego w Paryżu. Władze pruskie długo nie zgadzały się na lokalizację.",
           "Pomnik odsłonięto 7 maja 1859 roku w ogrodzie przy kościele św. Marcina. Był to pierwszy pomnik Mickiewicza na ziemiach polskich. Później zastąpiono go odlewem z brązu, a Niemcy zniszczyli oba monumenty.",
@@ -213,15 +213,17 @@ MONUMENTS = [
 
     M("pomnik-panstwa-podziemnego", "Pomnik Polskiego Państwa Podziemnego",
       "Pomnik Polskiego Państwa Podziemnego z sylwetkami orłów",
-      "Nowoczesny pomnik z 2007 roku: symboliczne ruiny, szklana krypta i orły zrywające się do lotu.",
+      "Nowoczesny pomnik z 2007 roku: symboliczne ruiny domu, z których wylatują na wolność polskie orły.",
       "Pomnik Polskiego Państwa Podziemnego i Armii Krajowej stoi na tyłach Teatru Wielkiego, na rogu alei Niepodległości i ulicy Libelta, na skraju Parku Wieniawskiego.",
       [("O pomniku", [
           "Zaprojektował go prof. Mariusz Kulpa z gdańskiej ASP, zwycięzca konkursu. Odsłonięto go 26 września 2007 roku w obecności m.in. ostatniego prezydenta RP na uchodźstwie Ryszarda Kaczorowskiego.",
-          "Składa się z sześciu słupów pamięci z tablicami, oszklonej krypty symbolizującej zejście do podziemia i unoszących się nad nimi sylwetek orłów. Rdzawą blachę sprowadzono z Finlandii.",
+          "To alegoria zburzonego domu: z rumowiska ciężkich płyt wylatują orły, symbole wolności, a wokół rozmieszczono słupy pamięci.",
       ])],
       "al. Niepodległości / ul. Libelta, 61-714 Poznań",
       ("poznan.pl: Pomnik Polskiego Państwa Podziemnego", PM + "polskiego-panstwa-podziemnego,39373.html"),
-      [wiki("Pomnik Polskiego Państwa Podziemnego w Poznaniu")]),
+      [("poznan.pl: Uroczyste odsłonięcie pomnika (27.09.2007)", "https://www.poznan.pl/mim/info/news/odsloniecie-pomnika-polskiego-panstwa-podziemnego-i-armii-krajowej,22242.html"),
+       ("poznan.pl: Pomnik stanie w Poznaniu (projekt)", "https://www.poznan.pl/mim/info/news/pomnik-polskiego-panstwa-podziemnego-i-ak-stanie-w-poznaniu,16130.html"),
+       wiki("Pomnik Polskiego Państwa Podziemnego w Poznaniu")]),
 
     M("pomnik-armii-poznan", "Pomnik Armii „Poznań”",
       "Pomnik Armii Poznań: strzeliste ostrza naprzeciw pochylonych brył",
@@ -309,8 +311,8 @@ MONUMENTS = [
       "Pomnik lekarza i społecznika, twórcy pracy organicznej, odsłonięty w 2005 roku.",
       "Pomnik Karola Marcinkowskiego, lekarza i społecznika, stoi u zbiegu Alej Marcinkowskiego i ulicy 23 Lutego. Odsłonięto go w 2005 roku.",
       [("O pomniku", [
-          "Zaprojektował go gdański rzeźbiarz Stanisław Radwański. Marcinkowski stoi w długim płaszczu z epoki, z laską w dłoni, na wysokim cokole z granitu.",
-          "Napis na cokole głosi: „Karol Marcinkowski – twórca pracy organicznej”.",
+          "Zaprojektował go gdański rzeźbiarz Stanisław Radwański. Na wysokim czerwonym cokole siedzi Marcinkowski w długim płaszczu z epoki, z laską.",
+          "Na cokole widnieje napis „Karol Marcinkowski 1800–1846, twórca pracy organicznej”.",
       ]),
        ("Warto wiedzieć", [
           "Marcinkowski był inicjatorem budowy hotelu Bazar, ośrodka polskiego życia w XIX-wiecznym Poznaniu.",
@@ -318,7 +320,8 @@ MONUMENTS = [
       ])],
       "al. Marcinkowskiego / ul. 23 Lutego, 61-745 Poznań",
       ("poznan.pl: Pomnik Karola Marcinkowskiego", PM + "karola-marcinkowskiego,40371.html"),
-      [wiki("Pomnik Karola Marcinkowskiego w Poznaniu"), wiki("Karol Marcinkowski")]),
+      [("poznan.pl: Odsłonięcie pomnika Karola Marcinkowskiego (29.06.2005)", "https://www.poznan.pl/mim/info/news/odsloniecie-pomnika-karola-marcinkowskiego,4903.html"),
+       wiki("Pomnik Karola Marcinkowskiego w Poznaniu"), wiki("Karol Marcinkowski")]),
 
     M("pomnik-janickiego", "Pomnik Klemensa Janickiego",
       "Pomnik siedzącego poety Klemensa Janickiego na kolumnie",
@@ -365,16 +368,16 @@ MONUMENTS = [
       "Przemysłowiec oparty o maszynę parową, przy placu Wiosny Ludów.",
       "Pomnik Hipolita Cegielskiego, przemysłowca i twórcy polskiego patriotyzmu gospodarczego, stoi na rogu ulic Święty Marcin i Podgórnej, przy placu Wiosny Ludów.",
       [("O pomniku", [
-          "Zaprojektował go poznański rzeźbiarz Krzysztof Jakubik, a fundatorem było Towarzystwo im. Hipolita Cegielskiego.",
+          "Zaprojektował go rzeźbiarz prof. Krzysztof Jakubik. Pomnik powstał z inicjatywy Towarzystwa im. Hipolita Cegielskiego i dzięki ofiarności darczyńców, a odsłonięto go 19 września 2009 roku.",
           "Cegielski stoi oparty o maszynę parową, symbol swoich zakładów, z których wyrosły słynne Zakłady Cegielskiego (HCP).",
-          "Pomysł upamiętnienia Cegielskiego pojawił się już w okresie międzywojennym, ale pomnik powstał dopiero znacznie później.",
       ]),
        ("Warto wiedzieć", [
           "Pierwsze zakłady Cegielskiego działały przy pobliskiej ulicy Koziej, a później przy Strzeleckiej.",
       ])],
       "ul. Święty Marcin / ul. Podgórna, 61-829 Poznań",
       ("poznan.pl: Pomnik Hipolita Cegielskiego", PM + "hipolita-cegielskiego,51453.html"),
-      [wiki("Pomnik Hipolita Cegielskiego w Poznaniu")]),
+      [("Wielkopolski Urząd Wojewódzki: odsłonięcie pomnika Cegielskiego", "https://poznan.uw.gov.pl/wydarzenia-archiwalne/labor-omnia-vincit"),
+       wiki("Pomnik Hipolita Cegielskiego w Poznaniu")]),
 
     M("pomnik-paderewskiego", "Pomnik Ignacego Jana Paderewskiego",
       "Figura Paderewskiego przed szklaną fasadą Akademii Muzycznej",
@@ -398,15 +401,16 @@ MONUMENTS = [
       "Pomnik zasłużonego przedwojennego prezydenta Poznania z 2002 roku, przy placu Andersa.",
       "Pomnik Cyryla Ratajskiego, przedwojennego prezydenta Poznania, stoi na placu Andersa przed Poznańskim Centrum Finansowym, od strony ulicy Półwiejskiej.",
       [("O pomniku", [
-          "Odsłonięto go 23 kwietnia 2002 roku w obecności wnuczki Ratajskiego i trzech powojennych prezydentów miasta. Autorem jest warszawski rzeźbiarz Jan Kucz.",
-          "Nazwiska sponsorów wpisano do księgi pamiątkowej, przekazanej potem do muzeum historii miasta.",
+          "Odsłonięto go 26 kwietnia 2002 roku. Dokonali tego wnuczka Ratajskiego, Zofia Ratajska-Thaler, i trzej powojenni prezydenci miasta, a pomnik poświęcił abp Stanisław Gądecki. Autorem jest warszawski rzeźbiarz Jan Kucz.",
+          "Nazwiska sponsorów znalazły się w księdze pamiątkowej, która miała trafić do Muzeum Miasta Poznania.",
       ]),
        ("Warto wiedzieć", [
           "To kilka kroków od Starego Browaru i deptaka na Półwiejskiej z pomnikiem Starego Marycha.",
       ])],
       "pl. Andersa 5, 61-894 Poznań",
       ("poznan.pl: Pomnik Cyryla Ratajskiego", PM + "cyryla-ratajskiego,40375.html"),
-      [wiki("Pomnik Cyryla Ratajskiego w Poznaniu")]),
+      [("poznan.pl: Odsłonięcie pomnika Cyryla Ratajskiego (26.04.2002)", "https://sm.poznan.pl/mim/straz/news,1016/odsloniecie-pomnika-cyryla-ratajskiego,324.html"),
+       wiki("Pomnik Cyryla Ratajskiego w Poznaniu")]),
 
     M("pomnik-kosciuszki", "Pomnik Tadeusza Kościuszki",
       "Pomnik Tadeusza Kościuszki na skwerze przy ulicy Grunwaldzkiej",
