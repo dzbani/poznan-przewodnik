@@ -19,7 +19,7 @@ TRIPS2 = [
                 "Najstarsze elementy zamku to piwnice z drugiej połowy XVI wieku pod tarasem dziedzińca, fundamenty belwederu i trzy wieże widoczne z dziedzińca. Są pozostałością dworu obronnego z około 1560 roku, wzniesionego przez Rafała Leszczyńskiego. Wacław Leszczyński odziedziczył Gołuchów w 1592 roku i na początku XVII wieku przekształcił go w rezydencję magnacką.",
                 "W 1853 roku dobra kupił Tytus Działyński dla syna Jana, który w 1857 roku ożenił się z Izabellą z Czartoryskich. Izabella sprowadziła z Francji architekta, rzeźbiarza i malarza, a wzorem były zamki nad Loarą. Prace trwały kilkanaście lat. Bryła po XIX-wiecznej restauracji tylko pozornie jest jednolitym renesansem francuskim, bo powstała w trzech fazach budowlanych.",
                 "Izabella planowała zamek jako rezydencję i muzeum. Sześć lat przed śmiercią utworzyła Ordynację Książąt Czartoryskich w Gołuchowie, której statut gwarantował ogólną dostępność zbiorów i ich niepodzielność. Zmarła w 1899 roku we Francji i została pochowana w kaplicy na terenie parku.",
-                "Prywatne muzeum działało do września 1939 roku. Niemcy zrabowali zbiory, część zniszczono lub zaginęła, a część wróciła do Polski w 1956 roku z ZSRR. W 1951 roku zamek przejęło Muzeum Narodowe w Poznaniu, które przeprowadziło dwa kompleksowe prace konserwatorskie i wyposażyło sale we własne zbiory, m.in. gobeliny, malarstwo renesansowe, meble i rzemiosło artystyczne.",
+                "Prywatne muzeum działało do września 1939 roku. Niemcy zrabowali zbiory, część zniszczono lub zaginęła, a część wróciła do Polski w 1956 roku z ZSRR. W 1951 roku zamek przejęło Muzeum Narodowe w Poznaniu, które dwukrotnie przeprowadziło kompleksowe prace konserwatorskie i wyposażyło sale we własne zbiory, m.in. gobeliny, malarstwo renesansowe, meble i rzemiosło artystyczne.",
             ]),
             ("Co zobaczyć", [
                 "Wnętrza: Salę Polską, Salę Muzealną, Salę Waz Greckich, Salę Starożytności, Sypialnię Księżnej Małgorzaty, klatkę schodową, bibliotekę, Sypialnię Królewską, salon, Salę Stołową i krużganek.",
@@ -147,7 +147,7 @@ TRIPS2 = [
         short="Czynna parowozownia z 1907 roku, skąd wyjeżdżają parowozy z pociągami pasażerskimi. Zwiedzanie codziennie 7:00–16:00.",
         badge="Codziennie",
         status=None,
-        lead="Parowozownia w Wolsztynie to czynna stacja parowozów, z której do dziś wyjeżdżają pociągi z lokomotywą parową. Halę z wieżą wodną zbudowano w 1907 roku. To czynna parowozownia, w której nadal przygotowuje się parowozy do jazdy.",
+        lead="Parowozownia w Wolsztynie to czynna stacja parowozów, z której do dziś wyjeżdżają pociągi z lokomotywą parową. Halę z wieżą wodną zbudowano w 1907 roku.",
         sections=[
             ("Historia", [
                 "W 1907 roku powstała parowozownia z wieżą wodną. W 1991 roku zmieniono nazwę lokomotywowni na Parowozownię w Wolsztynie.",
@@ -377,7 +377,7 @@ TRIPS2 = [
             ]),
             ("Warto wiedzieć", [
                 "Na terenie jest zadaszona wiata, a przy złej pogodzie można skorzystać z sali dydaktycznej. Parking przy obiekcie jest bezpłatny.",
-                "Gród przyjmuje grupy zorganizowane od kwietnia do października po wcześniejszej rezerwacji. Strona gródka honoruje Poznańską Kartę Turystyczną i Kartę Dużej Rodziny.",
+                "Strona gródka honoruje Poznańską Kartę Turystyczną i Kartę Dużej Rodziny.",
                 "Strzał z katapulty kosztuje 10 zł, a ognisko 150 zł. Grupy zorganizowane przyjmowane są od kwietnia do października, w godzinach 8:00–20:00, po wcześniejszej rezerwacji (601 377 802 lub biuro@grodpobiedziska.pl).",
             ]),
         ],
@@ -411,8 +411,8 @@ TRIPS2 = [
         lead="Park Krajobrazowy Puszcza Zielonka to jeden z największych kompleksów leśnych środkowej Wielkopolski, położony zaledwie kilka kilometrów na północny wschód od Poznania. Utworzono go w 1993 roku, ma 12 202 hektary, a leśny krajobraz jest tu poprzecinany jeziorami i rzekami.",
         sections=[
             ("Przyroda", [
-                "Park chroni jeden z największych kompleksów leśnych środkowej Wielkopolski, w większości pokryty lasem. Na jego terenie jest pięć rezerwatów przyrody: Jezioro Czarne, Jezioro Pławno, Klasztorne Modrzewie koło Dąbrówki Kościelnej, Las mieszany w Nadleśnictwie Łopuchówko oraz Żywiec dziewięciolistny.",
-                "Na terenie parku leżą liczne jeziora. Do najbardziej znanych należą Czarne, Pławno i Bolechowskie, a Wikipedia wymienia też Kościołek, Leśne, Kamińskie i Miejskie. Ich liczba zależy od tego, jaką definicję zbiornika wodnego przyjąć. Płyną tu Warta, Trojanka i Struga Wierzenicka. Żyją tu jelenie, dziki, bobry, żurawie i ptaki drapieżne.",
+                "Teren parku w większości pokrywa las. Na jego terenie jest pięć rezerwatów przyrody: Jezioro Czarne, Jezioro Pławno, Klasztorne Modrzewie koło Dąbrówki Kościelnej, Las mieszany w Nadleśnictwie Łopuchówko oraz Żywiec dziewięciolistny.",
+                "Na terenie parku leżą liczne jeziora. Do najbardziej znanych należą Czarne, Pławno i Bolechowskie, inne źródła wymieniają też Kościołek, Leśne, Kamińskie i Miejskie. Ich liczba zależy od tego, jaką definicję zbiornika wodnego przyjąć. Płyną tu Warta, Trojanka i Struga Wierzenicka. Żyją tu jelenie, dziki, bobry, żurawie i ptaki drapieżne.",
                 "Na terenie parku działa Leśny Zakład Doświadczalny, placówka badawcza Uniwersytetu Przyrodniczego w Poznaniu.",
             ]),
             ("Co zobaczyć", [

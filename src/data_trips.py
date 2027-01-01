@@ -332,7 +332,7 @@ TRIPS = [
             ]),
             ("Warto wiedzieć", [
                 "Za wejście na teren parku nie pobiera się opłat. Płatne jest tylko Muzeum Przyrodnicze.",
-                "Według Wikipedii park odwiedza około 1,2 mln osób rocznie.",
+                "Park odwiedza rocznie nawet około 1,2 mln osób.",
                 "W parku jest 9 parkingów. Osiem jest płatnych (parkometr lub aplikacja), a bezpłatny jest parking przy Trzcielińskim Bagnie.",
             ]),
         ],

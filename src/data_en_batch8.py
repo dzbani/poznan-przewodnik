@@ -52,7 +52,7 @@ EN_BATCH8 = {
             ]),
             ("Good to know", [
                 "There is no charge for entering the park. Only the Natural History Museum is paid.",
-                "According to Wikipedia the park is visited by about 1.2 million people a year.",
+                "The park is visited by as many as about 1.2 million people a year.",
                 "There are 9 car parks in the park. Eight are paid (parking meter or app), and the car park by Trzcielińskie Bagno is free.",
             ]),
         ],

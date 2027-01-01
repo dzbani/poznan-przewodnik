@@ -121,7 +121,7 @@ EN_BATCH6 = {
                 "The oldest parts of the castle are the cellars from the second half of the 16th century beneath the courtyard terrace, the foundations of the belvedere and the three towers visible from the courtyard. They are what remains of a fortified manor of about 1560, built by Rafał Leszczyński. Wacław Leszczyński inherited Gołuchów in 1592 and at the beginning of the 17th century turned it into a magnate residence.",
                 "In 1853 the estate was bought by Tytus Działyński for his son Jan, who married Izabella Czartoryska in 1857. Izabella brought an architect, a sculptor and a painter from France, with the châteaux of the Loire as the model. The work took more than a dozen years. After its 19th-century restoration the building is only seemingly a uniform French Renaissance one, because it arose in three building phases.",
                 "Izabella planned the castle as a residence and a museum. Six years before her death she established the Czartoryski Princes' Entail in Gołuchów, whose statute guaranteed general access to the collections and their indivisibility. She died in France in 1899 and was buried in a chapel in the park.",
-                "The private museum operated until September 1939. The Germans plundered the collections, some were destroyed or lost, and some returned to Poland in 1956 from the USSR. In 1951 the castle was taken over by the National Museum in Poznań, which carried out two comprehensive conservation projects and furnished the rooms with its own collections, among them tapestries, Renaissance painting, furniture and decorative arts.",
+                "The private museum operated until September 1939. The Germans plundered the collections, some were destroyed or lost, and some returned to Poland in 1956 from the USSR. In 1951 the castle was taken over by the National Museum in Poznań, which carried out comprehensive conservation work twice and furnished the rooms with its own collections, among them tapestries, Renaissance painting, furniture and decorative arts.",
             ]),
             ("What to see", [
                 "The interiors: the Polish Room, the Museum Room, the Greek Vases Room, the Antiquities Room, Princess Małgorzata's Bedroom, the staircase, the library, the Royal Bedroom, the salon, the Dining Room and the cloister.",
@@ -187,7 +187,7 @@ EN_BATCH6 = {
         short="A working locomotive depot from 1907, from which steam locomotives leave with passenger trains. Visits daily 7:00–16:00.",
         badge="Daily",
         status=None,
-        lead="The depot in Wolsztyn is a working steam locomotive station from which trains with a steam locomotive still leave today. The hall with its water tower was built in 1907. It is a working depot in which steam locomotives are still prepared for the road.",
+        lead="The depot in Wolsztyn is a working steam locomotive station from which trains with a steam locomotive still leave today. The hall with its water tower was built in 1907.",
         sections=[
             ("History", [
                 "In 1907 the depot was built with a water tower. In 1991 the locomotive depot was renamed the Steam Locomotive Depot in Wolsztyn.",
@@ -218,8 +218,8 @@ EN_BATCH6 = {
         lead="The Zielonka Forest Landscape Park is one of the largest forest complexes of central Greater Poland, only a few kilometres north-east of Poznań. It was established in 1993, covers 12,202 hectares, and its forest landscape is crossed by lakes and rivers.",
         sections=[
             ("Nature", [
-                "The park protects one of the largest forest complexes of central Greater Poland, mostly covered with forest. There are five nature reserves on its territory: Lake Czarne, Lake Pławno, Klasztorne Modrzewie near Dąbrówka Kościelna, the Mixed Forest in the Łopuchówko Forest District, and Żywiec dziewięciolistny (the nine-leaved toothwort).",
-                "Numerous lakes lie in the park. The best known are Czarne, Pławno and Bolechowskie, and Wikipedia also lists Kościołek, Leśne, Kamińskie and Miejskie. Their number depends on how a body of water is defined. The Warta, the Trojanka and the Struga Wierzenicka flow through it. Deer, wild boar, beavers, cranes and birds of prey live here.",
+                "Most of the park is covered with forest. There are five nature reserves on its territory: Lake Czarne, Lake Pławno, Klasztorne Modrzewie near Dąbrówka Kościelna, the Mixed Forest in the Łopuchówko Forest District, and Żywiec dziewięciolistny (the nine-leaved toothwort).",
+                "Numerous lakes lie in the park. The best known are Czarne, Pławno and Bolechowskie, and other sources also list Kościołek, Leśne, Kamińskie and Miejskie. Their number depends on how a body of water is defined. The Warta, the Trojanka and the Struga Wierzenicka flow through it. Deer, wild boar, beavers, cranes and birds of prey live here.",
                 "The park is home to the Forest Experimental Station (Leśny Zakład Doświadczalny), a research facility of the Poznań University of Life Sciences.",
             ]),
             ("What to see", [
@@ -253,7 +253,7 @@ EN_BATCH6 = {
             ]),
             ("Good to know", [
                 "There is a covered shelter on the grounds, and in bad weather you can use the educational room. Parking at the site is free.",
-                "The Stronghold accepts organised groups from April to October by prior booking. Its website honours the Poznań Tourist Card and the Large Family Card.",
+                "Its website honours the Poznań Tourist Card and the Large Family Card.",
                 "A catapult shot costs PLN 10, and a campfire PLN 150. Organised groups are accepted from April to October, 8:00–20:00, by prior booking (601 377 802 or biuro@grodpobiedziska.pl).",
             ]),
         ],
