@@ -10,7 +10,10 @@ miasto nie zgadza się na jarmarki na Starym Rynku) i akcja „Poznań za pół 
 # 27.10.2026: terminy porównane z oficjalnymi stronami organizatorów (listopad–grudzień 2026 i edycje 2027), bez zmian w danych.
 # 31.12.2026: terminy porównane ze stronami organizatorów. Wyjątki: WOŚP i Recordowa Dziesiątka potwierdzone
 # przez wyszukiwarkę (strony odmawiają automatom), Męskie Granie 2027 wg eBilet, Festiwal Nauki bez daty.
-CAL_CHECKED = "31.12.2026"
+# 01.01.2027: ponownie porównane. Wyjątki: Recordowa Dziesiątka i Bieg Noworoczny przez wyszukiwarkę (strony
+# odmawiają automatom), WOŚP wg poznan.pl, Męskie Granie wg eBilet. Link Festiwalu Nauki prowadzi na stronę UAM,
+# bo festiwal.amu.edu.pl ma błąd certyfikatu; po naprawie można przywrócić.
+CAL_CHECKED = "01.01.2027"
 
 CALENDAR = [
     dict(
@@ -293,8 +296,8 @@ CALENDAR = [
         dates=None, note="W 2026 roku 29. edycja trwała od 20 do 24 kwietnia i odbyła się pod hasłem „Jakość”. Termin na 2027 rok nie jest jeszcze ogłoszony.",
         desc=["Akademickie wydarzenie, które popularyzuje naukę i sztukę wśród mieszkańców Poznania i okolic. W programie są wykłady, warsztaty, pokazy i wystawy przygotowane przez naukowców, studentów i artystów. Każda edycja ma inne hasło przewodnie.",
               "Programy poszczególnych organizatorów i zapisy na wydarzenia są na stronie festiwalu."],
-        link=("festiwal.amu.edu.pl", "https://festiwal.amu.edu.pl/"),
-        sources=[("Poznański Festiwal Nauki i Sztuki (organizator)", "https://festiwal.amu.edu.pl/")],
+        link=("amu.edu.pl", "https://amu.edu.pl/wiadomosci/events/xxix-poznanski-festiwal-nauki-i-sztuki"),
+        sources=[("UAM (organizator): XXIX Poznański Festiwal Nauki i Sztuki, 2026", "https://amu.edu.pl/wiadomosci/events/xxix-poznanski-festiwal-nauki-i-sztuki")],
     ),
     dict(
         id="zorza", month=7, name="ZORZA – festiwal Dawida Podsiadły", place="Lotnisko Ławica",
@@ -352,7 +355,7 @@ CALENDAR = [
         when="Co roku na początku stycznia",
         dates=("2027-01-03", "2027-01-03"), note="Godziny z regulaminu organizatora: start na 5 km o 10:00, na 10 km o 11:00.",
         desc=["Bieg przełajowy ścieżkami wokół Jeziora Rusałka na dystansach 5 i 10 km, który można przebiec lub przejść marszem. Według regulaminu organizatora (Biegi.Wlkp) start i meta są na terenie POSiR Golęcin. Bieg na 5 km startuje o 10:00, na 10 km o 11:00, a biegi dzieci od 12:30. Biuro zawodów działa od 8:30.",
-              "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Według serwisów zapisów limit wynosi 750 opłaconych uczestników, a zapisy trwają do 31 grudnia 2026 lub do wyczerpania miejsc. Opłaty i regulamin sprawdź u organizatora."],
+              "Bieg wchodzi w skład Poznańskiej Triady Biegowej 2027. Według serwisów zapisów limit to 750 opłaconych uczestników, a zapisy przyjmowano do 31 grudnia 2026 lub do wyczerpania miejsc. Opłaty i regulamin sprawdź u organizatora."],
         link=("biegiwlkp.pl", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
         sources=[("Biegi.Wlkp (organizator): Poznański Bieg Noworoczny 2027 i regulamin", "https://biegiwlkp.pl/events/poznanski-bieg-noworoczny-2027/"),
                  ("GoTrail: Poznański Bieg Noworoczny (serwis zapisów)", "https://gotrail.run/pl/wydarzenie/poznanski-bieg-noworoczny")],
@@ -508,13 +511,14 @@ CALENDAR = [
         sources=[("Betlejem Poznańskie: program", "https://betlejempoznanskie.pl/")],
     ),
     dict(
-        id="wosp-final", month=1, name="35. Finał Wielkiej Orkiestry Świątecznej Pomocy", place="Poznań (program poznańskiego finału jeszcze niepotwierdzony)",
+        id="wosp-final", month=1, name="35. Finał Wielkiej Orkiestry Świątecznej Pomocy", place="Poznań, głównie teren Międzynarodowych Targów Poznańskich",
         when="Co roku w jedną z niedziel stycznia",
-        dates=("2027-01-31", "2027-01-31"), note="Termin ogólnopolski jest potwierdzony. Miejsca i godzin poznańskich wydarzeń nie znamy, bo program lokalnych sztabów nie jest jeszcze opublikowany.",
+        dates=("2027-01-31", "2027-01-31"), note="Termin ogólnopolski jest potwierdzony. Według miasta najwięcej będzie się działo na terenie Międzynarodowych Targów Poznańskich. Godzin i pełnego programu jeszcze nie znamy.",
         desc=["35. Finał WOŚP odbędzie się 31 stycznia 2027 roku pod hasłem „Dzisiaj?! Zdrowie noworodka najważniejsze!”, a zebrane pieniądze trafią na sprzęt dla neonatologii. W całym kraju działa ponad 1600 sztabów.",
-              "W Poznaniu finałowi towarzyszą wydarzenia w kilku miejscach miasta, a wieczorem tradycyjnie „Światełko do nieba”. Gdzie i kiedy odbędą się w 2027 roku, sprawdź na stronie fundacji i miasta, bo program zwykle pojawia się dopiero w styczniu."],
+              "W Poznaniu finałowi towarzyszą wydarzenia w kilku miejscach miasta, a wieczorem tradycyjnie „Światełko do nieba”. Pełny program z godzinami sprawdź na stronie fundacji i miasta."],
         link=("wosp.org.pl", "https://www.wosp.org.pl/final/final"),
-        sources=[("Fundacja WOŚP: 35. Finał", "https://www.wosp.org.pl/final/final")],
+        sources=[("Fundacja WOŚP: 35. Finał", "https://www.wosp.org.pl/final/final"),
+                 ("poznan.pl: Styczeń pełen wydarzeń", "https://www.poznan.pl/mim/info/news/styczen-pelen-wydarzen,293463.html")],
     ),
     dict(
         id="bieg-walentynkowy", month=2, name="XII Bieg Walentynkowy Poznań", place="Jezioro Rusałka",
@@ -633,6 +637,37 @@ CALENDAR = [
         sources=[("Śladami Marzeń (organizator): termin 2027", "https://sladamimarzen.pl/"),
                  ("Śladami Marzeń (organizator): edycja 2026", "https://sladamimarzen.pl/archiwym-festiwali/sladami-marzen/"),
                  ("Tour Salon (organizator): festiwal podczas targów", "https://tour-salon.pl/pl/o-wydarzeniu/o-targach/")],
+    ),
+    # ─── Uzupełnienia 01.01.2027 ───
+    dict(
+        id="nowy-poznan", month=1, name="Festiwal teatralny „Now(y) Poznań!”", place="Teatr Nowy, ul. Dąbrowskiego 5",
+        when="W styczniu (edycja 2027)",
+        dates=("2027-01-27", "2027-01-31"), note="Spektakle zaczynają się o 17:00, 19:00 lub 19:30.",
+        desc=["Pięciodniowy festiwal Teatru Nowego, którego tematem są migracje. W programie: „Rejs. Historia” (na podstawie tekstów Witolda Gombrowicza), „Antygona w Jerozolimie”, „Wszystko, czego nie pamiętamy”, „Porządni ludzie” i „Zamknięte pokoje. Nieśmieszna historia w jednym akcie”. Przy części spektakli są spotkania z twórcami.",
+              "W kasie teatru bilety kosztują od 55 do 90 zł, a ulgowe od 40 do 75 zł. Karnet na wszystkie prezentacje kosztuje 290 zł (ulgowy 240 zł) i jest dostępny tylko w kasie."],
+        link=("teatrnowy.pl", "https://teatrnowy.pl/festiwal-nowy-poznan/"),
+        sources=[("Teatr Nowy (organizator): repertuar i ceny festiwalu", "https://teatrnowy.pl/festiwal-nowy-poznan/"),
+                 ("poznan.pl: Styczeń pełen wydarzeń", "https://www.poznan.pl/mim/info/news/styczen-pelen-wydarzen,293463.html")],
+    ),
+    dict(
+        id="targi-wino", month=3, name="Targi WINO – Targi Polskich Win i Winnic", place="Międzynarodowe Targi Poznańskie, pawilon 3",
+        when="Co roku, w 2027 roku w marcu",
+        dates=("2027-03-11", "2027-03-13"), note="Godziny otwarcia: czwartek 12:00–18:00, piątek i sobota 12:00–20:00.",
+        desc=["Targi polskiego wina: degustacje i zakupy prosto od winiarzy, spotkania z sommelierami i ekspertami oraz komentowane degustacje o łączeniu wina z jedzeniem. Kieliszek można wypożyczyć przy wejściu do pawilonu.",
+              "Czwartek organizator kieruje szczególnie do profesjonalistów: branży winiarskiej, gastronomii i hoteli, handlu oraz mediów. Wstęp jest biletowany."],
+        link=("targiwino.pl", "https://targiwino.pl/pl/"),
+        sources=[("Targi WINO (organizator): co, gdzie, kiedy", "https://targiwino.pl/pl/dla-zwiedzajacych/wazne-informacje/co-gdzie-kiedy/"),
+                 ("Targi WINO (organizator): dzień dla biznesu", "https://targiwino.pl/pl/aktualnosci/od-kieliszka-do-kontraktu-odkryj-biznesowy-potencjal-targow-wino/"),
+                 ("Targi WINO (organizator): strona targów", "https://targiwino.pl/pl/")],
+    ),
+    dict(
+        id="rockowizna", month=8, name="Rockowizna Festival", place="Lotnisko Ławica",
+        when="W sierpniu (termin edycji 2027)",
+        dates=("2027-08-27", "2027-08-28"), note="Termin i miejsce podał organizator. Sprzedaż biletów jeszcze nie ruszyła.",
+        desc=["Festiwal rockowy, który w 2027 roku, jak zapowiada organizator, odbędzie się tylko w Poznaniu.",
+              "Pierwszych wykonawców organizator ogłosi wkrótce. Wśród artystów z edycji 2026 wymienia m.in. Within Temptation, Sex Pistols z Frankiem Carterem, Wolf Alice, Dżem i Lady Pank."],
+        link=("rockowizna.pl", "https://rockowizna.pl/"),
+        sources=[("Rockowizna (organizator): termin 2027 i skład z 2026", "https://rockowizna.pl/")],
     ),
 ]
 

@@ -364,7 +364,7 @@ CAL_EN = {
         when="Every year in early January",
         note="Start times from the organiser's rules: 5 km at 10:00, 10 km at 11:00.",
         desc=["A cross-country run on the paths around Lake Rusałka over 5 and 10 km that can be run or walked. According to the organiser's rules (Biegi.Wlkp) the start and finish are at the POSiR Golęcin sports grounds. The 5 km run starts at 10:00, the 10 km at 11:00 and the children's races from 12:30. The race office is open from 8:30.",
-              "The run is part of the Poznań Running Triad 2027. According to the registration services the limit is 750 paid participants, and registration is open until 31 December 2026 or until places run out. Check the fees and the rules with the organiser."],
+              "The run is part of the Poznań Running Triad 2027. According to the registration services the limit is 750 paid participants, and registration was open until 31 December 2026 or until places ran out. Check the fees and the rules with the organiser."],
     ),
     "koledowanie": dict(
         name="XIX Poznań Carolling (Poznańskie Kolędowanie)",
@@ -406,11 +406,11 @@ CAL_EN = {
     ),
     "wosp-final": dict(
         name="35th Finale of the Great Orchestra of Christmas Charity",
-        place="Poznań (the programme of the Poznań finale is not yet confirmed)",
+        place="Poznań, mainly the Poznań International Fair grounds",
         when="Every year on a Sunday in January",
-        note="The nationwide date is confirmed. We do not know the places and times of the Poznań events, because the programmes of the local headquarters have not been published yet.",
+        note="The nationwide date is confirmed. According to the city, most of what is planned will be at the Poznań International Fair grounds. We do not know the times or the full programme yet.",
         desc=["The 35th WOŚP Finale takes place on 31 January 2027 under the motto “Today?! Newborns' health comes first!”, and the money raised will go to equipment for neonatology. More than 1,600 local headquarters operate across the country.",
-              "In Poznań the finale is accompanied by events in several places in the city and, traditionally, the “Light to the Sky” in the evening. Check the foundation's and the city's websites for where and when they take place in 2027, because the programme usually appears only in January."],
+              "In Poznań the finale is accompanied by events in several places in the city and, traditionally, the “Light to the Sky” in the evening. Check the foundation's and the city's websites for the full programme with times."],
     ),
     "bieg-walentynkowy": dict(
         name="XII Poznań Valentine's Run (Bieg Walentynkowy)",
@@ -502,6 +502,30 @@ CAL_EN = {
         note="The date of the 15th edition is given by the organiser, which has not yet announced the venue.",
         desc=["Meetings with travellers who spend three days talking about journeys all over the world. In 2026 there were more than 20 of them, and the festival was held at the Poznań International Fair.",
               "It is joined by the Tup Tup family travel festival, with workshops and games for children. According to the organiser of the Tour Salon fair, the festival takes place during the fair, which in 2027 runs on the same days. Admission is ticketed."],
+    ),
+    "nowy-poznan": dict(
+        name="“Now(y) Poznań!” theatre festival",
+        place="Teatr Nowy (New Theatre), ul. Dąbrowskiego 5",
+        when="In January (the 2027 edition)",
+        note="Performances start at 17:00, 19:00 or 19:30.",
+        desc=["A five-day festival at Teatr Nowy on the theme of migration. The programme: “Rejs. Historia” (based on texts by Witold Gombrowicz), “Antygona w Jerozolimie” (Antigone in Jerusalem), “Wszystko, czego nie pamiętamy” (Everything We Don't Remember), “Porządni ludzie” (Decent People) and “Zamknięte pokoje. Nieśmieszna historia w jednym akcie” (Closed Rooms). Some performances come with a meeting with the artists.",
+              "At the theatre box office tickets cost from PLN 55 to 90, reduced from PLN 40 to 75. A pass for all the festival performances costs PLN 290 (reduced PLN 240) and is sold only at the box office."],
+    ),
+    "targi-wino": dict(
+        name="WINO – Polish Wine and Vineyard Fair",
+        place="Poznań International Fair (MTP), pavilion 3",
+        when="Every year; in 2027 in March",
+        note="Opening hours: Thursday 12:00–18:00, Friday and Saturday 12:00–20:00.",
+        desc=["A fair devoted to Polish wine: tastings and purchases straight from the winemakers, meetings with sommeliers and experts, and guided tastings on pairing wine with food. You can borrow a glass at the entrance to the pavilion.",
+              "Thursday is aimed particularly at professionals: the wine trade, restaurants and hotels, retail and the media. Admission is ticketed."],
+    ),
+    "rockowizna": dict(
+        name="Rockowizna Festival",
+        place="Ławica Airport",
+        when="In August (the 2027 edition)",
+        note="The date and venue were given by the organiser. Ticket sales have not started yet.",
+        desc=["A rock festival that, according to the organiser, will be held only in Poznań in 2027.",
+              "The organiser will announce the first performers soon. The artists it lists for the 2026 edition include Within Temptation, Sex Pistols with Frank Carter, Wolf Alice, Dżem and Lady Pank."],
     ),
 }
 
