@@ -34,7 +34,7 @@ EN_BATCH3 = {
         short="The story of the victorious uprising of 1918–1919 in the neoclassical Guardhouse on the square.",
         badge="Tue free",
         status=None,
-        lead="The Museum of the Greater Poland Uprising 1918–1919 is housed in the Guardhouse (Odwach) on the Old Market Square, in a building from 1787. It is a branch of the Greater Poland Independence Museum and has been here since 2001.",
+        lead="The Museum of the Greater Poland Uprising 1918–1919 is housed in the Guardhouse (Odwach) on the Old Market Square, in a building from 1787. The museum has been here since 2001. It used to be a branch of the Greater Poland Independence Museum, and since 1 January 2027 the institution has been called the Museum of the Greater Poland Uprising 1918–1919 in Poznań.",
         sections=[
             ("What to see", [
                 "The permanent exhibition “The Greater Poland Uprising 1918–1919. The Road to Independence”, which presents the origins, course and results of the uprising. It has an original design, new historic objects, panels and multimedia, and it shows, among other things, the role of the Greater Poland Army in the Polish–Soviet War and interwar Poznań.",
@@ -62,7 +62,7 @@ EN_BATCH3 = {
         lead="The Archaeological Museum is housed in the Górka Palace on ul. Wodna, right next to the Old Market Square. Its origins go back to 1857, when the Museum of Polish and Slavic Antiquities in the Grand Duchy of Poznań was founded at the Poznań Society of Friends of Learning; from 1882 it was called the Mielżyński Museum. The museum opened in the rebuilt Górka Palace on 8 June 1968.",
         sections=[
             ("What to see", [
-                "Four permanent exhibitions: “Prehistory of Greater Poland” (from the beginnings of human settlement to the end of antiquity, with reconstructions of, among other things, a hut, houses and graves), “Here Poland Began” (an archaeological journey into the Middle Ages, where you can try on a copy of late medieval armour and play chess), “Archaeology of Sudan” (finds from the museum's research at Kadero and in the area of the Fourth Cataract of the Nile) and “Rock Art of North Africa” (carvings and paintings of the eastern Sahara). From Tuesday to Sunday you can tour them with a free audio guide.",
+                "Five permanent exhibitions: “The Joy of Life in the Light of Ra” (about ancient Egypt, opened on 27 November 2026), “Prehistory of Greater Poland” (from the beginnings of human settlement to the end of antiquity, with reconstructions of, among other things, a hut, houses and graves), “Here Poland Began” (an archaeological journey into the Middle Ages, where you can try on a copy of late medieval armour and play chess), “Archaeology of Sudan” (finds from the museum's research at Kadero and in the area of the Fourth Cataract of the Nile) and “Rock Art of North Africa” (carvings and paintings of the eastern Sahara). From Tuesday to Sunday you can tour them with a free audio guide.",
                 "In the courtyard stands a three-metre granite obelisk of Ramesses II, the only pharaonic obelisk in Poland and one of few in Europe. It is a long-term deposit from the Egyptian Museum and Papyrus Collection in Berlin.",
             ]),
             ("About the palace", [
@@ -71,7 +71,7 @@ EN_BATCH3 = {
             ]),
             ("Good to know", [
                 "The museum also runs the Genius Loci Archaeological Reserve on Ostrów Tumski (ul. Ks. I. Posadzego 3), with the permanent exhibitions “Generation 966” and “Monuments of Ostrów Tumski”. A joint ticket is available for both sites.",
-                "The new exhibition “The Joy of Life in the Light of Ra”, about ancient Egypt, is a joint project of the museum and the Egyptian Museum and Papyrus Collection in Berlin. According to the museum, the opening is planned for the end of November 2026.",
+                "The exhibition “The Joy of Life in the Light of Ra” is a joint project of the museum and the Egyptian Museum and Papyrus Collection in Berlin. Organised groups must announce their visit at least one day in advance.",
                 "The last entry is half an hour before closing. Guided tours are possible from Tuesday to Friday.",
             ]),
         ],
@@ -394,11 +394,11 @@ EN_BATCH3 = {
         short="A memorial site in a former fort, where in 1939 the Germans set up the KL Posen camp.",
         badge="Tue free",
         status=None,
-        lead="Fort VII was built in 1876–1880 as part of the Prussian Poznań Fortress. On 10 October 1939 the Germans set up the KL Posen concentration camp in it. Since 1979 the Museum of the Martyrdom of Greater Poland People has operated here.",
+        lead="Fort VII was built in 1876–1880 as part of the Prussian Poznań Fortress. On 10 October 1939 the Germans set up the KL Posen concentration camp in it. The museum opened here on 16 April 1980, and since 2025 the Museum of the Martyrdom of Greater Poland People has been a branch of the Martyrology Museum in Żabikowo.",
         sections=[
             ("History", [
-                "The camp operated until 1944, later also as a Gestapo police prison and a transit camp. Polish civilians were held here: intellectuals, political activists, members of the resistance, clergy and doctors. About 20,000 people died here.",
-                "In October 1939, in bunker no. 17, about 400 patients and staff of the psychiatric hospital in Owińska were murdered with gas. It was the first case in Europe of gas being used to murder civilians.",
+                "The camp operated until spring 1944, later under changed names, including as a transit camp and a police prison. Polish civilians were held here: intellectuals, political activists, members of the resistance, clergy and doctors. According to the museum about 4,500 people died in the camp, and the number of prisoners who lost their lives in the forests around Poznań may reach well over ten thousand.",
+                "In October 1939, in a makeshift gas chamber, about 300 patients of the psychiatric hospital in Owińska and of the psychiatric ward of the city hospital in Poznań were murdered. According to the museum, this was the first time the Germans carried out the mass killing of civilians in a gas chamber.",
             ]),
             ("Good to know", [
                 "Visiting is not recommended for children under 13. Children and school groups must be accompanied by adults.",

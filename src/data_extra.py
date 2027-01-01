@@ -38,11 +38,11 @@ EXTRA = [
         short="Miejsce pamięci w dawnym forcie, gdzie w 1939 roku Niemcy utworzyli obóz KL Posen.",
         badge="Wt wstęp wolny",
         status=None,
-        lead="Fort VII zbudowano w latach 1876–1880 jako część pruskiej Twierdzy Poznań. 10 października 1939 roku Niemcy utworzyli w nim obóz koncentracyjny KL Posen. Od 1979 roku działa tu Muzeum Martyrologii Wielkopolan.",
+        lead="Fort VII zbudowano w latach 1876–1880 jako część pruskiej Twierdzy Poznań. 10 października 1939 roku Niemcy utworzyli w nim obóz koncentracyjny KL Posen. Muzeum otwarto tu 16 kwietnia 1980 roku, a od 2025 roku Muzeum Martyrologii Wielkopolan jest oddziałem Muzeum Martyrologicznego w Żabikowie.",
         sections=[
             ("Historia", [
-                "Obóz działał do 1944 roku, później także jako więzienie policyjne Gestapo i obóz przejściowy. Więziono tu polskich cywilów: inteligencję, działaczy politycznych, członków konspiracji, duchownych i lekarzy. Zginęło tu około 20 tysięcy osób.",
-                "W październiku 1939 roku w bunkrze nr 17 zamordowano gazem około 400 pacjentów i pracowników szpitala psychiatrycznego w Owińskach. Był to pierwszy w Europie przypadek użycia gazu do mordowania ludności cywilnej.",
+                "Obóz działał do wiosny 1944 roku, później pod zmienionymi nazwami, m.in. jako obóz przejściowy i więzienie policyjne. Więziono tu polskich cywilów: inteligencję, działaczy politycznych, członków konspiracji, duchownych i lekarzy. Według muzeum w obozie zginęło około 4500 osób, a liczba więźniów, którzy stracili życie w lasach w okolicach Poznania, może sięgać kilkunastu tysięcy.",
+                "W październiku 1939 roku w prowizorycznej komorze gazowej zamordowano około 300 pacjentów szpitala psychiatrycznego w Owińskach i oddziału psychiatrycznego szpitala miejskiego w Poznaniu. Według muzeum Niemcy po raz pierwszy dokonali wtedy masowej eksterminacji ludności cywilnej w komorze gazowej.",
             ]),
             ("Warto wiedzieć", [
                 "Zwiedzanie nie jest zalecane dzieciom poniżej 13 lat. Dzieci i grupy szkolne muszą być pod opieką dorosłych.",
@@ -57,8 +57,8 @@ EXTRA = [
         phone="+48 61 848 31 38", www=("fortvii.eu", "https://fortvii.eu/zaplanuj-wizyte/"),
         credit="fort-vii",
         sources=[("Fort VII: zaplanuj wizytę", "https://fortvii.eu/zaplanuj-wizyte/"),
-                 ("Wikipedia: Fort VII w Poznaniu", "https://pl.wikipedia.org/wiki/Fort_VII_w_Poznaniu"),
-                 ("Wikipedia: Fort VII (miejsce kaźni)", "https://pl.wikipedia.org/wiki/Fort_VII_w_Poznaniu_(miejsce_kaźni)")],
+                 ("Fort VII: historia obozu", "https://fortvii.eu/historia-obozu-i-jego-powstanie/"),
+                 ("Fort VII: ofiary i więźniowie", "https://fortvii.eu/ofiary-i-wiezniowie123/")],
     ),
     dict(
         slug="muzeum-wojskowe", cat="muzea", name="Wielkopolskie Muzeum Wojskowe",
@@ -84,7 +84,7 @@ EXTRA = [
             ("Warto wiedzieć", [
                 "Kasa jest zamykana 30 minut przed zamknięciem muzeum. We wtorki wstęp jest bezpłatny, a dzieci i młodzież w wieku od 8 do 26 lat płacą 1 zł. Przy cenniku strona muzeum pokazuje oznaczenia Karty Dużej Rodziny i Poznańskiej Karty Turystycznej, ale nie podaje warunków ulg, więc sprawdź je w kasie.",
                 "Muzeum jest nieczynne 1 stycznia, w Wielki Piątek, Wielką Sobotę, Niedzielę i Poniedziałek Wielkanocny, w Boże Ciało oraz 1 listopada, 24, 25, 26 i 31 grudnia. Jest otwarte (godziny jak w niedzielę) 6 stycznia, 1 i 3 maja, 15 sierpnia i 11 listopada.",
-                "W 2026 roku w pierwsze niedziele miesiąca w godzinach 15:00–17:00 obowiązują ciche godziny. Najbliższa jest 6 grudnia.",
+                "W 2026 roku w pierwsze niedziele miesiąca w godzinach 15:00–17:00 obowiązywały ciche godziny. Terminów na 2027 rok muzeum jeszcze nie podaje.",
                 "Budynek ma dwie kondygnacje i kręte schody na pierwsze piętro, a windy nie ma. Dostępny architektonicznie jest parter. W budynku nie ma toalety dla osób z niepełnosprawnością.",
             ]),
         ],

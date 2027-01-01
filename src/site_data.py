@@ -191,7 +191,7 @@ ATTRACTIONS = [
             ("Warto wiedzieć", [
                 "Winda w budynku dowozi na wszystkie ekspozycje. Osoby na wózkach i z wózkami dziecięcymi wchodzą alternatywnym wejściem, rampą przy budynku Raczyńskiego (ok. 15 m od głównego wejścia). Po przybyciu trzeba zadzwonić pod 61 85 68 073.",
                 "Najdłużej, do 20:00, muzeum jest czynne w piątki. Kasa zamyka się 30 minut przed zamknięciem muzeum. Godziny mogą się zmienić w dni świąteczne, przy dodatkowych dniach wolnych lub przerwach technicznych.",
-                "Muzeum jest nieczynne 1 stycznia, w Wielki Piątek, Wielką Sobotę, Niedzielę i Poniedziałek Wielkanocny, w Boże Ciało, 1 listopada oraz 24, 25, 26 i 31 grudnia. W dni 6 stycznia, 1 maja, 3 maja, 15 sierpnia i 11 listopada jest czynne jak w niedzielę. Najbliższe ciche godziny (15:00–17:00) przypadają 6 grudnia 2026 roku.",
+                "Muzeum jest nieczynne 1 stycznia, w Wielki Piątek, Wielką Sobotę, Niedzielę i Poniedziałek Wielkanocny, w Boże Ciało, 1 listopada oraz 24, 25, 26 i 31 grudnia. W dni 6 stycznia, 1 maja, 3 maja, 15 sierpnia i 11 listopada jest czynne jak w niedzielę.",
                 "Dzieci i młodzież w wieku 8–26 lat płacą 1 zł, a we wtorki wstęp jest bezpłatny dla wszystkich. Strona muzeum podaje też zasady dla posiadaczy Karty Dużej Rodziny i Poznańskiej Karty Turystycznej.",
             ]),
         ],
@@ -268,7 +268,7 @@ ATTRACTIONS = [
                 "Rzeźby z lat 1968–1970: „Braterstwo Broni” Dimitra Sowy z Charkowa i „Saperzy” Jana Jakóba. Pomnik marszałka Wasilija Czujkowa, odsłonięty w 1982 roku, oraz Dzwon Pokoju i Przyjaźni Między Narodami z 1986 roku.",
                 "Rosarium i Ogród Daliowy, który powstał w 2025 roku w ramach Poznańskiego Budżetu Obywatelskiego.",
                 "Dwa pomniki przyrody: Dąb im. gen. Wasilija Czujkowa i Dąb Cytadelowców Poznańskich.",
-                "Muzeum Uzbrojenia, z plenerowym parkiem sprzętu wojskowego (czołgi, działa, moździerze, samoloty i śmigłowce) oraz ekspozycją w schronie, i Muzeum Armii „Poznań”. Oba są oddziałami Wielkopolskiego Muzeum Niepodległości.",
+                "Muzeum Uzbrojenia, z plenerowym parkiem sprzętu wojskowego (czołgi, działa, moździerze, samoloty i śmigłowce) oraz ekspozycją w schronie, i Muzeum Armii „Poznań”. Od 1 stycznia 2027 roku tworzą razem Muzeum Militarium Cytadela w Poznaniu.",
             ]),
             ("Twierdza Poznań", [
                 "W latach 1828–1869 zbudowano twierdzę poligonalną. Oprócz fortu na Wzgórzu Winiarskim tworzyły ją umocnienia na prawym brzegu Warty (Ostrów Tumski, Miasteczko, Piotrowo, Malta, Komandoria i Śródka) oraz rdzeń na lewym brzegu. W 1902 roku zdecydowano o zniesieniu rdzenia na lewym brzegu, z wyjątkiem Cytadeli.",
@@ -377,7 +377,7 @@ ATTRACTIONS = [
         short="Historia zwycięskiego powstania 1918–1919 w klasycystycznym Odwachu na rynku.",
         badge="Wt wstęp wolny",
         status=None,
-        lead="Muzeum Powstania Wielkopolskiego 1918–1919 mieści się w Odwachu na Starym Rynku, w budynku z 1787 roku. Jest oddziałem Wielkopolskiego Muzeum Niepodległości i działa tu od 2001 roku.",
+        lead="Muzeum Powstania Wielkopolskiego 1918–1919 mieści się w Odwachu na Starym Rynku, w budynku z 1787 roku. Muzeum działa tu od 2001 roku. Było oddziałem Wielkopolskiego Muzeum Niepodległości, a od 1 stycznia 2027 roku instytucja działa pod nazwą Muzeum Powstania Wielkopolskiego 1918–1919 w Poznaniu.",
         sections=[
             ("Co zobaczyć", [
                 "Wystawę stałą „Powstanie Wielkopolskie 1918–1919. Droga do Niepodległości”, która pokazuje genezę, przebieg i rezultaty powstania. Ma oryginalną aranżację, nowe zabytki, plansze i multimedia, a pokazano na niej m.in. udział Armii Wielkopolskiej w wojnie polsko-bolszewickiej i Poznań międzywojenny.",
@@ -397,7 +397,8 @@ ATTRACTIONS = [
         tickets=[("Normalny", "15 zł"), ("Ulgowy", "10 zł"), ("Wtorek", "wstęp wolny")],
         phone="+48 61 853 19 93", www=("wmn.poznan.pl", "https://www.wmn.poznan.pl/oddzialy-4/muzeum-powstania-wielkopolskiego-1918-1919/"),
         credit="muzeum-powstania",
-        sources=[("WMN: godziny otwarcia", "https://www.wmn.poznan.pl/godziny-otwarcia/"),
+        sources=[("WMN: zmiany od 1 stycznia 2027 roku", "https://www.wmn.poznan.pl/moje-aktualnosci/zmiany-od-1-stycznia-2027-roku/"),
+                 ("WMN: godziny otwarcia", "https://www.wmn.poznan.pl/godziny-otwarcia/"),
                  ("WMN: ceny biletów", "https://www.wmn.poznan.pl/ceny-biletow/"),
                  ("WMN: Muzeum na walizkach", "https://www.wmn.poznan.pl/moje-aktualnosci/muzeum-na-walizkach/"),
                  ("WMN: Budowa nowej siedziby, postęp prac", "https://www.wmn.poznan.pl/moje-aktualnosci/postep-w-pracach-na-budowie-nowej-siedziby-muzeum/"),
@@ -413,7 +414,7 @@ ATTRACTIONS = [
         lead="Muzeum Archeologiczne mieści się w Pałacu Górków przy ulicy Wodnej, tuż przy Starym Rynku. Jego początki sięgają 1857 roku, gdy przy Towarzystwie Przyjaciół Nauk Poznańskiego powstało Muzeum Starożytności Polskich i Słowiańskich w Wielkim Księstwie Poznańskim, od 1882 roku zwane Muzeum im. Mielżyńskich. W odbudowanym Pałacu Górków muzeum otwarto 8 czerwca 1968 roku.",
         sections=[
             ("Co zobaczyć", [
-                "Cztery wystawy stałe: „Pradzieje Wielkopolski” (od początków osadnictwa ludzkiego po kres starożytności, z rekonstrukcjami m.in. szałasu, domów i grobów), „Tu powstała Polska” (archeologiczna podróż do średniowiecza, na której można przymierzyć kopię zbroi późnośredniowiecznej i zagrać w szachy), „Archeologia Sudanu” (zabytki z badań muzeum w Kadero i w rejonie IV katarakty Nilu) oraz „Sztuka naskalna Afryki Północnej” (ryty i malowidła Sahary wschodniej). Od wtorku do niedzieli można je zwiedzać z bezpłatnym audioprzewodnikiem.",
+                "Pięć wystaw stałych: „Radość życia w blasku Ra” (o starożytnym Egipcie, otwarta 27 listopada 2026 roku), „Pradzieje Wielkopolski” (od początków osadnictwa ludzkiego po kres starożytności, z rekonstrukcjami m.in. szałasu, domów i grobów), „Tu powstała Polska” (archeologiczna podróż do średniowiecza, na której można przymierzyć kopię zbroi późnośredniowiecznej i zagrać w szachy), „Archeologia Sudanu” (zabytki z badań muzeum w Kadero i w rejonie IV katarakty Nilu) oraz „Sztuka naskalna Afryki Północnej” (ryty i malowidła Sahary wschodniej). Od wtorku do niedzieli można je zwiedzać z bezpłatnym audioprzewodnikiem.",
                 "Na dziedzińcu stoi trzymetrowy granitowy obelisk Ramzesa II, jedyny faraoński obelisk w Polsce i jeden z niewielu w Europie. Jest wieloletnim depozytem berlińskiego Muzeum Egipskiego i Zbiorów Papirusów.",
             ]),
             ("O pałacu", [
@@ -422,7 +423,7 @@ ATTRACTIONS = [
             ]),
             ("Warto wiedzieć", [
                 "Muzeum prowadzi też Rezerwat Archeologiczny Genius loci na Ostrowie Tumskim (ul. Ks. I. Posadzego 3), z wystawami stałymi „Pokolenie 966” i „Zabytki Ostrowa Tumskiego”. Na oba miejsca można kupić bilet wspólny.",
-                "Nowa wystawa „Radość życia w blasku Ra”, o starożytnym Egipcie, jest wspólnym projektem muzeum i berlińskiego Muzeum Egipskiego i Zbiorów Papirusów. Według muzeum otwarcie planowane jest pod koniec listopada 2026 roku.",
+                "Wystawa „Radość życia w blasku Ra” jest wspólnym projektem muzeum i berlińskiego Muzeum Egipskiego i Zbiorów Papirusów. Grupy zorganizowane muszą zgłosić wizytę co najmniej dzień wcześniej.",
                 "Ostatnie wejście jest pół godziny przed zamknięciem. Oprowadzanie z przewodnikiem jest możliwe od wtorku do piątku.",
             ]),
         ],
@@ -977,7 +978,7 @@ MORE = [
                 "Budynek jest dostępny dla osób o ograniczonej mobilności: ma windy na wszystkie kondygnacje, rampy i trasę zwiedzania bez barier.",
                 "Kasa zamyka się 30 minut przed zamknięciem muzeum. W każdy wtorek wstęp jest bezpłatny, a dzieci i młodzież w wieku 8–26 lat płacą 1 zł.",
                 "Muzeum jest nieczynne 1 stycznia, w Wielki Piątek, Wielką Sobotę, Niedzielę i Poniedziałek Wielkanocny, w Boże Ciało oraz 1 listopada, 24, 25, 26 i 31 grudnia. W dni 6 stycznia, 1 i 3 maja, 15 sierpnia i 11 listopada jest czynne jak w niedzielę.",
-                "W pierwszą niedzielę miesiąca w godzinach 15:00–17:00 obowiązują „ciche godziny” (w 2026 roku jeszcze 6 grudnia).",
+                "W 2026 roku w pierwsze niedziele miesiąca w godzinach 15:00–17:00 obowiązywały „ciche godziny”. Terminów na 2027 rok muzeum jeszcze nie podaje.",
                 "Muzeum zaprasza gości indywidualnych i grupy, oferuje zwiedzanie indywidualne i grupowe oraz zajęcia edukacyjne dla szkół, dzieci i rodzin.",
             ]),
         ],
@@ -1023,7 +1024,7 @@ MORE = [
         img="muzeum-bambrow", img_alt="Studzienka Bamberki, symbol Bambrów Poznańskich (zdjęcie ilustracyjne)",
         short="Historia osadników spod Bambergu, którzy w XVIII wieku zasiedlili podpoznańskie wsie.",
         badge="Pt–sb",
-        status=None,
+        status=("warning", "Muzeum jest nieczynne od 23 grudnia 2026 do 16 stycznia 2027 roku z powodu przerwy świątecznej."),
         lead="Muzeum prowadzi Towarzystwo Bambrów Poznańskich. Opowiada o osadnikach spod Bambergu we Frankonii, którzy w latach 1719–1753 przybyli do wsi wokół Poznania, zniszczonych przez wojnę północną i zarazę.",
         sections=[
             ("Kim byli Bambrzy", [
@@ -1667,4 +1668,9 @@ for _a in ATTRACTIONS:
 # GASPAR: nowe ceny biletów (zrzut od usera, zgodne z profilem na Turturi), usunięte dni zamknięcia z 2026, 1.01.2027.
 for _a in ATTRACTIONS:
     if _a["slug"] == "gaspar":
+        _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 1 (muzea), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("muzeum-archeologiczne", "muzeum-powstania", "muzeum-uzbrojenia", "muzeum-armii-poznan", "cytadela", "muzeum-kultur-swiata", "muzeum-wojskowe", "zamek-krolewski", "fort-vii", "muzeum-bambrow", "muzeum-narodowe", "rogalowe-muzeum", "muzeum-instrumentow", "muzeum-czerwca-1956", "schron-przeciwatomowy"):
         _a["checked"] = "01.01.2027"

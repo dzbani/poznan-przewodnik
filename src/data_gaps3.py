@@ -65,7 +65,7 @@ GAPS3 = [
         short="Czołgi, działa i samoloty w murach dawnego Fortu Winiary na Cytadeli. We wtorki wstęp wolny.",
         badge="Wt wstęp wolny",
         status=None,
-        lead="Muzeum Uzbrojenia znajduje się w Parku Cytadela, w pozostałościach XIX-wiecznego Fortu Winiary. To oddział Wielkopolskiego Muzeum Niepodległości z dużą kolekcją sprzętu wojskowego, w tym z czołgami i samolotami pod gołym niebem.",
+        lead="Muzeum Uzbrojenia znajduje się w Parku Cytadela, w pozostałościach XIX-wiecznego Fortu Winiary. Od 1 stycznia 2027 roku razem z Muzeum Armii „Poznań” tworzy samodzielne Muzeum Militarium Cytadela w Poznaniu (wcześniej był to oddział Wielkopolskiego Muzeum Niepodległości). Ma dużą kolekcję sprzętu wojskowego, w tym z czołgami i samolotami pod gołym niebem.",
         sections=[
             ("Co zobaczyć", [
                 "Stała ekspozycja mieści się w dawnym Wydzielonym Laboratorium Fortu Winiary, czyli w jednym z niewielu budynków fortu, które ocalały w całości. Pokazano w niej broń i umundurowanie radzieckie i niemieckie, od broni strzeleckiej po amunicję artyleryjską, a także przedmioty znalezione na terenie Cytadeli.",
@@ -82,7 +82,7 @@ GAPS3 = [
             ("Warto wiedzieć", [
                 "W tym samym parku działa Muzeum Armii „Poznań”. Bilet wspólny na oba muzea kosztuje 20 zł (ulgowy 12 zł).",
                 "We wtorki wstęp do muzeum jest bezpłatny. Z Poznańską Kartą Turystyczną wstęp też jest bezpłatny (według Visit Poznań). Zwiedzanie z przewodnikiem wymaga wcześniejszej rezerwacji i kosztuje 70 zł po polsku oraz 90 zł po angielsku. Lekcja muzealna kosztuje 100 zł. Bilety można kupić też online (przycisk „Kup bilet” na stronie WMN).",
-                "Godziny otwarcia mogą się zmienić (święta, dodatkowe dni wolne, przerwy techniczne), a muzeum bywa zamykane na czas dużych wydarzeń w parku, więc przed wizytą sprawdź komunikaty na stronie WMN.",
+                "Od 1 stycznia 2027 roku muzeum należy do nowej instytucji, więc godziny, ceny i kontakt mogą się zmienić (także ze względu na święta, dodatkowe dni wolne i przerwy techniczne), a muzeum bywa zamykane na czas dużych wydarzeń w parku, więc przed wizytą sprawdź komunikaty na stronie WMN.",
                 "Dojazd (według rozkładu ZTM z 11.12.2026): tramwaj 4 (przystanek Murawa) oraz tramwaje 3, 4 i 10 (przystanek Pasieka) albo autobusy do przystanków Urząd Marszałkowski, Winogrady, Armii Poznań i Grochowe Łąki. Darmowy parking jest w pobliżu parku, wjazd od ulicy Garbary.",
             ]),
         ],
@@ -99,6 +99,7 @@ GAPS3 = [
             ("WMN: plenerowy park sprzętu wojskowego", WMN + "wystawy/plenerowy-park-sprzetu-wojskowego/"),
             ("WMN: „Za mundurem panny sznurem”", WMN + "wystawy/za-mundurem-panny-sznurem/"),
             ("WMN: wystawa „46. Pułk Piechoty im. Hrabiego Kirchbacha”", WMN + "moje-aktualnosci/46-pulk-piechoty-im-hrabiego-kirchbacha-wielkopolanie-na-wielkiej-wojnie-nowa-wystawa-czasowa-w-muzeum-uzbrojenia-park-cytadela/"),
+            ("WMN: zmiany od 1 stycznia 2027 roku", WMN + "moje-aktualnosci/zmiany-od-1-stycznia-2027-roku/"),
             ("WMN: ceny biletów", WMN + "ceny-biletow/"),
             ("WMN: godziny otwarcia", WMN + "godziny-otwarcia/"),
             ("poznan.pl: Muzeum Uzbrojenia", "https://www.poznan.pl/mim/turystyka/muzea-w-poznaniu,poi,202/muzeum-uzbrojenia-cytadela-poznanska-oddzial-wielkopolskiego-muzeum-niepodleglosci,15739.html"),
@@ -114,7 +115,7 @@ GAPS3 = [
         short="Szlak bojowy Armii „Poznań” z 1939 roku w kazamatach Fortu Winiary. We wtorki wstęp wolny.",
         badge="Wt wstęp wolny",
         status=None,
-        lead="Muzeum Armii „Poznań” mieści się w kazamatach Fortu Winiary w Parku Cytadela. Opowiada o Armii „Poznań”, którą w 1939 roku dowodził gen. Tadeusz Kutrzeba, oraz o wojsku II Rzeczypospolitej w Wielkopolsce. To oddział Wielkopolskiego Muzeum Niepodległości.",
+        lead="Muzeum Armii „Poznań” mieści się w kazamatach Fortu Winiary w Parku Cytadela. Opowiada o Armii „Poznań”, którą w 1939 roku dowodził gen. Tadeusz Kutrzeba, oraz o wojsku II Rzeczypospolitej w Wielkopolsce. Od 1 stycznia 2027 roku razem z Muzeum Uzbrojenia tworzy samodzielne Muzeum Militarium Cytadela w Poznaniu (wcześniej był to oddział Wielkopolskiego Muzeum Niepodległości).",
         sections=[
             ("Co zobaczyć", [
                 "Wystawa stała „Wierni przysiędze” przedstawia szlak bojowy Armii „Poznań”.",
@@ -139,6 +140,7 @@ GAPS3 = [
         credit="muzeum-armii-poznan",
         sources=[
             ("WMN: Muzeum Armii „Poznań”", WMN + "oddzialy-4/muzeum-armii-poznan/"),
+            ("WMN: zmiany od 1 stycznia 2027 roku", WMN + "moje-aktualnosci/zmiany-od-1-stycznia-2027-roku/"),
             ("WMN: ceny biletów", WMN + "ceny-biletow/"),
         ],
         see_also=[("Muzeum Uzbrojenia, w tym samym parku", "atrakcje/muzeum-uzbrojenia"),

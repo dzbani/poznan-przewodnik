@@ -239,7 +239,7 @@ EN_BATCH8 = {
         short="Tanks, guns and aircraft within the walls of the former Fort Winiary on the Citadel. Free admission on Tuesdays.",
         badge="Tue free",
         status=None,
-        lead="The Armament Museum is in Cytadela Park, in the remains of the 19th-century Fort Winiary. It is a branch of the Greater Poland Independence Museum with a large collection of military equipment, including tanks and aircraft in the open air.",
+        lead="The Armament Museum is in Cytadela Park, in the remains of the 19th-century Fort Winiary. Since 1 January 2027 it and the “Poznań” Army Museum have formed an independent institution, the Militarium Citadel Museum in Poznań (before that it was a branch of the Greater Poland Independence Museum). It has a large collection of military equipment, including tanks and aircraft in the open air.",
         sections=[
             ("What to see", [
                 "The permanent exhibition is housed in the former Special Laboratory of Fort Winiary, one of the few fort buildings that survived intact. It shows Soviet and German weapons and uniforms, from small arms to artillery ammunition, as well as objects found on the grounds of the Citadel.",
@@ -256,7 +256,7 @@ EN_BATCH8 = {
             ("Good to know", [
                 "The “Poznań” Army Museum operates in the same park. A combined ticket for both museums costs PLN 20 (reduced PLN 12).",
                 "On Tuesdays admission to the museum is free. Admission is also free with the Poznań Tourist Card (according to Visit Poznań). A guided tour requires advance booking and costs PLN 70 in Polish and PLN 90 in English. A museum lesson costs PLN 100. Tickets can also be bought online (the “Kup bilet” button on the WMN website).",
-                "Opening hours may change (holidays, additional days off, technical breaks), and the museum is sometimes closed during large events in the park, so check the announcements on the WMN website before your visit.",
+                "Since 1 January 2027 the museum has belonged to a new institution, so hours, prices and contact details may change (also because of holidays, additional days off and technical breaks), and the museum is sometimes closed during large events in the park, so check the announcements on the WMN website before your visit.",
                 "Getting there (according to the ZTM timetable of 11 December 2026): tram 4 (stop Murawa) and trams 3, 4 and 10 (stop Pasieka), or buses to the stops Urząd Marszałkowski, Winogrady, Armii Poznań and Grochowe Łąki. Free parking is near the park, with entry from ul. Garbary.",
             ]),
         ],
@@ -273,7 +273,7 @@ EN_BATCH8 = {
         short="The 1939 combat trail of the “Poznań” Army in the casemates of Fort Winiary. Free admission on Tuesdays.",
         badge="Tue free",
         status=None,
-        lead="The “Poznań” Army Museum is housed in the casemates of Fort Winiary in Cytadela Park. It tells the story of the “Poznań” Army, commanded in 1939 by Gen. Tadeusz Kutrzeba, and of the army of the Second Polish Republic in Greater Poland. It is a branch of the Greater Poland Independence Museum.",
+        lead="The “Poznań” Army Museum is housed in the casemates of Fort Winiary in Cytadela Park. It tells the story of the “Poznań” Army, commanded in 1939 by Gen. Tadeusz Kutrzeba, and of the army of the Second Polish Republic in Greater Poland. Since 1 January 2027 it and the Armament Museum have formed an independent institution, the Militarium Citadel Museum in Poznań (before that it was a branch of the Greater Poland Independence Museum).",
         sections=[
             ("What to see", [
                 "The permanent exhibition “Faithful to the Oath” presents the combat trail of the “Poznań” Army.",
@@ -410,7 +410,7 @@ EN_BATCH8 = {
                 "The building is accessible to people with limited mobility: it has lifts to all floors, ramps and a barrier-free visiting route.",
                 "The ticket office closes 30 minutes before the museum closes. Admission is free every Tuesday, and children and young people aged 8–26 pay PLN 1.",
                 "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday and Easter Monday, Corpus Christi, and 1 November, 24, 25, 26 and 31 December. On 6 January, 1 and 3 May, 15 August and 11 November it is open as on a Sunday.",
-                "On the first Sunday of the month from 15:00 to 17:00 there are “quiet hours” (in 2026, still on 6 December).",
+                "In 2026 there were “quiet hours” from 15:00 to 17:00 on the first Sunday of the month. The museum has not yet published the dates for 2027.",
                 "The museum welcomes individual visitors and groups, and offers individual and group tours and educational activities for schools, children and families.",
             ]),
         ],

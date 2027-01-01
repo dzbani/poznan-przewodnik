@@ -125,7 +125,7 @@ EN_BATCH10 = {
         img_alt="The Bamberka well, a symbol of the Poznań Bambers (illustrative photograph)",
         short="The history of the settlers from around Bamberg who in the 18th century settled villages near Poznań.",
         badge="Fri–Sat",
-        status=None,
+        status="The museum is closed for the holiday break from 23 December 2026 to 16 January 2027.",
         lead="The museum is run by the Society of Poznań Bambers. It tells the story of the settlers from the Bamberg area in Franconia who in 1719–1753 came to the villages around Poznań, devastated by the Great Northern War and the plague.",
         sections=[
             ("Who the Bambers were", [
@@ -165,7 +165,7 @@ EN_BATCH10 = {
             ("Good to know", [
                 "The ticket office closes 30 minutes before the museum closes. On Tuesdays admission is free, and children and young people aged 8 to 26 pay PLN 1. Next to the price list the museum's website shows the symbols of the Large Family Card and the Poznań Tourist Card but does not give the terms of the concessions, so check them at the ticket office.",
                 "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday and Easter Monday, on Corpus Christi, and on 1 November, 24, 25, 26 and 31 December. It is open (hours as on Sunday) on 6 January, 1 and 3 May, 15 August and 11 November.",
-                "In 2026 “quiet hours” between 15:00 and 17:00 apply on the first Sunday of the month. The next one is 6 December.",
+                "In 2026 there were “quiet hours” between 15:00 and 17:00 on the first Sunday of the month. The museum has not yet published the dates for 2027.",
                 "The building has two storeys and a winding staircase to the first floor, and there is no lift. The ground floor is architecturally accessible. There is no toilet for people with disabilities in the building.",
             ]),
         ],

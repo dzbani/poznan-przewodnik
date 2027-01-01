@@ -80,7 +80,7 @@ EN_BATCH2 = {
             ("Good to know", [
                 "A lift in the building reaches all the exhibitions. Wheelchair users and people with prams enter by an alternative entrance, a ramp by the Raczyński building (about 15 m from the main entrance). On arrival you must call 61 85 68 073.",
                 "The museum is open longest, until 20:00, on Fridays. The ticket office closes 30 minutes before the museum closes. Hours may change on public holidays, on additional days off or during technical breaks.",
-                "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday, Easter Monday, Corpus Christi, 1 November, and 24, 25, 26 and 31 December. On 6 January, 1 May, 3 May, 15 August and 11 November it is open as on a Sunday. The next quiet hours (15:00–17:00) fall on 6 December 2026.",
+                "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday, Easter Monday, Corpus Christi, 1 November, and 24, 25, 26 and 31 December. On 6 January, 1 May, 3 May, 15 August and 11 November it is open as on a Sunday.",
                 "Children and young people aged 8–26 pay PLN 1, and on Tuesdays admission is free for everyone. The museum's website also gives the rules for holders of the Large Family Card and the Poznań Tourist Card.",
             ]),
         ],
@@ -234,7 +234,7 @@ EN_BATCH2 = {
                 "Sculptures from 1968–1970: “Brotherhood in Arms” by Dimitar Sowa of Kharkiv and “The Sappers” by Jan Jakób. The monument to Marshal Vasily Chuikov, unveiled in 1982, and the Bell of Peace and Friendship Between Nations from 1986.",
                 "The Rosarium and the Dahlia Garden, created in 2025 under the Poznań Civic Budget.",
                 "Two natural monuments: the Oak of Gen. Vasily Chuikov and the Oak of the Poznań Cytadelowcy (Dąb Cytadelowców Poznańskich).",
-                "The Armament Museum, with an open-air park of military equipment (tanks, guns, mortars, aircraft and helicopters) and an exhibition in a shelter, and the “Poznań” Army Museum. Both are branches of the Greater Poland Independence Museum.",
+                "The Armament Museum, with an open-air park of military equipment (tanks, guns, mortars, aircraft and helicopters) and an exhibition in a shelter, and the “Poznań” Army Museum. Since 1 January 2027 they have formed the Militarium Citadel Museum in Poznań.",
             ]),
             ("Poznań Fortress", [
                 "In 1828–1869 a polygonal fortress was built. Besides the fort on Winiary Hill, it consisted of fortifications on the right bank of the Warta (Ostrów Tumski, Miasteczko, Piotrowo, Malta, Komandoria and Śródka) and a core on the left bank. In 1902 it was decided to dismantle the core on the left bank, with the exception of the Citadel.",
