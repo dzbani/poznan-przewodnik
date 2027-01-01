@@ -250,7 +250,7 @@ EN_BATCH10 = {
         img_alt="An exhibition at the Museum of the History of Clothing: old dresses on mannequins, including a black crinoline, a blue gown with a train and a green gown with puffed sleeves",
         short="The history of clothing in temporary exhibitions and the largest private collection of complete 19th-century dresses in Poland.",
         badge="Closed Sun–Mon",
-        status=None,
+        status="The museum is closed from 22 December 2026 to 7 January 2027 while the exhibition is being changed (information from the museum).",
         lead="The Museum of the History of Clothing is a non-public institution and funds its activity on its own. Its mission is to bring historical clothing closer to people as a field of applied art and a witness to history. Its organisational and administrative work is run by the Museum of the History of Clothing Foundation, a non-profit organisation. The museum is in the centre, at ul. Kwiatowa 14/2, about 15 minutes on foot from the Main Station.",
         sections=[
             ("What to see", [

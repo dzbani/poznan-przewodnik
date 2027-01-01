@@ -337,7 +337,7 @@ EN_BATCH8 = {
             ]),
         ],
         hours=[("Daily", "10:00–18:00"), ("Saturday", "until 19:00"), ("Sunday", "from 11:00")],
-        tickets=[("Visit with a workshop", "PLN 65 per person (children and adults)")],
+        tickets=[("Visit with a workshop", "PLN 69 per person (children and adults)")],
     ),
     "muzeum-iluzji": dict(
         name="Museum of Illusions, Science and Art",

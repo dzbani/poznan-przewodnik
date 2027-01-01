@@ -1674,3 +1674,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("muzeum-archeologiczne", "muzeum-powstania", "muzeum-uzbrojenia", "muzeum-armii-poznan", "cytadela", "muzeum-kultur-swiata", "muzeum-wojskowe", "zamek-krolewski", "fort-vii", "muzeum-bambrow", "muzeum-narodowe", "rogalowe-muzeum", "muzeum-instrumentow", "muzeum-czerwca-1956", "schron-przeciwatomowy"):
         _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 2 (pozostałe muzea), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("muzeum-sienkiewicza", "centrum-szyfrow-enigma", "muzeum-pyry", "fotoplastykon", "akademia-lubranskiego", "muzeum-broni-pancernej", "muzeum-farmacji", "muzeum-historii-ubioru", "muzeum-iluzji", "muzeum-komunikacji-mpk", "muzeum-prl", "muzeum-czekolady", "izba-prl-w7", "muzeum-ump", "muzeum-ziemi", "salon-nowowiejskiego", "muzeum-kultury-cyfrowej", "muzeum-bizuterii-moja", "mieszkanie-illakowiczowny", "makiety-dawnego-poznania", "niewidzialna-ulica"):
+        _a["checked"] = "01.01.2027"

@@ -247,7 +247,7 @@ EN_BATCH3 = {
                 "The whole exhibition is at ul. 3 Pułku Lotniczego 4. No part of it remains at the Land Forces Training Centre on ul. Wojska Polskiego 86/90.",
             ]),
         ],
-        hours=[("Monday–Tuesday", "closed"), ("Wednesday–Sunday", "10:30–17:30"),
+        hours=[("Monday", "closed"), ("Tuesday–Sunday", "10:30–17:30"),
                ("Ticket office", "10:30–14:00 and 14:15–17:30, last entry at 16:30")],
         tickets=[("Standard", "PLN 30"), ("Reduced", "PLN 20"), ("Family", "PLN 60 (min. 2 adults + 1–2 children aged 7–18)"), ("Organised group", "PLN 20 per person"), ("Children under 7", "free admission"), ("Thursday", "free admission (free ticket from the ticket office)")],
     ),

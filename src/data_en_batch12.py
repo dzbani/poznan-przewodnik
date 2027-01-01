@@ -87,7 +87,7 @@ EN_BATCH12 = {
                 "Replicas of skulls of early australopithecines, teeth of extinct fish and reptiles, and a lapidarium, that is, a rock garden.",
             ]),
             ("Good to know", [
-                "Opening hours change every semester. The current calendar is on the museum's website, where you also book a visit.",
+                "Opening hours change every semester. The current calendar is on the museum's website. Groups that want a guided visit book a time there; individual visitors do not need to book.",
                 "Up to 20 people can be in the museum at a time, so larger groups must split up. About 30 minutes is enough for a visit.",
             ]),
         ],

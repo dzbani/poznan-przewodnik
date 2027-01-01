@@ -107,7 +107,7 @@ EN = {
             ("How to visit", [
                 "Tickets are for a specific time slot. Groups of up to 15 people enter every 15 minutes. The last entry is one hour before closing.",
                 "Allow about 2 hours for your visit.",
-                "The museum is also closed on 1 November, 24–26 December, 31 December and 1 January. On the first Thursday of each month, 16:00–18:00 are quiet hours.",
+                "In 2027 the Centre is also closed on 1 January, 27–29 March, 4 May, 6–10 September, 1 November, 24–26 December and 31 December. In 2026 there were quiet hours from 16:00 to 18:00 on the first Thursday of each month; the website has not yet published the schedule for 2027.",
                 "An audio guide is included in the ticket price, in five languages. Versions are also available with Polish Sign Language interpretation, with audio description, and in Easy Read text.",
             ]),
         ],
