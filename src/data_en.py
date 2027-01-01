@@ -64,7 +64,7 @@ EN = {
         img_alt="The twin-towered façade of the Archcathedral on Ostrów Tumski seen from above, among greenery and townhouses",
         short="The oldest cathedral in Poland. The remains of the first rulers' tombs and the Golden Chapel.",
         badge="Crypts and tower paid",
-        status=None,
+        status="The cathedral viewing tower is closed to tourists from 1 November 2026 to 15 March 2027.",
         lead="Ostrów Tumski (Cathedral Island) lies between the Warta and the Cybina rivers. In the 10th century it was the site of a stronghold of the first Piast rulers. A bishopric has existed here since 968, and the Archcathedral of St Peter and St Paul is the oldest cathedral in Poland.",
         sections=[
             ("About the place", [
@@ -74,7 +74,7 @@ EN = {
             ("What to see", [
                 "The Golden Chapel (the Royal Chapel) in the Byzantine style, fitted out in 1835–1841 to a design by Franciszek Maria Lanci as the Royal Mausoleum of Poland's first rulers. It holds a bronze monument to the first rulers, made by Christian Rauch and installed in 1841.",
                 "The cathedral crypts: fragments of the pre-Romanesque and Romanesque cathedrals, the remains of tombs, the remains of a 10th-century baptismal font, and in the second crypt a lapidary exhibition of stones found during the rebuilding of the cathedral after the Second World War.",
-                "The viewing tower, open seasonally (in 2026 from 1 June).",
+                "The viewing tower, open seasonally. It is closed from 1 November 2026 to 15 March 2027.",
             ]),
             ("Good to know", [
                 "The cathedral is a working church. It cannot be visited during Mass, services or concerts, and you are asked to dress modestly and keep quiet. Tour guides may not use loudspeakers or amplifiers.",
@@ -82,11 +82,10 @@ EN = {
             ]),
         ],
         hours=[
-            ("Sightseeing (1 Mar–15 Nov)", "weekdays 9:00–16:00"),
-            ("Sightseeing (16 Nov–end of Feb)", "weekdays 9:00–16:00"),
-            ("Crypts", "1 Mar–15 Nov: weekdays 9:00–16:00, Sundays 14:00–18:00 (if there is no additional service)"),
-            ("Viewing tower", "from 1 Jun 2026; during the season (1 Mar–15 Nov) same as the crypts: weekdays 9:00–16:00, Sundays 14:00–18:00 (if there is no additional service)"),
-            ("Crypts and tower after 15 Nov", "the archdiocese publishes hours only for 1 Mar–15 Nov; there are no sightseeing hours in winter"),
+            ("Cathedral and crypts, Monday–Saturday", "9:00–15:30"),
+            ("Cathedral and crypts, Sundays and selected holidays", "13:15–16:30"),
+            ("Note", "no sightseeing during Mass, services and concerts"),
+            ("Viewing tower", "closed from 1 Nov 2026 to 15 Mar 2027"),
         ],
         tickets=[("Visiting the cathedral and crypts", "ticket bought on site at the tourist service point in the cathedral"), ("Crypts", "PLN 10, reduced PLN 8, family PLN 25"),
                  ("Viewing tower", "PLN 14, reduced PLN 12, family PLN 40")],

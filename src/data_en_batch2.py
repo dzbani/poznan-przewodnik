@@ -20,12 +20,12 @@ EN_BATCH2 = {
             ]),
             ("Good to know", [
                 "For a first visit to the exhibition it is worth reserving 1.5 to 2 hours.",
-                "With the Poznań Tourist Card a ticket costs PLN 21 (reduced PLN 17). The last entry to the exhibition is one hour before closing. The venue's website gives the Saturday and Sunday closing time once as 19:00 and once as 18:00, so it is worth confirming.",
+                "With the Poznań Tourist Card a ticket costs PLN 21 (reduced PLN 17). The last entry to the exhibition is one hour before closing.",
             ]),
         ],
-        hours=[("Monday", "closed"), ("Tuesday–Friday", "9:00–18:00"), ("Saturday–Sunday", "10:00–19:00")],
+        hours=[("Monday", "closed"), ("Tuesday–Friday", "9:00–18:00"), ("Saturday–Sunday", "10:00–19:00"), ("Closed in 2027", "1 Jan, 22–29 Mar, 4 May, 23–26 Dec, 31 Dec")],
         tickets=[("Standard", "PLN 35"), ("Reduced", "PLN 29"), ("Family (up to 5 people, max 2 adults)", "PLN 75"),
-                 ("Combined Ostrów Tumski ticket", "PLN 49, reduced PLN 36, family PLN 109"),
+                 ("Combined Ostrów Tumski ticket", "PLN 56, reduced PLN 40, family PLN 115"),
                  ("Large Family Card", "PLN 13"), ("Senior Card (selected cards)", "PLN 18"),
                  ("Organised group", "PLN 25 per person; booking: 61 647 76 29, Tue–Fri 9:00–14:00"),
                  ("Guide for a group", "PLN 160 in Polish, PLN 220 in a foreign language")],
@@ -60,7 +60,7 @@ EN_BATCH2 = {
         img_alt="The tower and façade of the Royal Castle on Przemysł Hill in autumn light",
         short="The castle of Przemysł II with the Museum of Decorative Arts and a 43-metre viewing tower. Free admission on Tuesdays.",
         badge="Tue free",
-        status=None,
+        status="The viewing tower has been closed since 15 December 2026 for work on the lift; according to the museum the work will last until the beginning of 2027. The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="The castle on Przemysł Hill was probably built in the 13th century on the initiative of Przemysł II. His father, Przemysł I, may have started the work. After the destruction of 1945 the historicising castle building with its tower was erected only in 2010–2013. Today it houses the Museum of Decorative Arts, a branch of the National Museum in Poznań, and the tower has a viewing terrace.",
         sections=[
             ("About the place", [
@@ -74,7 +74,7 @@ EN_BATCH2 = {
             ]),
             ("Viewing tower", [
                 "You can go up the tower after seeing the exhibition. It is 43 metres high and has two terraces: a covered one at a height of 30 metres and an open one right at the top. Both give a panorama of Poznań and its surroundings.",
-                "Almost 200 steps lead to the top. According to the museum the viewing terraces can be reached only by stairs. On 26 October 2026 the museum's website also announced that the lift was out of order.",
+                "Almost 200 steps lead to the top. According to the museum the viewing terraces can be reached only by stairs. Because of work on the lift the tower has been closed since 15 December 2026.",
                 "Up to 25 people can stay on the terrace at one time. In bad weather the open terrace is closed.",
             ]),
             ("Good to know", [

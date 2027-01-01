@@ -103,7 +103,7 @@ EN_BATCH6 = {
         short="A castle with more than 400 years of history, the former residence of Izabella Czartoryska, with interiors and art collections. Tue–Sun 9:00–16:00.",
         desc="Gołuchów Castle, a branch of the National Museum in Poznań. Tickets PLN 20, reduced PLN 13, Tue–Sun from 9:00. Address: ul. Działyńskich 2, Gołuchów.",
         badge="Tue–Sun",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="Gołuchów Castle, on the little Trzemna river, has more than 400 years of history. Since 1951 it has belonged to the National Museum in Poznań, which runs the Gołuchów Castle Museum here, with art collections and furnished rooms.",
         sections=[
             ("History", [
@@ -280,7 +280,7 @@ EN_BATCH6 = {
         img_alt="The neoclassical palace in Śmiełów with an Ionic portico",
         short="A neoclassical palace from the end of the 18th century, where Mickiewicz lived in 1831. A museum and park. Free admission on Tuesdays.",
         badge="Tue–Sun",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="Śmiełów Palace is a neoclassical residence from the end of the 18th century, designed by Stanisław Zawadzki. In August 1831 Adam Mickiewicz stayed in it. Since 1970 the palace has belonged to the National Museum in Poznań and is a museum of the poet.",
         sections=[
             ("Palace and park", [

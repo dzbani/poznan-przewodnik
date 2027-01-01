@@ -159,7 +159,7 @@ VIEWPOINTS = [
      "Wieża Zamku Królewskiego ma 43 metry i dwa tarasy: zadaszony na wysokości 30 metrów i otwarty na samym szczycie. Na górę prowadzi blisko 200 stopni, a według muzeum na tarasy widokowe wchodzi się wyłącznie schodami. Wieżę zwiedza się po obejrzeniu wystawy Muzeum Sztuk Użytkowych.",
      "płatny"),
     ("ostrow-tumski",
-     "Wieża archikatedry na Ostrowie Tumskim. Czynna sezonowo, w 2026 roku od 1 czerwca. W sezonie (1.03–15.11) obowiązują te same godziny co w kryptach.",
+     "Wieża archikatedry na Ostrowie Tumskim. Czynna sezonowo. Od 1 listopada 2026 roku do 15 marca 2027 roku jest zamknięta.",
      "płatny"),
     ("szachty",
      "Wieża widokowa na Szachtach ma 25 metrów i 120 stopni. Widać z niej wieżowce, stadion i biurowce w centrum, a wokół są stawy w dawnych gliniankach. Wstęp jest bezpłatny.",

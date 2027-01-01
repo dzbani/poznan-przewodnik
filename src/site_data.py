@@ -69,7 +69,7 @@ ATTRACTIONS = [
         img="ostrow-tumski", img_alt="Dwuwieżowa fasada archikatedry na Ostrowie Tumskim widziana z lotu ptaka, wśród zieleni i kamienic",
         short="Najstarsza katedra w Polsce. Relikty grobów pierwszych władców i Złota Kaplica.",
         badge="Krypty i wieża płatne",
-        status=None,
+        status=("warning", "Wieża widokowa katedry jest zamknięta dla turystów od 1 listopada 2026 roku do 15 marca 2027 roku."),
         lead="Ostrów Tumski to wyspa między Wartą a Cybiną, na której w X wieku stał gród pierwszych Piastów. Biskupstwo działa tu od 968 roku, a archikatedra świętych Piotra i Pawła jest najstarszą katedrą w Polsce.",
         sections=[
             ("O miejscu", [
@@ -79,7 +79,7 @@ ATTRACTIONS = [
             ("Co zobaczyć", [
                 "Złota Kaplica (Kaplica Królewska) w stylu bizantyjskim, urządzona w latach 1835–1841 według projektu Franciszka Marii Lanciego jako Mauzoleum Królewskie pierwszych władców Polski. Stoi w niej spiżowy pomnik pierwszych władców, wykonany przez Chrystiana Raucha i ustawiony w 1841 roku.",
                 "Podziemia katedry: fragmenty katedry preromańskiej i romańskiej, relikty grobowców, relikty misy chrzcielnej z X wieku, a w drugiej krypcie wystawa lapidarium z kamieni odkrytych przy odbudowie katedry po II wojnie światowej.",
-                "Wieża widokowa, czynna sezonowo (w 2026 roku od 1 czerwca).",
+                "Wieża widokowa, czynna sezonowo. Od 1 listopada 2026 roku do 15 marca 2027 roku jest zamknięta.",
             ]),
             ("Warto wiedzieć", [
                 "Katedra jest czynnym kościołem. W czasie mszy, nabożeństw i koncertów nie można jej zwiedzać, obowiązuje też stosowny strój i cisza. Przewodnicy nie mogą używać głośników ani wzmacniaczy.",
@@ -87,7 +87,7 @@ ATTRACTIONS = [
             ]),
         ],
         address="ul. Ostrów Tumski 17, 61-109 Poznań",
-        hours=[("Zwiedzanie (1.03–15.11)", "dni powszednie 9:00–16:00"), ("Zwiedzanie (16.11–koniec lutego)", "dni powszednie 9:00–16:00"), ("Podziemia (krypty)", "1.03–15.11: dni powszednie 9:00–16:00, niedziele 14:00–18:00 (jeśli nie ma dodatkowego nabożeństwa)"), ("Wieża widokowa", "od 1.06.2026; w sezonie 1.03–15.11 jak krypty: dni powszednie 9:00–16:00, niedziele 14:00–18:00 (jeśli nie ma dodatkowego nabożeństwa)"), ("Krypty i wieża po 15.11", "strona archidiecezji podaje je tylko na sezon 1.03–15.11, zimą godzin zwiedzania nie ma")],
+        hours=[("Katedra i podziemia, poniedziałek–sobota", "9:00–15:30"), ("Katedra i podziemia, niedziele i wybrane święta", "13:15–16:30"), ("Uwaga", "nie zwiedza się podczas mszy, nabożeństw i koncertów"), ("Wieża widokowa", "od 1.11.2026 do 15.03.2027 zamknięta")],
         tickets=[("Zwiedzanie katedry i podziemi", "bilet kupuje się na miejscu w punkcie obsługi turystycznej w katedrze"), ("Podziemia", "10 zł, ulgowy 8 zł, rodzinny 25 zł"), ("Wieża widokowa", "14 zł, ulgowy 12 zł, rodzinny 40 zł")],
         phone="+48 61 852 96 42", www=("katedra.archpoznan.pl", "https://www.katedra.archpoznan.pl/turysci-w-katedrze/"),
         credit="ostrow-tumski",
@@ -115,12 +115,12 @@ ATTRACTIONS = [
             ]),
             ("Warto wiedzieć", [
                 "Na pierwsze zwiedzanie ekspozycji warto zarezerwować od 1,5 do 2 godzin.",
-                "Z Poznańską Kartą Turystyczną bilet kosztuje 21 zł (ulgowy 17 zł). Ostatnie wejście na ekspozycję jest godzinę przed zamknięciem. Strona obiektu podaje w sobotę i niedzielę zamknięcie raz o 19:00, raz o 18:00, więc godzinę warto potwierdzić.",
+                "Z Poznańską Kartą Turystyczną bilet kosztuje 21 zł (ulgowy 17 zł). Ostatnie wejście na ekspozycję jest godzinę przed zamknięciem.",
             ]),
         ],
         address="ul. Gdańska 2, 61-123 Poznań",
-        hours=[("Poniedziałek", "nieczynne"), ("Wtorek–piątek", "9:00–18:00"), ("Sobota–niedziela", "10:00–19:00")],
-        tickets=[("Normalny", "35 zł"), ("Ulgowy", "29 zł"), ("Rodzinny (do 5 osób, max 2 dorosłych)", "75 zł"), ("Łączony Ostrów Tumski", "49 zł, ulgowy 36 zł, rodzinny 109 zł"),
+        hours=[("Poniedziałek", "nieczynne"), ("Wtorek–piątek", "9:00–18:00"), ("Sobota–niedziela", "10:00–19:00"), ("Zamknięte w 2027 roku", "1.01, 22–29.03, 4.05, 23–26.12, 31.12")],
+        tickets=[("Normalny", "35 zł"), ("Ulgowy", "29 zł"), ("Rodzinny (do 5 osób, max 2 dorosłych)", "75 zł"), ("Łączony Ostrów Tumski", "56 zł, ulgowy 40 zł, rodzinny 115 zł"),
                  ("Karta Rodziny Dużej", "13 zł"), ("Karta Seniora (wybrane karty)", "18 zł"),
                  ("Grupa zorganizowana", "25 zł od osoby; rezerwacja: 61 647 76 29, wt–pt 9:00–14:00"),
                  ("Przewodnik dla grupy", "160 zł po polsku, 220 zł w języku obcym")],
@@ -171,7 +171,7 @@ ATTRACTIONS = [
         img="zamek-krolewski", img_alt="Wieża i fasada Zamku Królewskiego na Górze Przemysła w jesiennym świetle",
         short="Zamek Przemysła II z Muzeum Sztuk Użytkowych i 43-metrową wieżą widokową. We wtorki wstęp wolny.",
         badge="Wt wstęp wolny",
-        status=None,
+        status=("warning", "Wieża widokowa jest od 15 grudnia 2026 roku niedostępna z powodu remontu windy; według muzeum prace potrwają do początku 2027 roku. Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Zamek na Wzgórzu Przemysła wzniesiono prawdopodobnie w XIII wieku z inicjatywy Przemysła II. Budowę mógł zacząć już jego ojciec, Przemysł I. Po zniszczeniach w 1945 roku historyzujący gmach zamku z wieżą wzniesiono dopiero w latach 2010–2013. Dziś mieści się w nim Muzeum Sztuk Użytkowych, oddział Muzeum Narodowego w Poznaniu, a w wieży jest taras widokowy.",
         sections=[
             ("O miejscu", [
@@ -185,7 +185,7 @@ ATTRACTIONS = [
             ]),
             ("Wieża widokowa", [
                 "Na wieżę można wejść po obejrzeniu wystawy. Ma 43 metry i dwa tarasy: zadaszony na wysokości 30 metrów i otwarty na samym szczycie. Widać z nich panoramę Poznania i okolic.",
-                "Na górę prowadzi blisko 200 stopni. Według muzeum na tarasy widokowe wchodzi się wyłącznie schodami. 26.10.2026 strona muzeum informowała dodatkowo o awarii windy.",
+                "Na górę prowadzi blisko 200 stopni. Według muzeum na tarasy widokowe wchodzi się wyłącznie schodami. Z powodu remontu windy wieża jest od 15 grudnia 2026 roku niedostępna.",
                 "Na tarasie może jednocześnie przebywać do 25 osób. Przy złej pogodzie taras otwarty jest zamykany.",
             ]),
             ("Warto wiedzieć", [
@@ -313,7 +313,7 @@ ATTRACTIONS = [
         img="muzeum-narodowe", img_alt="Fasada gmachu Muzeum Narodowego w Poznaniu z szczytem, napisem i mozaikami nad oknami",
         short="Jedyny obraz Moneta w polskich zbiorach i duży zbiór obrazów Malczewskiego.",
         badge="Wt wstęp wolny",
-        status=("warning", "Według strony muzeum Galeria Sztuki Średniowiecznej, Galeria Sztuki Polskiej XVI–XVIII w. i Galeria Sztuki Europejskiej w historycznym gmachu są obecnie nieczynne."),
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających. Według strony muzeum Galeria Sztuki Średniowiecznej, Galeria Sztuki Polskiej XVI–XVIII w. i Galeria Sztuki Europejskiej w historycznym gmachu są obecnie nieczynne."),
         lead="Galeria Malarstwa i Rzeźby to główna siedziba Muzeum Narodowego w Poznaniu, jednego z najstarszych, największych i najważniejszych muzeów w Polsce. Jego początki to Muzeum Starożytności Polskich i Słowiańskich, powołane w 1857 roku przez Towarzystwo Przyjaciół Nauk. Obecną nazwę muzeum nosi od 1950 roku.",
         sections=[
             ("Co zobaczyć", [
@@ -829,7 +829,7 @@ MORE = [
             ("Warto wiedzieć", [
                 "Dojazd (według rozkładu ZTM z 20.12.2026): przystanek Katedra obsługują autobusy 167 i 911 oraz linia T7, a tramwaje 5, 6, 7 i 8 zatrzymują się na Rondzie Śródka. Strona rezerwatu podaje starsze numery linii, które nie zgadzają się z obecnym rozkładem.",
                 "Obiekt jest przystosowany dla osób z niepełnosprawnościami.",
-                "Jest bilet na trzy miejsca na Ostrowie Tumskim (Brama Poznania, Genius Loci i Akademia Lubrańskiego): normalny 49 zł, ulgowy 36 zł, rodzinny 109 zł. Kupuje się go w Bramie Poznania.",
+                "Jest bilet na trzy miejsca na Ostrowie Tumskim (Brama Poznania, Genius Loci i Akademia Lubrańskiego): normalny 56 zł, ulgowy 40 zł, rodzinny 115 zł. Kupuje się go w Bramie Poznania.",
                 "Oprowadzanie po polsku (75 zł) i po angielsku (100 zł) dla grup do 25 osób. Bilety wstępu kupuje się osobno.",
                 "Ostatnie wejście jest pół godziny przed zamknięciem.",
             ]),
@@ -892,7 +892,7 @@ MORE = [
         img="muzeum-instrumentow", img_alt="Kamienica Muzeum Instrumentów Muzycznych przy Starym Rynku",
         short="Skrzypce Wieniawskiego i klawesyn, na którym grał młody Mozart.",
         badge="Pn nieczynne",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Muzeum Instrumentów Muzycznych, oddział Muzeum Narodowego, mieści się w kamienicy przy Starym Rynku. Wystawa stała „Nowe brzmienie” jest podzielona na 16 galerii i opowiada o muzyce europejskiej od późnego średniowiecza po XX wiek.",
         sections=[
             ("Co zobaczyć", [
@@ -960,7 +960,7 @@ MORE = [
         img="muzeum-kultur-swiata", img_alt="Żółta klasycystyczna fasada Muzeum Kultur Świata z białymi pilastrami i dwustronnymi schodami z kutą balustradą, częściowo zasłonięta drzewem",
         short="Dawne Muzeum Etnograficzne w dawnej loży masońskiej: dwie wystawy stałe i 17 000 artefaktów z 54 krajów.",
         badge="Pn nieczynne",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Muzeum Kultur Świata to nowa odsłona dawnego Muzeum Etnograficznego, oddział Muzeum Narodowego w Poznaniu. Nową nazwę nadała decyzją Minister Kultury i Dziedzictwa Narodowego i obowiązuje od 29 stycznia 2025 roku. Po modernizacji muzeum otwarto 24 października 2025 roku w zabytkowym gmachu dawnej XIX-wiecznej loży masońskiej.",
         sections=[
             ("Co zobaczyć", [
@@ -1678,4 +1678,9 @@ for _a in ATTRACTIONS:
 # Audyt kart ze stronami oficjalnymi na 2027 rok, partia 2 (pozostałe muzea), 1.01.2027.
 for _a in ATTRACTIONS:
     if _a["slug"] in ("muzeum-sienkiewicza", "centrum-szyfrow-enigma", "muzeum-pyry", "fotoplastykon", "akademia-lubranskiego", "muzeum-broni-pancernej", "muzeum-farmacji", "muzeum-historii-ubioru", "muzeum-iluzji", "muzeum-komunikacji-mpk", "muzeum-prl", "muzeum-czekolady", "izba-prl-w7", "muzeum-ump", "muzeum-ziemi", "salon-nowowiejskiego", "muzeum-kultury-cyfrowej", "muzeum-bizuterii-moja", "mieszkanie-illakowiczowny", "makiety-dawnego-poznania", "niewidzialna-ulica"):
+        _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 3 (zabytki) i komunikaty Muzeum Narodowego, 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("stary-rynek", "ostrow-tumski", "brama-poznania", "zamek-cesarski", "genius-loci", "wzgorze-sw-wojciecha", "trakt-krolewsko-cesarski", "biblioteka-raczynskich", "kolegium-jezuickie", "mury-miejskie", "palac-dzialynskich", "bazar", "fort-iva", "fort-va", "teatr-wielki", "fort-iii", "plac-wolnosci", "collegium-minus", "domki-budnicze", "cmentarz-zasluzonych-wielkopolan", "podziemia-katedry", "most-biskupa-jordana", "rynek-srodecki", "zamek-krolewski", "cytadela", "muzeum-narodowe", "muzeum-instrumentow", "muzeum-kultur-swiata", "muzeum-wojskowe", "rogalin", "zamek-goluchow", "palac-smielow"):
         _a["checked"] = "01.01.2027"

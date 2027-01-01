@@ -100,7 +100,7 @@ PLANS = [
      "Wiele najpiękniejszych miejsc zwiedzisz bez biletu. We wtorki część muzeów ma wstęp wolny.",
      [("stary-rynek", "przed 12:00", "Plac, domki budnicze, fontanny i koziołki."),
       ("fara", "przed południem", "Wnętrze fary zwiedzisz bez biletu. W soboty o 12:15 odbywają się koncerty organowe."),
-      ("ostrow-tumski", "popołudnie", "Katedrę zwiedzisz w dni powszednie 9:00–16:00. Krypty i wieża są płatne, a o bilet do samej katedry zapytaj na miejscu."),
+      ("ostrow-tumski", "popołudnie", "Katedrę zwiedzisz od poniedziałku do soboty 9:00–15:30, a w niedziele 13:15–16:30. Krypty są płatne, wieża jest zamknięta do 15 marca 2027, a o bilet do samej katedry zapytaj na miejscu."),
       ("trakt-krolewsko-cesarski", "cały dzień", "Oznakowany szlak łączy najważniejsze zabytki."),
       ("cytadela", "popołudnie", "Park z pomnikami i cmentarzami wojennymi."),
       ("stare-zoo", "zamiennie", "Najstarsze poznańskie zoo, wstęp wolny."),

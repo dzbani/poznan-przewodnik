@@ -392,7 +392,7 @@ EN_BATCH8 = {
         img_alt="The yellow neoclassical façade of the Museum of World Cultures with white pilasters and a double staircase with a wrought-iron balustrade, partly hidden by a tree",
         short="The former Ethnographic Museum in a former Masonic lodge: two permanent exhibitions and 17,000 artefacts from 54 countries.",
         badge="Closed Mon",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="The Museum of World Cultures is the new incarnation of the former Ethnographic Museum in Poznań, a branch of the National Museum in Poznań. The new name was given by a decision of the Minister of Culture and National Heritage and has applied since 29 January 2025. After modernisation the museum opened on 24 October 2025 in the historic building of a former 19th-century Masonic lodge.",
         sections=[
             ("What to see", [

@@ -105,7 +105,7 @@ TRIPS = [
         img="rogalin", img_alt="Żółty barokowy pałac Raczyńskich w Rogalinie widziany od strony trawnika, między drzewami",
         short="Barokowy pałac Raczyńskich z galerią obrazów Matejki i Malczewskiego oraz parkiem ze słynnymi starymi dębami.",
         badge="Wt–nd",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Pałac w Rogalinie zbudował w latach 1770–1776 Kazimierz Raczyński. Dziś jest oddziałem Muzeum Narodowego w Poznaniu, które utworzono tu w 1948 roku. Zespół pałacowy jest Pomnikiem Historii od 2018 roku, a w 2020 roku status ten dostał także otaczający go dawny majątek ziemski.",
         sections=[
             ("Historia", [

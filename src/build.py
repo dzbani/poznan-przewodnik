@@ -970,8 +970,8 @@ PLAN_HOURS_ROWS = {
 }
 # Ostrów Tumski: dwa wiersze karty mają tę samą godzinę (sezon i zima), więc w planie jedna linia.
 PLAN_HOURS_TEXT = {
-    "ostrow-tumski": ("Archikatedra, cały rok: dni powszednie 9:00–16:00; krypty i wieża: tylko 1.03–15.11",
-                      "Archcathedral, all year: weekdays 9:00–16:00; crypts and tower: 1 March–15 November only"),
+    "ostrow-tumski": ("Archikatedra: pn–sb 9:00–15:30, niedziele 13:15–16:30",
+                      "Archcathedral: Mon–Sat 9:00–15:30, Sundays 13:15–16:30"),
 }
 
 

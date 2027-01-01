@@ -19,7 +19,7 @@ EN_BATCH7 = {
             ("Good to know", [
                 "Getting there (according to the ZTM timetable of 20 December 2026): the stop Katedra is served by buses 167 and 911 and line T7, and trams 5, 6, 7 and 8 stop at Rondo Śródka. The reserve's website gives older line numbers, which do not match the current timetable.",
                 "The site is adapted for people with disabilities.",
-                "There is a ticket for three places on Ostrów Tumski (the Gate of Poznań, Genius Loci and the Lubrański Academy): standard PLN 49, reduced PLN 36, family PLN 109. It is bought at the Gate of Poznań.",
+                "There is a ticket for three places on Ostrów Tumski (the Gate of Poznań, Genius Loci and the Lubrański Academy): standard PLN 56, reduced PLN 40, family PLN 115. It is bought at the Gate of Poznań.",
                 "Guided tours in Polish (PLN 75) and in English (PLN 100) for groups of up to 25 people. Admission tickets are bought separately.",
                 "The last entry is half an hour before closing.",
             ]),
@@ -49,11 +49,11 @@ EN_BATCH7 = {
             ]),
             ("Good to know", [
                 "You buy a ticket at the tourist service point on the cathedral grounds or in the sacristy. The cathedral is a working church: it cannot be visited during Mass, services and concerts, and you are asked to dress modestly and keep quiet.",
-                "Besides the crypts you can climb the cathedral's viewing tower. More about the cathedral itself and Ostrów Tumski is on a separate page.",
+                "Besides the crypts you can climb the cathedral's viewing tower (closed from 1 November 2026 to 15 March 2027). More about the cathedral itself and Ostrów Tumski is on a separate page.",
             ]),
         ],
-        hours=[("Season (1 Mar–15 Nov), weekdays", "9:00–16:00"), ("Season (1 Mar–15 Nov), Sundays", "14:00–18:00 (unless there is an additional service)"),
-               ("Winter (16 Nov–end of Feb)", "crypts closed (poznan.pl); the cathedral itself is open to visitors on weekdays 9:00–16:00")],
+        hours=[("Monday–Saturday", "9:00–15:30"), ("Sundays and selected holidays", "13:15–16:30"),
+               ("Note", "no sightseeing during Mass, services and concerts")],
         tickets=[("Standard", "PLN 10"), ("Reduced", "PLN 8"), ("Family", "PLN 25"), ("Viewing tower: standard", "PLN 14"), ("Viewing tower: reduced", "PLN 12"), ("Viewing tower: family", "PLN 40")],
     ),
     "domki-budnicze": dict(

@@ -12,20 +12,20 @@
 "hash": "881bb521eff13dddd525af636525a966"
 },
 "atrakcje/bazar.html": {
-"date": "2026-12-09",
-"hash": "8e723ba242d6c4bdbfef42ced76724c3"
+"date": "2027-01-01",
+"hash": "afdb9d5e581092e35740b43062160f73"
 },
 "atrakcje/biblioteka-raczynskich.html": {
-"date": "2026-12-09",
-"hash": "5f4b1cd83ca7baa5a5226d7f72050a19"
+"date": "2027-01-01",
+"hash": "80f308288bef052796c69e37d557b4ca"
 },
 "atrakcje/biskupin.html": {
 "date": "2026-12-09",
 "hash": "42eb49755e67c6dfc972f40c6e9fc46b"
 },
 "atrakcje/brama-poznania.html": {
-"date": "2026-12-21",
-"hash": "024d429d88449ae974b7c0ee76ac01b6"
+"date": "2027-01-01",
+"hash": "11a9abe7455344806237ddeeed43f7cb"
 },
 "atrakcje/bulwary-warta.html": {
 "date": "2026-12-09",
@@ -36,12 +36,12 @@
 "hash": "9dd177d8708b0ca1420eb1101d3abc9c"
 },
 "atrakcje/cmentarz-zasluzonych-wielkopolan.html": {
-"date": "2026-12-09",
-"hash": "4d3fbd71eefd2a2f0456337b2748c073"
+"date": "2027-01-01",
+"hash": "f406172c10f92abb5379685a13a7e852"
 },
 "atrakcje/collegium-minus.html": {
-"date": "2026-12-09",
-"hash": "cf70da5e5a65a32af641a1a7269ec9bb"
+"date": "2027-01-01",
+"hash": "54ffe4e6b922fa088feab477aa8b5ded"
 },
 "atrakcje/cytadela.html": {
 "date": "2027-01-01",
@@ -52,8 +52,8 @@
 "hash": "21c375d48ba0c831007f4f863869d808"
 },
 "atrakcje/domki-budnicze.html": {
-"date": "2026-12-09",
-"hash": "533198c161985af4397e20f4ca271621"
+"date": "2027-01-01",
+"hash": "2baf62a2174a26e63896b15accdad508"
 },
 "atrakcje/fara.html": {
 "date": "2026-12-09",
@@ -96,16 +96,16 @@
 "hash": "e4d48b2146c38663c144d259c3044c87"
 },
 "atrakcje/fort-iii.html": {
-"date": "2026-12-09",
-"hash": "269af5c9b47f23a289146148f4777256"
+"date": "2027-01-01",
+"hash": "200119919f194782f44f10ca6efd475c"
 },
 "atrakcje/fort-iva.html": {
-"date": "2026-12-09",
-"hash": "0af6c2c712898265db12cb1864571d58"
+"date": "2027-01-01",
+"hash": "1121c3011e683550c3fb4a540af8bb27"
 },
 "atrakcje/fort-va.html": {
-"date": "2026-12-21",
-"hash": "e95d305ba39f88a738a5ece96d674baa"
+"date": "2027-01-01",
+"hash": "9ad7e3750a8ab3a16472c5066363cceb"
 },
 "atrakcje/fort-vii.html": {
 "date": "2027-01-01",
@@ -120,8 +120,8 @@
 "hash": "d4cdd3a22c93bab93a21492dd88ac686"
 },
 "atrakcje/genius-loci.html": {
-"date": "2026-12-20",
-"hash": "226a313d58d9054030d54679d3472022"
+"date": "2027-01-01",
+"hash": "74aa748fa0aa0b99974d1f4ee5f8f99b"
 },
 "atrakcje/giecz.html": {
 "date": "2026-12-21",
@@ -156,8 +156,8 @@
 "hash": "494c5b2af7e57ddb303d72ab96fa90aa"
 },
 "atrakcje/kolegium-jezuickie.html": {
-"date": "2026-12-09",
-"hash": "11780a041228553ae9016c3e08d07e7d"
+"date": "2027-01-01",
+"hash": "bda4ba046dd5bc0004b02fea64bd2a59"
 },
 "atrakcje/kolejka-maltanka.html": {
 "date": "2026-12-24",
@@ -272,16 +272,16 @@
 "hash": "fdee57d353b10961eee75b7eb0dc0a53"
 },
 "atrakcje/most-biskupa-jordana.html": {
-"date": "2026-12-21",
-"hash": "5b81a4479ab621b727a28e1a299dd483"
+"date": "2027-01-01",
+"hash": "793c3051ea21588ae27f66c32c9b1308"
 },
 "atrakcje/mppp-gniezno.html": {
 "date": "2026-12-09",
 "hash": "270d449ffebbdd88ef5e3f18fe6481b0"
 },
 "atrakcje/mury-miejskie.html": {
-"date": "2026-12-09",
-"hash": "040f68ff8b03f33d1ebfe82f6d900d0d"
+"date": "2027-01-01",
+"hash": "d9cb460d5cd2213437bbdaa932a3bb7a"
 },
 "atrakcje/muzeum-archeologiczne.html": {
 "date": "2027-01-01",
@@ -325,7 +325,7 @@
 },
 "atrakcje/muzeum-instrumentow.html": {
 "date": "2027-01-01",
-"hash": "f33dfe6592899043f55c3c05a3f4ee5f"
+"hash": "f39771eec2aa5b748425c32467f9c2ec"
 },
 "atrakcje/muzeum-komunikacji-mpk.html": {
 "date": "2027-01-01",
@@ -333,7 +333,7 @@
 },
 "atrakcje/muzeum-kultur-swiata.html": {
 "date": "2027-01-01",
-"hash": "166ebbbab03507d13d062566c8e31955"
+"hash": "659937b9180a727a852e0b6d28e0a2b8"
 },
 "atrakcje/muzeum-kultury-cyfrowej.html": {
 "date": "2027-01-01",
@@ -345,7 +345,7 @@
 },
 "atrakcje/muzeum-narodowe.html": {
 "date": "2027-01-01",
-"hash": "1c0cce39f71d91564b45b41fc73d6e36"
+"hash": "a25189d65e897d76f4043169decbbcc3"
 },
 "atrakcje/muzeum-powstania.html": {
 "date": "2027-01-01",
@@ -377,7 +377,7 @@
 },
 "atrakcje/muzeum-wojskowe.html": {
 "date": "2027-01-01",
-"hash": "f9f909092eb9fbbcf7c44c3ccb83823d"
+"hash": "6489d6dd3141fbc8833cb08cc655dc9f"
 },
 "atrakcje/muzeum-ziemi.html": {
 "date": "2027-01-01",
@@ -408,16 +408,16 @@
 "hash": "a1df65ce3ac602c4afea6fc9b73491d1"
 },
 "atrakcje/ostrow-tumski.html": {
-"date": "2026-12-21",
-"hash": "05e1555d65b9f19c10b924fa3b84ac7d"
+"date": "2027-01-01",
+"hash": "c705136c0acc8b3f88ae49a3a2ef723e"
 },
 "atrakcje/palac-dzialynskich.html": {
-"date": "2026-12-09",
-"hash": "a893ad82b069b6423658e93f922bf1ff"
+"date": "2027-01-01",
+"hash": "54220373fc100ca384aa98574b631c74"
 },
 "atrakcje/palac-smielow.html": {
-"date": "2026-12-09",
-"hash": "c27dc7f6e03fee5371996d46ba7f1037"
+"date": "2027-01-01",
+"hash": "3592c3177f5b31664c71023459b1d85a"
 },
 "atrakcje/palmiarnia.html": {
 "date": "2026-12-09",
@@ -476,12 +476,12 @@
 "hash": "df5c5fde713debd664bafe76bcbe907a"
 },
 "atrakcje/plac-wolnosci.html": {
-"date": "2026-12-09",
-"hash": "49fe4ed6f86593ee1018b689ddc00e39"
+"date": "2027-01-01",
+"hash": "c0e4a5da2d5e108d68c4fd30fa9b9ea1"
 },
 "atrakcje/podziemia-katedry.html": {
-"date": "2026-12-09",
-"hash": "c4d3f48206e0add2629bb4b8112e3887"
+"date": "2027-01-01",
+"hash": "24c454bbbb47f87dfec99aa49ef29d28"
 },
 "atrakcje/pomnik-15-pulku-ulanow.html": {
 "date": "2026-12-09",
@@ -568,8 +568,8 @@
 "hash": "da31e44217478072cf3281b4ed7ef399"
 },
 "atrakcje/rogalin.html": {
-"date": "2026-12-21",
-"hash": "8345ca7ea67c9e90611d02854b54f5df"
+"date": "2027-01-01",
+"hash": "493e8ae44908bc3a468afb2c6bae36ca"
 },
 "atrakcje/rogalowe-muzeum.html": {
 "date": "2027-01-01",
@@ -580,8 +580,8 @@
 "hash": "1cd0e84e4e994920b2d662ed25c37f33"
 },
 "atrakcje/rynek-srodecki.html": {
-"date": "2026-12-09",
-"hash": "9e492497eb354ebc52e295d175c86af4"
+"date": "2027-01-01",
+"hash": "8b1d13fb80e36cc20ec88860ed0b92bd"
 },
 "atrakcje/salon-nowowiejskiego.html": {
 "date": "2027-01-01",
@@ -616,8 +616,8 @@
 "hash": "058c93c114c374053510b2bd1b3aea60"
 },
 "atrakcje/stary-rynek.html": {
-"date": "2026-12-09",
-"hash": "ec8a8a2fa701377d1beb7c56eca92b00"
+"date": "2027-01-01",
+"hash": "56391d49ef00eb0fb9b793309c1eab5f"
 },
 "atrakcje/studzienka-bamberki.html": {
 "date": "2026-12-09",
@@ -640,16 +640,16 @@
 "hash": "2658aa9b8c136934d2b02d794cd164c2"
 },
 "atrakcje/teatr-wielki.html": {
-"date": "2026-12-11",
-"hash": "d34b9868235302b90bca7b05ea283e63"
+"date": "2027-01-01",
+"hash": "4ed21b03458e64775364e02c90ab959f"
 },
 "atrakcje/termy-maltanskie.html": {
 "date": "2026-12-24",
 "hash": "b87ce6e0417b37321a1d1ed1443642ac"
 },
 "atrakcje/trakt-krolewsko-cesarski.html": {
-"date": "2026-12-09",
-"hash": "d01e8d4ee55d71c81173807c64d3fcce"
+"date": "2027-01-01",
+"hash": "1c11d0180606ee727da407e0d4b3809a"
 },
 "atrakcje/wiedzma-z-chwaliszewa.html": {
 "date": "2026-12-09",
@@ -664,20 +664,20 @@
 "hash": "d11386c389402f2b4f31d5c192f386d6"
 },
 "atrakcje/wzgorze-sw-wojciecha.html": {
-"date": "2026-12-09",
-"hash": "43304ea9c2925bef8fd52679826c8558"
+"date": "2027-01-01",
+"hash": "d5d868436070877f81bc252b505c40d4"
 },
 "atrakcje/zagroda-zwierzat-goluchow.html": {
 "date": "2026-12-09",
 "hash": "c963a8f2f8a3ec3c23ee955b0cd82014"
 },
 "atrakcje/zamek-cesarski.html": {
-"date": "2026-12-21",
-"hash": "1054ab88cedfeaed8abe6c1222de0632"
+"date": "2027-01-01",
+"hash": "20521634f3a06677515be98d96f85076"
 },
 "atrakcje/zamek-goluchow.html": {
-"date": "2026-12-09",
-"hash": "fba1fe30c4732c74b02610f77c321178"
+"date": "2027-01-01",
+"hash": "ca39b082b003f55405ca1e9b2baeba0f"
 },
 "atrakcje/zamek-kornik.html": {
 "date": "2026-12-14",
@@ -685,7 +685,7 @@
 },
 "atrakcje/zamek-krolewski.html": {
 "date": "2027-01-01",
-"hash": "65aceb9efc7e337cb5aa661ae714612e"
+"hash": "056e9621884a1a8f59d1dd9aed4d6ec1"
 },
 "en/about.html": {
 "date": "2026-12-09",
@@ -704,20 +704,20 @@
 "hash": "230bcbf173ea8d8ccb303dfdfd32dfb5"
 },
 "en/attractions/bazar.html": {
-"date": "2026-12-09",
-"hash": "cb6e2ec61b3221c952346ba22b3057f6"
+"date": "2027-01-01",
+"hash": "1c757349bf9655ff35cd64e96064523c"
 },
 "en/attractions/biblioteka-raczynskich.html": {
-"date": "2026-12-09",
-"hash": "f314f35d0d77ba3c34b95682148812c2"
+"date": "2027-01-01",
+"hash": "f69d2ba70ff227de37850381aed919bf"
 },
 "en/attractions/biskupin.html": {
 "date": "2026-12-09",
 "hash": "ce5594d138da85eb11b95dd18934b7b3"
 },
 "en/attractions/brama-poznania.html": {
-"date": "2026-12-09",
-"hash": "0f1ae0e9a6d929a6d70d02296b720a35"
+"date": "2027-01-01",
+"hash": "a90187755153e6a5191c670bd36a5f31"
 },
 "en/attractions/bulwary-warta.html": {
 "date": "2026-12-09",
@@ -728,12 +728,12 @@
 "hash": "bf3eb845a0de44343ebd78f92595e01a"
 },
 "en/attractions/cmentarz-zasluzonych-wielkopolan.html": {
-"date": "2026-12-09",
-"hash": "077b5e84893ff4974e9e38255733424c"
+"date": "2027-01-01",
+"hash": "d29dfa7d2d50f244830f0e432f60932b"
 },
 "en/attractions/collegium-minus.html": {
-"date": "2026-12-09",
-"hash": "fd003e523ff8321a973f14e974e74ba7"
+"date": "2027-01-01",
+"hash": "b4eec30cbcca1dc086847f0a7f080093"
 },
 "en/attractions/cytadela.html": {
 "date": "2027-01-01",
@@ -744,8 +744,8 @@
 "hash": "e0d2622f8a5b55e8853ae6a9d5ac0344"
 },
 "en/attractions/domki-budnicze.html": {
-"date": "2026-12-09",
-"hash": "f1f8e33b54c6015098334c49021f2f3c"
+"date": "2027-01-01",
+"hash": "611c42861da04700dd8a974ac65773c0"
 },
 "en/attractions/fara.html": {
 "date": "2026-12-09",
@@ -788,16 +788,16 @@
 "hash": "ff3909f9a7e631e8546526a89086e4ca"
 },
 "en/attractions/fort-iii.html": {
-"date": "2026-12-09",
-"hash": "58741b5a10f2ff677d9cb4fe3cf0997d"
+"date": "2027-01-01",
+"hash": "0b5ed92783db47231a232a9bc7f6f672"
 },
 "en/attractions/fort-iva.html": {
-"date": "2026-12-09",
-"hash": "8125b1d6474816f7f02c9f7909d843e0"
+"date": "2027-01-01",
+"hash": "9b4ae56b7f9816493c907e7632139976"
 },
 "en/attractions/fort-va.html": {
-"date": "2026-12-21",
-"hash": "f6ad641aa771533d0df7c56f29d042c8"
+"date": "2027-01-01",
+"hash": "0259b9db11ab088c1478a10f3cb39eae"
 },
 "en/attractions/fort-vii.html": {
 "date": "2027-01-01",
@@ -812,8 +812,8 @@
 "hash": "bf5e38045d8c41c44d074a09c2911682"
 },
 "en/attractions/genius-loci.html": {
-"date": "2026-12-20",
-"hash": "572289406bb4ae81b62ad7cb0d3ff459"
+"date": "2027-01-01",
+"hash": "b76b80feea13d159b06908d4c99b078e"
 },
 "en/attractions/giecz.html": {
 "date": "2026-12-21",
@@ -848,8 +848,8 @@
 "hash": "8c278d899dd61067b37ce529b1c75e6f"
 },
 "en/attractions/kolegium-jezuickie.html": {
-"date": "2026-12-09",
-"hash": "b55a9455e5b17316572512f632a50dfa"
+"date": "2027-01-01",
+"hash": "bfdc03aff4048ee05dea2e500fbaf6d4"
 },
 "en/attractions/kolejka-maltanka.html": {
 "date": "2026-12-24",
@@ -964,16 +964,16 @@
 "hash": "ae0641df7f06cf5c2e765453c8628951"
 },
 "en/attractions/most-biskupa-jordana.html": {
-"date": "2026-12-21",
-"hash": "8136dbba093638cf6f6de3135f785ea5"
+"date": "2027-01-01",
+"hash": "31cc82c857a74eeb15b5c7bbe7c988a0"
 },
 "en/attractions/mppp-gniezno.html": {
 "date": "2026-12-09",
 "hash": "0d31b854f66200c3b2d42b66cd4207b8"
 },
 "en/attractions/mury-miejskie.html": {
-"date": "2026-12-09",
-"hash": "e02847a77702c451ff304c5a18d3756a"
+"date": "2027-01-01",
+"hash": "30e1a0f091913d8e9865728516fef713"
 },
 "en/attractions/muzeum-archeologiczne.html": {
 "date": "2027-01-01",
@@ -1017,7 +1017,7 @@
 },
 "en/attractions/muzeum-instrumentow.html": {
 "date": "2027-01-01",
-"hash": "3f2c2b208786707c35f9f25f4ae01836"
+"hash": "b0dfc4816e48f99b86bfe092fbb89060"
 },
 "en/attractions/muzeum-komunikacji-mpk.html": {
 "date": "2027-01-01",
@@ -1025,7 +1025,7 @@
 },
 "en/attractions/muzeum-kultur-swiata.html": {
 "date": "2027-01-01",
-"hash": "570c1e8b6f84705959963719d81d392a"
+"hash": "16399459a589c3d28b30da361f9206eb"
 },
 "en/attractions/muzeum-kultury-cyfrowej.html": {
 "date": "2027-01-01",
@@ -1037,7 +1037,7 @@
 },
 "en/attractions/muzeum-narodowe.html": {
 "date": "2027-01-01",
-"hash": "400d5ed34af2ce6745c739ca87288e14"
+"hash": "9d977fb5c5db50c47581fbe2c058e3a3"
 },
 "en/attractions/muzeum-powstania.html": {
 "date": "2027-01-01",
@@ -1069,7 +1069,7 @@
 },
 "en/attractions/muzeum-wojskowe.html": {
 "date": "2027-01-01",
-"hash": "961fb6730d07b35c87de52e9fe77fe58"
+"hash": "60d4b1c49e6917b690ac832b0bea1d5d"
 },
 "en/attractions/muzeum-ziemi.html": {
 "date": "2027-01-01",
@@ -1100,16 +1100,16 @@
 "hash": "3a7b03098834cbedbd08bf376312311d"
 },
 "en/attractions/ostrow-tumski.html": {
-"date": "2026-12-09",
-"hash": "5e1712710a70835f153d36f591393341"
+"date": "2027-01-01",
+"hash": "7704d8002ac629ce1b632e786d9b9444"
 },
 "en/attractions/palac-dzialynskich.html": {
-"date": "2026-12-09",
-"hash": "2ef76b3ee76be9bb6531509b653b1580"
+"date": "2027-01-01",
+"hash": "80cff51fd63291e2942817a1dbfeec9e"
 },
 "en/attractions/palac-smielow.html": {
-"date": "2026-12-09",
-"hash": "6c2bc83e2d0b71daaf01f4a7d4c0164b"
+"date": "2027-01-01",
+"hash": "c0e9de174aa0da3bb040e4a66a040995"
 },
 "en/attractions/palmiarnia.html": {
 "date": "2026-12-09",
@@ -1168,12 +1168,12 @@
 "hash": "4825eda2b2bbe8850dae813822817121"
 },
 "en/attractions/plac-wolnosci.html": {
-"date": "2026-12-09",
-"hash": "73d1314ed5908af5b13aa2b9ff5c6d7c"
+"date": "2027-01-01",
+"hash": "3fd2b3bc1b634e68055171febab227ca"
 },
 "en/attractions/podziemia-katedry.html": {
-"date": "2026-12-09",
-"hash": "a5c7f4228d7e50f02d3ad318b937eae8"
+"date": "2027-01-01",
+"hash": "12b615ffc26049854e5f86f78e6206f6"
 },
 "en/attractions/pomnik-15-pulku-ulanow.html": {
 "date": "2026-12-09",
@@ -1260,8 +1260,8 @@
 "hash": "c4d83b7a02fc9e96f824eee27f261253"
 },
 "en/attractions/rogalin.html": {
-"date": "2026-12-09",
-"hash": "3f0996c5e65e5434373727d8fda57705"
+"date": "2027-01-01",
+"hash": "7b76857ad4e853d2e5daf8246e390a9f"
 },
 "en/attractions/rogalowe-muzeum.html": {
 "date": "2027-01-01",
@@ -1272,8 +1272,8 @@
 "hash": "c23cff675876ed50552972d48c095ef0"
 },
 "en/attractions/rynek-srodecki.html": {
-"date": "2026-12-09",
-"hash": "1730980218470b7c5b62ad8aa9068545"
+"date": "2027-01-01",
+"hash": "cd246315d2c42a266e4009887242f696"
 },
 "en/attractions/salon-nowowiejskiego.html": {
 "date": "2027-01-01",
@@ -1308,8 +1308,8 @@
 "hash": "e7d0c5eb1b3dfb260adb09903b6e561c"
 },
 "en/attractions/stary-rynek.html": {
-"date": "2026-12-09",
-"hash": "6b6310bcc7987e10a403ca075dd5c1e3"
+"date": "2027-01-01",
+"hash": "9f6243a75b7b14dbaf1dfc3a858bd011"
 },
 "en/attractions/studzienka-bamberki.html": {
 "date": "2026-12-09",
@@ -1332,16 +1332,16 @@
 "hash": "4e947f2bc6a50377b8bf9854a7cedfb3"
 },
 "en/attractions/teatr-wielki.html": {
-"date": "2026-12-11",
-"hash": "a6356408fe9c5e4c3cecba182d8838f3"
+"date": "2027-01-01",
+"hash": "deb28f6d80d339c0029fa160268fc512"
 },
 "en/attractions/termy-maltanskie.html": {
 "date": "2026-12-24",
 "hash": "16d3cef1e0eb706ab53d10cb8a85437a"
 },
 "en/attractions/trakt-krolewsko-cesarski.html": {
-"date": "2026-12-09",
-"hash": "0355b9d90153f69b36a200c89153418a"
+"date": "2027-01-01",
+"hash": "2b47af42b179b8873bf4e7240c77a9c7"
 },
 "en/attractions/wiedzma-z-chwaliszewa.html": {
 "date": "2026-12-09",
@@ -1356,20 +1356,20 @@
 "hash": "93270fdaae32d9175ded257b5f6d638c"
 },
 "en/attractions/wzgorze-sw-wojciecha.html": {
-"date": "2026-12-09",
-"hash": "e1a299c766a605dd9376926ce30f25d6"
+"date": "2027-01-01",
+"hash": "4ec42338ee13dfe7a13fbe6b824010ec"
 },
 "en/attractions/zagroda-zwierzat-goluchow.html": {
 "date": "2026-12-09",
 "hash": "de916a8ec372a0e0ccc34b336f0224ad"
 },
 "en/attractions/zamek-cesarski.html": {
-"date": "2026-12-11",
-"hash": "2342d875c10682443ec28db48ac7cbd0"
+"date": "2027-01-01",
+"hash": "1f89cbeaff5a163187ab8c9d1ef0661a"
 },
 "en/attractions/zamek-goluchow.html": {
-"date": "2026-12-09",
-"hash": "1d0608ad2368b65b1569d8a6a852673b"
+"date": "2027-01-01",
+"hash": "466f9c0f9a9fac79aff633647a435848"
 },
 "en/attractions/zamek-kornik.html": {
 "date": "2026-12-14",
@@ -1377,7 +1377,7 @@
 },
 "en/attractions/zamek-krolewski.html": {
 "date": "2027-01-01",
-"hash": "c29dbbf9b35eb66890b8b7f9ae450a80"
+"hash": "10f033fbc7a2baed0c7aff5abcbf1d21"
 },
 "en/calendar.html": {
 "date": "2027-01-01",
@@ -1385,7 +1385,7 @@
 },
 "en/changes.html": {
 "date": "2027-01-01",
-"hash": "4772b6415b1b0a90b45dad420b29050f"
+"hash": "3598c807f1531d46f8c5992da18dcf59"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
@@ -1397,7 +1397,7 @@
 },
 "en/index.html": {
 "date": "2027-01-01",
-"hash": "e6e58edbd2b6865093ab92592fa1c847"
+"hash": "1f3cf8c50e10b546f97ed67c258b0110"
 },
 "en/map.html": {
 "date": "2027-01-01",
@@ -1413,7 +1413,7 @@
 },
 "en/plans.html": {
 "date": "2027-01-01",
-"hash": "2dfb721bbc0914b04048f5f4556af026"
+"hash": "820dde5701dfbd719d20a3807c6365cb"
 },
 "en/practical.html": {
 "date": "2026-12-09",
@@ -1429,11 +1429,11 @@
 },
 "en/viewpoints.html": {
 "date": "2027-01-01",
-"hash": "15f290e2b4a23558ab00a5472c779be4"
+"hash": "ea420032cfb6bb57fea59ea002e903d2"
 },
 "index.html": {
 "date": "2027-01-01",
-"hash": "7d89235b56cc7a6240578e1aa7249fcb"
+"hash": "9ea0dce49d14f49c2385fcea3dc47d2d"
 },
 "informacje.html": {
 "date": "2026-12-09",
@@ -1465,7 +1465,7 @@
 },
 "plany.html": {
 "date": "2027-01-01",
-"hash": "b108de0cd695e841c50176995f58cad4"
+"hash": "a55cd4b1caf9fabf374791d78755dbb2"
 },
 "prywatnosc.html": {
 "date": "2026-12-09",
@@ -1473,7 +1473,7 @@
 },
 "punkty-widokowe.html": {
 "date": "2027-01-01",
-"hash": "fd97c7ca650e7acb098e24b3c0b743fd"
+"hash": "86d4ad23f9f3310a621024e742302f32"
 },
 "teatry.html": {
 "date": "2026-12-09",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-01",
-"hash": "ab1f66263930b9eac94f8fa22a16a111"
+"hash": "c36b180153094e9f3ba1255a4c9a304f"
 }
 }

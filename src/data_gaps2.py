@@ -25,14 +25,14 @@ GAPS2 = [
             ]),
             ("Warto wiedzieć", [
                 "Bilet kupuje się w punkcie obsługi turystycznej na terenie katedry lub w zakrystii. Katedra jest czynnym kościołem: nie zwiedza się jej podczas mszy, nabożeństw i koncertów, obowiązuje odpowiedni strój i cisza.",
-                "Poza kryptami można wejść na wieżę widokową katedry. Więcej o samej katedrze i Ostrowie Tumskim jest na osobnej stronie.",
+                "Poza kryptami można wejść na wieżę widokową katedry (zamknięta od 1 listopada 2026 roku do 15 marca 2027 roku). Więcej o samej katedrze i Ostrowie Tumskim jest na osobnej stronie.",
             ]),
         ],
         address="Ostrów Tumski 17, 61-109 Poznań",
         hours=[
-            ("Sezon (1.03–15.11), dni powszednie", "9:00–16:00"),
-            ("Sezon (1.03–15.11), niedziele", "14:00–18:00 (o ile nie ma dodatkowego nabożeństwa)"),
-            ("Zima (16.11–koniec lutego)", "podziemia zamknięte (poznan.pl); sama katedra dla zwiedzających w dni powszednie 9:00–16:00"),
+            ("Poniedziałek–sobota", "9:00–15:30"),
+            ("Niedziele i wybrane święta", "13:15–16:30"),
+            ("Uwaga", "nie zwiedza się podczas mszy, nabożeństw i koncertów"),
         ],
         tickets=[
             ("Normalny", "10 zł"),

@@ -12,7 +12,7 @@ TRIPS2 = [
         short="Zamek z ponad 400-letnią historią, dawna rezydencja Izabelli Czartoryskiej, z wnętrzami i zbiorami sztuki. Wt–nd 9:00–16:00.",
         desc="Zamek w Gołuchowie, oddział Muzeum Narodowego w Poznaniu. Bilet 20 zł, ulgowy 13 zł, wt–nd od 9:00. Adres: ul. Działyńskich 2, Gołuchów.",
         badge="Wt–nd",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Zamek w Gołuchowie nad rzeczką Trzemną ma ponad 400 lat historii. Od 1951 roku należy do Muzeum Narodowego w Poznaniu, które prowadzi tu Muzeum Zamek w Gołuchowie ze zbiorami sztuki i wyposażeniem sal.",
         sections=[
             ("Historia", [
@@ -60,7 +60,7 @@ TRIPS2 = [
         img="palac-smielow", img_alt="Klasycystyczny pałac w Śmiełowie z jońskim portykiem",
         short="Klasycystyczny pałac z końca XVIII wieku, w którym w 1831 roku mieszkał Mickiewicz. Muzeum i park. We wtorki wstęp wolny.",
         badge="Wt–nd",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Pałac w Śmiełowie to klasycystyczna rezydencja z końca XVIII wieku, zaprojektowana przez Stanisława Zawadzkiego. W sierpniu 1831 roku zatrzymał się w niej Adam Mickiewicz. Od 1970 roku pałac należy do Muzeum Narodowego w Poznaniu i jest muzeum poety.",
         sections=[
             ("Pałac i park", [

@@ -146,7 +146,7 @@ EN_BATCH10 = {
         img_alt="An exhibition of the Greater Poland Military Museum: machine guns on plinths, display cases with sabres and uniforms, and a portrait of Józef Piłsudski",
         short="Weapons, uniforms and mementoes of the national uprisings, and a fragment of Wojciech Kossak's panorama “The Battle of the Pyramids”.",
         badge="Closed Mon",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="The Greater Poland Military Museum, a branch of the National Museum in Poznań, is housed in one of the two pavilions built on the Old Market Square after the wartime destruction. It shows Polish and foreign weapons and mementoes of the national uprisings, especially the Greater Poland Uprising of 1918–1919.",
         sections=[
             ("What to see", [

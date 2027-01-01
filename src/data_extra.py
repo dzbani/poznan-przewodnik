@@ -65,7 +65,7 @@ EXTRA = [
         img="muzeum-wojskowe", img_alt="Ekspozycja Wielkopolskiego Muzeum Wojskowego: karabiny maszynowe na postumentach, gabloty z szablami i mundurami oraz portret Józefa Piłsudskiego",
         short="Broń, mundury i pamiątki powstań narodowych oraz fragment panoramy „Bitwa pod piramidami” Wojciecha Kossaka.",
         badge="Pn nieczynne",
-        status=None,
+        status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
         lead="Wielkopolskie Muzeum Wojskowe, oddział Muzeum Narodowego w Poznaniu, mieści się w jednym z dwóch pawilonów zbudowanych na Starym Rynku po zniszczeniach wojennych. Pokazuje polską i obcą broń oraz pamiątki powstań narodowych, zwłaszcza Powstania Wielkopolskiego 1918–1919.",
         sections=[
             ("Co zobaczyć", [

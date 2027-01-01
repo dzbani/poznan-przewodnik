@@ -8,7 +8,7 @@ EN_BATCH3 = {
         img_alt="The façade of the National Museum building in Poznań, with its pediment, inscription and mosaics above the windows",
         short="The only Monet painting in Polish collections and a large collection of works by Malczewski.",
         badge="Tue free",
-        status="According to the museum's website, the Gallery of Medieval Art, the Gallery of Polish Art of the 16th–18th Centuries and the Gallery of European Art in the historic building are currently closed.",
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors. According to the museum's website, the Gallery of Medieval Art, the Gallery of Polish Art of the 16th–18th Centuries and the Gallery of European Art in the historic building are currently closed.",
         lead="The Gallery of Painting and Sculpture is the main seat of the National Museum in Poznań, one of the oldest, largest and most important museums in Poland. Its origins lie in the Museum of Polish and Slavic Antiquities, established in 1857 by the Poznań Society of Friends of Learning. The museum has borne its present name since 1950.",
         sections=[
             ("What to see", [
@@ -118,7 +118,7 @@ EN_BATCH3 = {
         img_alt="The yellow Baroque Raczyński Palace in Rogalin seen from the lawn between the trees",
         short="A Baroque palace of the Raczyński family with a gallery of paintings by Matejko and Malczewski and a park with famous old oaks.",
         badge="Tue–Sun",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="Rogalin Palace was built in 1770–1776 by Kazimierz Raczyński. Today it is a branch of the National Museum in Poznań, which was established here in 1948. The palace complex has been a Historic Monument of Poland since 2018, and in 2020 the former estate around it received the same status.",
         sections=[
             ("History", [
@@ -339,7 +339,7 @@ EN_BATCH3 = {
         img_alt="The townhouse of the Museum of Musical Instruments on the Old Market Square",
         short="Wieniawski's violin and the harpsichord on which the young Mozart played.",
         badge="Closed Mon",
-        status=None,
+        status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
         lead="The Museum of Musical Instruments, a branch of the National Museum, is housed in a townhouse on the Old Market Square. The permanent exhibition “A New Sound” is divided into 16 galleries and tells the story of European music from the late Middle Ages to the 20th century.",
         sections=[
             ("What to see", [
