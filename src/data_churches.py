@@ -224,5 +224,5 @@ CHURCHES = [
          "Sklepienia kryształowe i krzyżowo-żebrowe, polichromie i oryginalne witraże.",
          "Obraz Chrystusa Cierpiącego z XVIII wieku, kopię obrazu Leonarda da Vinci z twarzą św. Anny i płaskorzeźby XIX-wiecznego włoskiego artysty Cirilla dell'Antonio."],
         "Neogotycki kościół św. Anny na Łazarzu",
-        www=("swanna.tami.pl", "https://swanna.tami.pl/")),
+        www=("swanna.archpoznan.pl", "https://www.swanna.archpoznan.pl/")),
 ]

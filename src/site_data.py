@@ -1684,3 +1684,13 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("stary-rynek", "ostrow-tumski", "brama-poznania", "zamek-cesarski", "genius-loci", "wzgorze-sw-wojciecha", "trakt-krolewsko-cesarski", "biblioteka-raczynskich", "kolegium-jezuickie", "mury-miejskie", "palac-dzialynskich", "bazar", "fort-iva", "fort-va", "teatr-wielki", "fort-iii", "plac-wolnosci", "collegium-minus", "domki-budnicze", "cmentarz-zasluzonych-wielkopolan", "podziemia-katedry", "most-biskupa-jordana", "rynek-srodecki", "zamek-krolewski", "cytadela", "muzeum-narodowe", "muzeum-instrumentow", "muzeum-kultur-swiata", "muzeum-wojskowe", "rogalin", "zamek-goluchow", "palac-smielow"):
         _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 4 (kościoły), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["cat"] == "koscioly":
+        _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 4 (pomniki), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["cat"] == "pomniki":
+        _a["checked"] = "01.01.2027"
