@@ -215,16 +215,16 @@ ATTRACTIONS = [
         short="Neoromańska rezydencja Wilhelma II z lat 1905–1910. Dziś Centrum Kultury Zamek.",
         badge="Codziennie",
         status=None,
-        lead="Zamek Cesarski powstał w latach 1905–1910 jako rezydencja Wilhelma II, ostatniego niemieckiego cesarza (poznan.pl liczy budowę od 1904 roku). To neoromański gmach projektu Franza Schwechtena z dominującą 74-metrową wieżą zegarową. Po zniszczeniu w czasie II wojny światowej wieża jest o 30 m niższa.",
+        lead="Zamek Cesarski powstał w latach 1905–1910 jako rezydencja Wilhelma II, ostatniego niemieckiego cesarza (poznan.pl liczy budowę od 1904 roku). To neoromański gmach projektu Franza Schwechtena z dominującą 74-metrową wieżą zegarową. Po zniszczeniach w czasie II wojny światowej wieżę obniżono; poznan.pl podaje, że o 20 albo 30 m.",
         sections=[
             ("O miejscu", [
-                "Zamek kosztował 5 milionów marek, a cesarza gościł tylko trzykrotnie: w 1910 roku na otwarciu, w 1913 roku na inauguracji zamkowej kaplicy i w 1915 roku, gdy w rezydencji kwaterowało dowództwo niemieckiej armii na Wschodzie. Podobno cesarz osobiście ingerował w architekturę gmachu.",
+                "Zamek kosztował 5 milionów marek, a cesarz był w nim tylko kilka razy: w 1910 roku na otwarciu i w 1913 roku przy inauguracji zamkowej kaplicy. Część opracowań wymienia też rok 1915, gdy w rezydencji kwaterowało dowództwo niemieckiej armii na Wschodzie. Podobno cesarz osobiście ingerował w architekturę gmachu.",
                 "Po wybuchu powstania wielkopolskiego zamek przeszedł w ręce Polaków. Był siedzibą najpierw ministra byłej Dzielnicy Pruskiej, a od 1922 roku prezydenta Rzeczypospolitej podczas jego pobytów w Poznaniu. Dawne apartamenty cesarskie na pierwszym piętrze zajął Prezydent, a dolne piętra Uniwersytet Poznański.",
                 "W czasie II wojny światowej Niemcy przeprowadzili gruntowną przebudowę za ponad 16 mln marek, z czego milion przekazał osobiście Hitler. Projektantem był Franz Böhmer. Kaplicę zamieniono na gabinet Hitlera: rozebrano absydę, a w jej miejscu powstał niewielki balkon widoczny od ul. Święty Marcin, wykuto też paradne wejście od tej ulicy. Hitler prawdopodobnie nigdy nie zobaczył swojej poznańskiej rezydencji.",
                 "31 stycznia 1945 roku rozpoczął się ostrzał zamku, który zniszczył wieżę. Po wojnie pojawiały się głosy za całkowitym zniszczeniem gmachu, ale ostatecznie rozebrano tylko zniszczoną wieżę. Od 1948 roku zamek był siedzibą władz miasta (do 1962 roku), od początku lat 60. Pałacem Kultury, a od połowy lat 90. mieści Centrum Kultury Zamek. W 1979 roku wpisano go do rejestru zabytków.",
             ]),
             ("Co zobaczyć", [
-                "Od 2004 roku trwa renowacja gmachu i jego otoczenia. Budynek odzyskał oryginalne, jasne barwy, odnowiono skwer przy zamku i fontannę wzorowaną na XIII-wiecznej fontannie lwów z Alhambry w Grenadzie.",
+                "Od 2004 roku prowadzono renowację gmachu i jego otoczenia. Budynek odzyskał oryginalne, jasne barwy, odnowiono skwer przy zamku i fontannę wzorowaną na XIII-wiecznej fontannie lwów z Alhambry w Grenadzie.",
                 "W zamku działają m.in. kino Pałacowe i galerie, w tym Galeria Fotografii pf. Według poznan.pl mieszczą się tu także Teatr Animacji i klub jazzowy Blue Note.",
                 "Audioprzewodnik (urządzenie albo aplikacja w telefonie z trzydniowym dostępem) ma trasy: podstawową (po polsku, angielsku i ukraińsku), dla dzieci (7–14 lat), bez barier (po polsku, windą zamiast schodów) oraz z lektorem polskiego języka migowego (tylko w aplikacji). Urządzenia wydaje Informacja CK Zamek do 18:00 (zwrot do 19:00), a zamiast urządzenia można użyć kodu dostępu w aplikacji.",
             ]),
@@ -244,7 +244,8 @@ ATTRACTIONS = [
                  ("CK Zamek: kontakt", "https://ckzamek.pl/podstrony/16-kontakt/"),
                  ("CK Zamek: Imieniny Ulicy Święty Marcin 2026", "https://ckzamek.pl/podstrony/12-przestrzen-miasta/"),
                  ("CK Zamek: cennik (aktualizacja 30.03.2026)", "https://ckzamek.bilety24.pl/wp-content/uploads/2026/04/CENNIK_CK_ZAMEK_aktualizacja_30.03.2026.pdf"),
-                 ("poznan.pl: Zamek Cesarski – ostatni zbudowany w Europie zamek monarszy", "https://www.poznan.pl/mim/s8a/czy-wiesz-ze,doc,576/wybudowany-w-1910-r-zamek-cesarski-w-poznaniu-byl-ostatnim-zbudowanym-w-europie-zamkiem-monarszym,3286.html"),
+                 ("poznan.pl: Zamek Cesarski", "https://www.poznan.pl/mim/wortals/turystyka/-,p,37,51,104.html"),
+                 ("poznan.pl: Zamek Cesarski – ostatni zbudowany w Europie zamek monarszy (kopia archiwalna)", "https://web.archive.org/web/20260916030947/https://www.poznan.pl/mim/s8a/czy-wiesz-ze,doc,576/wybudowany-w-1910-r-zamek-cesarski-w-poznaniu-byl-ostatnim-zbudowanym-w-europie-zamkiem-monarszym,3286.html"),
                  ("Cyryl: Zamek Cesarski i jego rezydenci 1905–1944", "https://cyryl.poznan.pl/kolekcja/zamek-cesarski-i-jego-rezydenci-1905-1944-pocztowki-tadeusza-bonieckiego/")],
     ),
     dict(
@@ -862,8 +863,8 @@ MORE = [
                 "Są tu ponadto dwie urny: z sercem gen. Jana Henryka Dąbrowskiego (złożoną w 1992 roku w kaplicy św. Antoniego) i z ziemią z miejsca pochówku gen. Ignacego Prądzyńskiego. W nawie południowej kościoła stoi sarkofag Karola Marcinkowskiego, lekarza i społecznika.",
             ]),
             ("Kościół i dzwonnica", [
-                "Według niepotwierdzonej tradycji na wzgórzu głosił Słowo Boże św. Wojciech. Pierwszą pewną datą w historii kościoła jest rok 1244, w którym przeniesiono tu parafię św. Gotarda. Hipoteza łączy początki świątyni z nieudaną wyprawą chrystianizacyjną do Prusów w 1222 roku. Pierwszy kościół był niewielką budowlą romańską, a obecny, gotycki, pochodzi z XV wieku (parafia podaje jego pierwszą połowę). Do połowy XVI wieku dobudowano nawy boczne, a na przełomie XVI i XVII wieku szczyty renesansowe. Od południa przylega kaplica św. Antoniego.",
-                "Świątynia jest trójnawowa, ma 26,5 m długości i 17,6 m szerokości. Nawa główna ma sklepienie sieciowe, uznawane za unikalne w Poznaniu, a nawa północna gwiaździste. Wnętrze zdobi secesyjna polichromia Antoniego Procajłowicza z lat 1911–1912. Ołtarz główny z 1953 roku, stylizowany na gotycki, ma w środku gotycką płaskorzeźbę Wniebowzięcia NMP z XVI wieku, przypisywaną uczniowi Wita Stwosza. W nawach bocznych stoją trzy ołtarze późnorenesansowe.",
+                "Według niepotwierdzonej tradycji na wzgórzu głosił Słowo Boże św. Wojciech. Najstarsza pewna wzmianka o kościele pochodzi z 1244 roku. Hipoteza łączy początki świątyni z nieudaną wyprawą chrystianizacyjną do Prusów w 1222 roku. Pierwszy kościół był niewielką budowlą romańską, a obecny, gotycki, pochodzi z XV wieku (parafia podaje jego pierwszą połowę). Do połowy XVI wieku dobudowano nawy boczne, a na przełomie XVI i XVII wieku szczyty renesansowe. Od południa przylega kaplica św. Antoniego.",
+                "Świątynia jest trójnawowa, ma 26,5 m długości i 17,6 m szerokości. Nawy główną i północną przykrywają sklepienia gwiaździste, a południową sieciowo-gwiaździste. Wnętrze zdobi secesyjna polichromia Antoniego Procajłowicza z lat 1911–1912. Ołtarz główny z 1953 roku, stylizowany na gotycki, ma w środku gotycką płaskorzeźbę Wniebowzięcia NMP z XVI wieku, przypisywaną uczniowi Wita Stwosza. W nawach bocznych stoją trzy ołtarze późnorenesansowe.",
                 "W czasie II wojny światowej był to jeden z dwóch poznańskich kościołów dostępnych dla ludności polskiej. W 1945 roku kościół zniszczono w walkach o Poznań, ale wkrótce go odbudowano.",
                 "Przy kościele stoi drewniana dzwonnica z XVII wieku, kryta gontem, z trzema dzwonami. W latach 80. XV wieku do południowo-zachodniego narożnika kościoła dostawiono też wieżę pełniącą funkcję dzwonnicy, dziś wtopioną w mury.",
                 "Na ścianach kościoła i na otaczającym go murze wiszą liczne tablice pamiątkowe zasłużonych wielkopolan.",
@@ -885,7 +886,8 @@ MORE = [
         credit="wzgorze-sw-wojciecha",
         sources=[("Parafia św. Wojciecha: strona parafii (msze, historia kościoła, dzwonnica, krypta, kontakt)", "http://www.swietywojciech.archpoznan.pl/"),
                  ("kultura.poznan.pl: Krypta Zasłużonych Wielkopolan", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/krypta-zasluzonych-wielkopolan,35331.html"),
-                 ("Poznan.pl: Kościół św. Wojciecha", "https://www.poznan.pl/mim/wortals/turystyka/-,p,37,50,92.html")],
+                 ("Poznan.pl: Kościół św. Wojciecha", "https://www.poznan.pl/mim/wortals/turystyka/-,p,37,50,92.html"),
+                 ("zabytek.pl: Kościół parafialny pw. św. Wojciecha", "https://zabytek.pl/pl/obiekty/poznan-kosciol-par-pw-sw-wojciecha")],
     ),
     dict(
         slug="muzeum-instrumentow", cat="muzea", name="Muzeum Instrumentów Muzycznych",

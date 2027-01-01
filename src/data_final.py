@@ -53,7 +53,7 @@ FINAL = [
                 "Stowarzyszenie Miłośników Fortyfikacji Kernwerk, operator trasy i użytkownik fortu, oferuje też m.in. nocne zwiedzanie z pochodniami, gry terenowe i lasertag, ognisko oraz catering w pruskich kazamatach.",
             ]),
             ("Co zobaczyć", [
-                "Suchą fosę o długości ponad 500 m, głębokości 5,5 m i szerokości 9 m. Dostępu strzegą trzy kaponiery: szyjowa i dwie czołowo-barkowe. Kaponiery przeciwskarpowe łączy z koszarami poterna pod fosą.",
+                "Suchą fosę o głębokości ok. 6 m i szerokości 9 m. Dostępu strzegą trzy kaponiery: szyjowa i dwie czołowo-barkowe. Kaponiery przeciwskarpowe łączy z koszarami poterna pod fosą.",
                 "Dziedziniec otoczony koszarami, nad którymi stoi pięć schronów-remiz artyleryjskich z działobitniami na działa kalibru 9 cm. Wjazd chroni blokhauz, a w sieni wejściowej jest odrestaurowany most zwodzony.",
                 "W kaponierze narożnej zachowały się śruby po czterech działkach rewolwerowych Gruson kalibru 3,7 cm i działający mechanizm podnoszenia pancernej zasuwy strzelnicy.",
                 "Ślady oryginalnego malowania na ścianach oraz niemieckie i polskie napisy, m.in. wpis strzelca Józefa Łysiaka z 58. pułku piechoty z 30 sierpnia 1939 roku.",
