@@ -12,7 +12,7 @@ EN_BATCH5 = {
         lead="The viewing terrace on the 18th floor of the Collegium Altum of the University of Economics shows Poznań in all four directions. After many years it was reopened to visitors on 16 June 2025.",
         sections=[
             ("About the place", [
-                "The Collegium Altum is a red tower block with a façade of red metal panels and a steel structure. It is a distinctive element of the city's skyline. Construction began in 1976.",
+                "The Collegium Altum is a red tower block with a façade of red metal panels and a steel structure. It is a distinctive element of the city's skyline. According to the university, it was built between 1979 and 1991.",
                 "The terrace is on the 18th floor, next to the lift hall. It operated until 2004, after which the floor was turned into computer laboratories and the terrace was closed to visitors for many years. The idea of reopening it came from the then president of SARP (the Association of Polish Architects), Piotr Kostka. The official opening took place on 11 June 2025, and the terrace opened to visitors on 16 June.",
             ]),
             ("On site", [

@@ -17,7 +17,7 @@ GAPS4 = [
             ("Co tu jest", [
                 "Lodowisko pod dachem namiotu, otwarte codziennie, także wieczorem. Można wypożyczyć łyżwy, kaski i jeździki (podpórki dla początkujących w kształcie pingwina, misia lub foki). Działa też punkt ostrzenia łyżew.",
                 "W sezonie co tydzień, w piątki i soboty w godzinach 19:00–23:00, odbywają się imprezy Ice Party z poznańskimi DJ-ami. Ceny osobnego biletu POSiR nie podaje, obowiązuje cennik lodowiska.",
-                "Na stronie lodowiska jest też podstrona z informacjami o nauce jazdy na łyżwach.",
+                "Informacje o nauce jazdy na łyżwach są na stronie lodowiska.",
             ]),
             ("Warto wiedzieć", [
                 "Bilet obejmuje 60 minut jazdy. Po przekroczeniu godziny pobierana jest dopłata za każdą rozpoczętą minutę (cena biletu podzielona przez 60). Przy wcześniejszym wyjściu pieniądze nie są zwracane.",

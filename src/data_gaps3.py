@@ -19,7 +19,7 @@ GAPS3 = [
         lead="Taras widokowy na 18. piętrze Collegium Altum Uniwersytetu Ekonomicznego pokazuje Poznań na cztery strony świata. Po wielu latach przerwy ponownie otwarto go dla zwiedzających 16 czerwca 2025 roku.",
         sections=[
             ("O miejscu", [
-                "Collegium Altum to czerwony wieżowiec z elewacją z czerwonych płyt metalowych i stalową konstrukcją. Jest wyraźnym elementem panoramy miasta. Budowę rozpoczęto w 1976 roku.",
+                "Collegium Altum to czerwony wieżowiec z elewacją z czerwonych płyt metalowych i stalową konstrukcją. Jest wyraźnym elementem panoramy miasta. Uczelnia podaje, że budowano go w latach 1979–1991.",
                 "Taras mieści się na 18. piętrze, obok holu windowego. Działał do 2004 roku, potem na tym piętrze urządzono laboratoria komputerowe i przez wiele lat był zamknięty dla zwiedzających. Pomysłodawcą jego ponownego uruchomienia był ówczesny prezes SARP Piotr Kostka. Uroczyste otwarcie odbyło się 11 czerwca 2025 roku, a dla zwiedzających taras otwarto 16 czerwca.",
             ]),
             ("Na miejscu", [
@@ -51,6 +51,7 @@ GAPS3 = [
             ("Taras widokowy UEP: cennik", TARAS + "cennik.html"),
             ("Taras widokowy UEP: dostępność obiektu", TARAS + "dostepnosc-dla-osob-z-niepelnosprawnosciami.html"),
             ("Taras widokowy UEP: FAQ", TARAS + "faq.html"),
+            ("Uniwersytet Ekonomiczny w Poznaniu: historia uczelni (budowa Collegium Altum)", "https://ue.poznan.pl/en/university/about-university/"),
             ("National Geographic Traveler: powrót tarasu (14.06.2025)",
              "https://www.national-geographic.pl/traveler/kierunki/po-20-latach-do-poznania-wraca-slynna-atrakcja-na-turystow-czeka-zapierajacy-dech-w-piersi-widok/"),
         ],

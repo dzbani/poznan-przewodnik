@@ -774,7 +774,7 @@ ATTRACTIONS = [
         phone=None, www=("poznan.pl", "https://www.poznan.pl/mim/info/news/trojwymiarowy-mural-na-srodce,85708.html"),
         credit="srodka",
         sources=[("poznan.pl: Trójwymiarowy mural na Śródce", "https://www.poznan.pl/mim/info/news/trojwymiarowy-mural-na-srodce,85708.html"),
-                 ("poznan.pl: Mural „Opowieść śródecka z trębaczem na dachu i kotem w tle”", "https://www.poznan.pl/mim/s8a/-,p,1025,5634,31659.html")],
+                 ("poznan.pl: Mural „Opowieść śródecka z trębaczem na dachu i kotem w tle”", "https://web.archive.org/web/20260414220339/https://www.poznan.pl/mim/s8a/-,p,1025,5634,31659.html")],
     ),
 ]
 
@@ -1080,7 +1080,7 @@ MORE = [
         desc="Z przewodnikiem: szatnia gości, tunel, ławki rezerwowych i Muzeum Lecha, ok. godziny. Bilet 35 zł, ulgowy 25 zł. Terminy zależą od wydarzeń.",
         badge="Pn–sb",
         status=None,
-        lead="Stadion Miejski przy ulicy Bułgarskiej to dom Lecha Poznań. Przebudowany obiekt otwarto 20 września 2010 roku, a w 2012 roku rozegrano tu trzy mecze fazy grupowej Euro 2012. Według Wikipedii mieści 43 269 widzów (po powiększeniu w 2012 roku).",
+        lead="Stadion Miejski przy ulicy Bułgarskiej to dom Lecha Poznań. Przebudowany obiekt otwarto 20 września 2010 roku, a w 2012 roku rozegrano tu trzy mecze fazy grupowej Euro 2012. Ma ponad 40 tysięcy miejsc (źródła podają 42 837 lub 43 269).",
         sections=[
             ("Zwiedzanie", [
                 "Stadion zwiedza się wyłącznie z przewodnikiem, samodzielne wejście nie jest możliwe. Wycieczka trwa około godziny, w grupie do 35 osób, po polsku lub angielsku. Obejmuje szatnię gości (trasa nie prowadzi do szatni gospodarzy), tunel, którym piłkarze wychodzą na boisko, ławki rezerwowych i multimedialne Muzeum Lecha Poznań.",

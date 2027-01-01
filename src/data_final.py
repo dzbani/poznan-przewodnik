@@ -289,10 +289,10 @@ FINAL = [
     dict(
         slug="okraglak", cat="wspolczesny", name="Okrąglak",
         img="okraglak", img_alt="Dom Towarowy Okrąglak przy ulicy Mielżyńskiego",
-        short="Cylindryczny dom towarowy z 1954 roku, symbol poznańskiego modernizmu.",
+        short="Cylindryczny dom towarowy otwarty w 1955 roku, symbol poznańskiego modernizmu.",
         badge="Bezpłatnie",
         status=None,
-        lead="Dom Towarowy „Okrąglak”, zaprojektowany przez prof. Marka Leykama, to symbol poznańskiego modernizmu. Otwarto go 29 stycznia 1954 roku na rogu ulic 27 Grudnia i Mielżyńskiego, w miejscu przedwojennego Banku Cukrownictwa.",
+        lead="Dom Towarowy „Okrąglak”, zaprojektowany przez prof. Marka Leykama, to symbol poznańskiego modernizmu. Wzniesiono go w latach 1948–1954 na rogu ulic 27 Grudnia i Mielżyńskiego, w miejscu przedwojennego Banku Cukrownictwa, a otwarto 29 stycznia 1955 roku.",
         sections=[
             ("Co zobaczyć", [
                 "Budynek w kształcie walca, rozpoznawalny z daleka.",
@@ -307,7 +307,9 @@ FINAL = [
         tickets=[("Oglądanie budynku", "bezpłatnie")],
         phone=None, www=("poznan.pl", P + "inne-atrakcje,poi,3391/dom-towarowy-okraglak,51457.html"),
         credit="okraglak",
-        sources=[("poznan.pl: Dom Towarowy „Okrąglak”", P + "inne-atrakcje,poi,3391/dom-towarowy-okraglak,51457.html")],
+        sources=[("poznan.pl: Dom Towarowy „Okrąglak”", P + "inne-atrakcje,poi,3391/dom-towarowy-okraglak,51457.html"),
+                 ("zabytek.pl: Powszechny Dom Towarowy „Okrąglak” (data otwarcia)", "https://zabytek.pl/en/obiekty/poznan-powszechny-dom-towarowy-okraglak-2"),
+                 ("TVN24: „Okrąglak kończy 60 lat”", "https://tvn24.pl/poznan/60-lat-okraglaka-ra509988-3291309")],
     ),
     dict(
         slug="linie-turystyczne", cat="rodzina", name="Zabytkowe tramwaje i autobusy (linie turystyczne)",
@@ -318,7 +320,7 @@ FINAL = [
         lead="W sezonie letnim na ulice Poznania wyjeżdżają historyczne tramwaje i autobusy MPK. Tramwajowa linia turystyczna 0 kursuje od 1999 roku, a autobusowa od 2005 roku.",
         sections=[
             ("Linie w sezonie 2026", [
-                "Tramwaj 0 (niedziele i wybrane święta): zabytkowe wagony między Biblioteką Uniwersytecką a przystankiem 27 Grudnia-Teatr Polski. Odjazdy o 12:30, 13:30, 14:30, 16:00 i 17:00.",
+                "Tramwaj 0 (niedziele i wybrane święta): zabytkowe wagony między Biblioteką Uniwersytecką a przystankiem 27 Grudnia-Teatr Polski. Odjazdy spod Biblioteki Uniwersyteckiej o 12:30, 13:30, 14:30, 16:00 i 17:00.",
                 "Tramwaj 20 (soboty): ta sama trasa, obsługiwana przez szybsze zabytkowe tramwaje, w tych samych godzinach.",
                 "Autobus 100 (weekendy i święta): z dworca Poznań Główny do Nowego Zoo, co 40 minut w godzinach 9:40–17:40.",
                 "Autobus 102 (soboty): z dworca Poznań Główny do Muzeum Broni Pancernej, odjazdy o 10:00 i 12:00.",

@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
 "date": "2027-01-01",
-"hash": "c233be70d9b516a4d5ea8e9222b83294"
+"hash": "5cc9dc0b4b1d2bc7477f2ddd13499273"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -249,11 +249,11 @@
 },
 "atrakcje/linie-turystyczne.html": {
 "date": "2027-01-01",
-"hash": "023aead6f04f04c41ba54ff7a3358202"
+"hash": "402b404b438fd0df819b3d540a021ec5"
 },
 "atrakcje/lodowisko-malta.html": {
 "date": "2027-01-01",
-"hash": "647ed563cad40e6458f8861b1f95c18e"
+"hash": "4bbac8a887744235062f03d52575a0f4"
 },
 "atrakcje/makiety-dawnego-poznania.html": {
 "date": "2027-01-01",
@@ -401,7 +401,7 @@
 },
 "atrakcje/okraglak.html": {
 "date": "2027-01-01",
-"hash": "1ba56d4d2f27dca358aad8b00a933917"
+"hash": "6aa9ce741bc25326d425c1f9c064cf87"
 },
 "atrakcje/ostrow-lednicki.html": {
 "date": "2027-01-01",
@@ -597,11 +597,11 @@
 },
 "atrakcje/srodka.html": {
 "date": "2027-01-01",
-"hash": "f266f0890194a20c62feff35532e20d4"
+"hash": "f30555adcbafc8d4cd8fe346914210a0"
 },
 "atrakcje/stadion.html": {
 "date": "2027-01-01",
-"hash": "b25cb59869bcd91e935b6c222050e0ea"
+"hash": "63e2671f73d4b19cc993f5bfa59c0619"
 },
 "atrakcje/stare-koryto-warty.html": {
 "date": "2027-01-01",
@@ -637,7 +637,7 @@
 },
 "atrakcje/taras-widokowy-collegium-altum.html": {
 "date": "2027-01-01",
-"hash": "59ac2093b7daa6a3d263280f58704291"
+"hash": "d5b49f95eabb06343d026d8fe2062d7e"
 },
 "atrakcje/teatr-wielki.html": {
 "date": "2027-01-01",
@@ -693,7 +693,7 @@
 },
 "en/attractions.html": {
 "date": "2027-01-01",
-"hash": "7929ea0d7a3da7bb9f44232918f38cb0"
+"hash": "830caea209bf3fe17f39d98362ae6274"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -941,11 +941,11 @@
 },
 "en/attractions/linie-turystyczne.html": {
 "date": "2027-01-01",
-"hash": "7d078460505675d2f7fd2cf84d40f7c0"
+"hash": "8f0b33fdcafc5c84c3ca48e101e9a756"
 },
 "en/attractions/lodowisko-malta.html": {
 "date": "2027-01-01",
-"hash": "7bfe8dd848cef088e80e2b09d5b4b957"
+"hash": "63c01bf894673b1f56f5884a74ebaa78"
 },
 "en/attractions/makiety-dawnego-poznania.html": {
 "date": "2027-01-01",
@@ -1093,7 +1093,7 @@
 },
 "en/attractions/okraglak.html": {
 "date": "2027-01-01",
-"hash": "25adc2ff986336d9a66705a3d0e8d18f"
+"hash": "73aa06119eebb0fe304d3ae1dffba1f9"
 },
 "en/attractions/ostrow-lednicki.html": {
 "date": "2027-01-01",
@@ -1289,11 +1289,11 @@
 },
 "en/attractions/srodka.html": {
 "date": "2027-01-01",
-"hash": "a3bb3e77c5fb9b4e7d9d575a19e705dc"
+"hash": "34b4f4b22bd1fd25fa38c849c5d000f1"
 },
 "en/attractions/stadion.html": {
 "date": "2027-01-01",
-"hash": "caa70817c2ce89cbfe1ffc21b726e476"
+"hash": "67aaa137f414c167fe1a056103e6c2af"
 },
 "en/attractions/stare-koryto-warty.html": {
 "date": "2027-01-01",
@@ -1329,7 +1329,7 @@
 },
 "en/attractions/taras-widokowy-collegium-altum.html": {
 "date": "2027-01-01",
-"hash": "345a1e1d8a83ff47dfccc58b0bf2845e"
+"hash": "088c657dea08e8874bb9fdac10fb5b6a"
 },
 "en/attractions/teatr-wielki.html": {
 "date": "2027-01-01",
@@ -1401,7 +1401,7 @@
 },
 "en/map.html": {
 "date": "2027-01-01",
-"hash": "cd74602bc63da70bf1ef4000f6038aa2"
+"hash": "3afed565b0e88361f8badaa72957b64d"
 },
 "en/museums.html": {
 "date": "2027-01-01",
@@ -1453,7 +1453,7 @@
 },
 "mapa.html": {
 "date": "2027-01-01",
-"hash": "1ac99ee84bc5c9bb9533d5f542136a0d"
+"hash": "c47f4ef96f324d8027ffa83b02e4b086"
 },
 "muzea.html": {
 "date": "2027-01-01",

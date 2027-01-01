@@ -234,10 +234,10 @@ EN_BATCH7 = {
     "okraglak": dict(
         name="Okrąglak",
         img_alt="The Okrąglak department store on ul. Mielżyńskiego",
-        short="A cylindrical department store of 1954, a symbol of Poznań modernism.",
+        short="A cylindrical department store opened in 1955, a symbol of Poznań modernism.",
         badge="Free",
         status=None,
-        lead="The Okrąglak department store, designed by Prof. Marek Leykam, is a symbol of Poznań modernism. It was opened on 29 January 1954 at the corner of ul. 27 Grudnia and ul. Mielżyńskiego, on the site of the pre-war Sugar Industry Bank.",
+        lead="The Okrąglak department store, designed by Prof. Marek Leykam, is a symbol of Poznań modernism. It was built in 1948–1954 at the corner of ul. 27 Grudnia and ul. Mielżyńskiego, on the site of the pre-war Sugar Industry Bank, and opened on 29 January 1955.",
         sections=[
             ("What to see", [
                 "A cylinder-shaped building, recognisable from afar.",
@@ -256,7 +256,7 @@ EN_BATCH7 = {
         short="A tour of the Euro 2012 stadium: the dressing room, the tunnel, the dugout and the club museum.",
         badge="Mon–Sat",
         status=None,
-        lead="The City Stadium on ul. Bułgarska is the home of Lech Poznań. The rebuilt venue opened on 20 September 2010, and in 2012 it hosted three group-stage matches of Euro 2012. According to Wikipedia it holds 43,269 spectators (after an enlargement in 2012).",
+        lead="The City Stadium on ul. Bułgarska is the home of Lech Poznań. The rebuilt venue opened on 20 September 2010, and in 2012 it hosted three group-stage matches of Euro 2012. It has more than 40,000 seats (sources give 42,837 or 43,269).",
         sections=[
             ("The tour", [
                 "The stadium can be visited only with a guide; independent entry is not possible. The tour lasts about an hour, for groups of up to 35 people, in Polish or English. It includes the visitors' dressing room (the route does not lead to the home dressing room), the tunnel through which the players walk out onto the pitch, the dugouts and the multimedia Lech Poznań Museum.",
@@ -288,7 +288,7 @@ EN_BATCH7 = {
         lead="In the summer season historic MPK trams and buses go out onto the streets of Poznań. The tram tourist line 0 has run since 1999, and the bus line since 2005.",
         sections=[
             ("Lines in the 2026 season", [
-                "Tram 0 (Sundays and selected public holidays): historic cars between the University Library and the stop 27 Grudnia-Teatr Polski. Departures at 12:30, 13:30, 14:30, 16:00 and 17:00.",
+                "Tram 0 (Sundays and selected public holidays): historic cars between the University Library and the stop 27 Grudnia-Teatr Polski. Departures from the University Library at 12:30, 13:30, 14:30, 16:00 and 17:00.",
                 "Tram 20 (Saturdays): the same route, run by faster historic trams, at the same times.",
                 "Bus 100 (weekends and public holidays): from Poznań Główny station to the New Zoo, every 40 minutes between 9:40 and 17:40.",
                 "Bus 102 (Saturdays): from Poznań Główny station to the Museum of Armoured Weapons, departures at 10:00 and 12:00.",

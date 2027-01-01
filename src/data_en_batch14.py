@@ -14,7 +14,7 @@ EN_BATCH14 = {
             ("What is here", [
                 "An ice rink under a tent roof, open every day, including in the evening. You can hire skates, helmets and skating aids for beginners (supports shaped like a penguin, a teddy bear or a seal). There is also a skate-sharpening point.",
                 "During the season, Ice Party events with Poznań DJs take place every week, on Fridays and Saturdays from 19:00 to 23:00. POSiR does not give a separate price for them, so the rink's price list applies.",
-                "The rink's website also has a subpage with information about learning to skate.",
+                "Information about skating lessons is on the rink's website.",
             ]),
             ("Good to know", [
                 "A ticket covers 60 minutes of skating. If you stay longer, you pay a surcharge for each started minute (the ticket price divided by 60). If you leave earlier, the money is not refunded.",
