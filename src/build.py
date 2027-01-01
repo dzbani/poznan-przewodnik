@@ -1831,6 +1831,8 @@ def main():
         final = clean_links(html)
         # Znaczniki wersji w og:image i JSON-LD nie liczą się do daty zmiany strony (podmiana zdjęcia i tak zmienia adresy w treści).
         bez_wersji = re.sub(r'(img/og/[\w-]+\.jpg|"image": ?"[^"?]+\.jpg)\?v=[0-9a-f]{8}', lambda m: m.group(1), final)
+        # Rok w stopce to też nie zmiana treści: do skrótu zawsze 2026, bo tak policzone są zapisane skróty.
+        bez_wersji = re.sub(r'(class="footer-copy">© )\d{4}', r'\g<1>2026', bez_wersji)
         digest = hashlib.md5(bez_wersji.encode("utf-8")).hexdigest()
         prev = lastmod.get(path)
         if prev is None:
