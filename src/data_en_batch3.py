@@ -142,7 +142,6 @@ EN_BATCH3 = {
                 "The ticket office is open Tue–Sun 8:30–15:30, and on Saturdays and Sundays in July and August 9:30–16:30. The office closes for a break at 12:30–12:45.",
                 "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday and Easter Monday, Corpus Christi, 1 November and 24, 25, 26 and 31 December. On 6 January, 1 and 3 May, 15 August and 11 November Sunday hours apply.",
                 "Children under 7 enter free, and residents of the Mosina municipality with the Mosina Resident Card enter the garden and park free. An audio guide is included in the price of the palace ticket.",
-                "In 2026 the museum announces “quiet hours” from 10:00 to 12:00 on Sunday 6 December.",
             ]),
         ],
         hours=[("Museum, Tue–Sun", "9:00–16:00"), ("Monday", "closed"), ("Park, May–August", "9:00–20:00"),

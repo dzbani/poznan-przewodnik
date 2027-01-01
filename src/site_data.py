@@ -1699,3 +1699,10 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["cat"] in ("przyroda", "rodzina", "wspolczesny"):
         _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 6 (wycieczki), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "skansen-miniatur-pobiedziska":
+        _a["hours"] = list(_a["hours"]) + [("6.01.2027", "nieczynne")]
+    if _a["cat"] == "wycieczki":
+        _a["checked"] = "01.01.2027"
