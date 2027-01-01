@@ -1694,3 +1694,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["cat"] == "pomniki":
         _a["checked"] = "01.01.2027"
+
+# Audyt kart ze stronami oficjalnymi na 2027 rok, partia 5 (przyroda, rodzina, współczesny), 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["cat"] in ("przyroda", "rodzina", "wspolczesny"):
+        _a["checked"] = "01.01.2027"
