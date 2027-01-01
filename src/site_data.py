@@ -1663,3 +1663,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] == "park-solacki":
         _a["checked"] = "31.12.2026"
+
+# GASPAR: nowe ceny biletów (zrzut od usera, zgodne z profilem na Turturi), usunięte dni zamknięcia z 2026, 1.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "gaspar":
+        _a["checked"] = "01.01.2027"
