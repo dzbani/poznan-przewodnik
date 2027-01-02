@@ -12,7 +12,7 @@ from html import escape
 from urllib.parse import quote_plus
 
 from site_data import ATTRACTIONS, CATEGORIES, CHECKED
-from data_guide import (TOP10, KIDS, INDOOR_EXTRA, PLANS, HISTORY, LEGENDS, DIALECT, CUISINE,
+from data_guide import (TOP10, KIDS, INDOOR_EXTRA, PLANS, HISTORY, HISTORY_SOURCES, LEGENDS, LEGEND_SOURCES, DIALECT, CUISINE, CUISINE_SOURCES,
                         CLIMATE, TOILETS)
 from data_events import CALENDAR, CAL_CHECKED
 from data_theatres import THEATRES, THEATRE_SOURCES, THEATRES_CHECKED
@@ -826,7 +826,7 @@ def build_info():
 
 <section id="smaki">
   <h2>Lokalne smaki</h2>
-  <p>Symbolem Poznania jest rogal świętomarciński: półfrancuskie ciasto z nadzieniem z białego maku. Od 2008 roku ma unijne Chronione Oznaczenie Geograficzne. Nazwy „rogal świętomarciński” mogą używać tylko cukiernie i piekarnie z Poznania i większości województwa wielkopolskiego (poza powiatami złotowskim, międzychodzkim, kępińskim, ostrzeszowskim i tureckim), które spełniają wymagania specyfikacji i zgłosiły się do Grupy Producentów Rogala Świętomarcińskiego. Najwięcej zjada się ich 11 listopada.</p>
+  <p>Symbolem Poznania jest rogal świętomarciński: półfrancuskie ciasto z nadzieniem z białego maku. Od 2008 roku ma unijne Chronione Oznaczenie Geograficzne. Nazwy „rogal świętomarciński” mogą używać tylko certyfikowane cukiernie i piekarnie z Poznania i większości województwa wielkopolskiego (poza powiatami złotowskim, międzychodzkim, kępińskim, ostrzeszowskim i tureckim), których rogale są zgodne ze specyfikacją. Najwięcej zjada się ich 11 listopada.</p>
   <p>Restauracja Muga ma gwiazdkę Michelin czwarty rok z rzędu. W Przewodniku Michelin 2026 znalazło się 25 lokali z Poznania i okolic.</p>
 </section>
 
@@ -1131,6 +1131,15 @@ def build_calendar():
     return page("Kalendarz wydarzeń – Odkrywaj Poznań", body, desc="Coroczne wydarzenia w Poznaniu: Malta Festival, Ethno Port, Noc Muzeów, Imieniny Ulicy Święty Marcin, jarmarki świąteczne, maraton i inne. Terminy i miejsca.", active="kalendarz", head=events_jsonld("pl"))
 
 
+def source_links(rows, en=False):
+    """Linki pod sekcjami „O Poznaniu” (PL i EN): wiersze (etykieta PL, etykieta EN, adres, język strony)."""
+    out = []
+    for label_pl, label_en, url, lang in rows:
+        hreflang = f' hreflang="{lang}"' if en or lang != "pl" else ""
+        out.append(f'<a href="{escape(url)}" target="_blank" rel="noopener"{hreflang}>{escape(label_en if en else label_pl)}</a>')
+    return ", ".join(out)
+
+
 def build_about():
     def tl_more(h):
         # Opcjonalny trzeci element: slug atrakcji, o której można przeczytać więcej.
@@ -1157,13 +1166,13 @@ def build_about():
 <section id="historia">
   <h2>Historia w pigułce</h2>
   <ol class="timeline">{timeline}</ol>
-  <p class="muted">Źródła: <a href="https://www.poznan.pl/mim/turystyka/rys-historyczny-poznania,p,25064,25065.html?wo_id=2024" target="_blank" rel="noopener">poznan.pl: rys historyczny</a>, hasła Wikipedii o poszczególnych wydarzeniach oraz podstrony atrakcji w tym przewodniku.</p>
+  <p class="muted">Źródła: {source_links(HISTORY_SOURCES)} oraz podstrony atrakcji w tym przewodniku.</p>
 </section>
 
 <section id="legendy">
   <h2>Legendy</h2>
   <div class="legends">{legends}</div>
-  <p class="muted">Źródło: <a href="https://www.poznan.pl/mim/wortals/turystyka/podania-i-legendy,p,27888,27889.html" target="_blank" rel="noopener">poznan.pl: podania i legendy</a> (streszczenia) i <a href="https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski" target="_blank" rel="noopener">Wikipedia: rogal świętomarciński</a>.</p>
+  <p class="muted">Źródła: {source_links(LEGEND_SOURCES)}.</p>
 </section>
 
 <section id="gwara">
@@ -1176,9 +1185,9 @@ def build_about():
 <section id="kuchnia">
   <h2>Co zjeść w Poznaniu</h2>
   <ul class="dishes">{dishes}</ul>
-  <p>Nazwy „rogal świętomarciński” mogą używać tylko cukiernie i piekarnie z Poznania i większości województwa wielkopolskiego (poza powiatami złotowskim, międzychodzkim, kępińskim, ostrzeszowskim i tureckim), które spełniają wymagania specyfikacji i zgłosiły się do Grupy Producentów Rogala Świętomarcińskiego. Historię rogala poznasz w <a href="atrakcje/rogalowe-muzeum.html">Rogalowym Muzeum</a>, a ziemniaków w <a href="atrakcje/muzeum-pyry.html">Muzeum Pyry</a>.</p>
+  <p>Nazwy „rogal świętomarciński” mogą używać tylko certyfikowane cukiernie i piekarnie z Poznania i większości województwa wielkopolskiego (poza powiatami złotowskim, międzychodzkim, kępińskim, ostrzeszowskim i tureckim), których rogale są zgodne ze specyfikacją. Historię rogala poznasz w <a href="atrakcje/rogalowe-muzeum.html">Rogalowym Muzeum</a>, a ziemniaków w <a href="atrakcje/muzeum-pyry.html">Muzeum Pyry</a>.</p>
   <p>Restauracja Muga ma gwiazdkę Michelin czwarty rok z rzędu. W Przewodniku Michelin 2026 znalazło się 25 lokali z Poznania i okolic.</p>
-  <p class="muted">Źródła: <a href="https://pl.wikipedia.org/wiki/Kuchnia_wielkopolska" target="_blank" rel="noopener">Wikipedia: kuchnia wielkopolska</a>, <a href="https://www.poznan.pl/mim/info/news/25-restauracji-z-poznania-i-okolic-z-wyroznieniami-michelin-2026,281300.html" target="_blank" rel="noopener">poznan.pl: wyróżnienia Michelin 2026</a>.</p>
+  <p class="muted">Źródła: {source_links(CUISINE_SOURCES)}.</p>
 </section>
 
 <section id="klimat">
@@ -1309,7 +1318,7 @@ def build_method():
   <h2>Skąd bierzemy dane</h2>
   <ul>
     <li><strong>Godziny, ceny, adresy i telefony</strong> bierzemy ze strony samego obiektu albo z oficjalnych portali: miejskiego poznan.pl, turystycznego visitpoznan.pl i serwisów organizatorów, na przykład muzeów. Wyszukiwarki i agregatory często pokazują stare dane. Przykład: Rogalowe Muzeum Poznania miało w wynikach wyszukiwania ceny sprzed podwyżki, a według strony muzeum od 2 stycznia 2026 roku bilet kosztuje 41 i 47 zł.</li>
-    <li><strong>Opisy historyczne</strong> opieramy na oficjalnych portalach i na Wikipedii. Z Wikipedii nie bierzemy godzin ani cen.</li>
+    <li><strong>Opisy historyczne</strong> opieramy przede wszystkim na stronach instytucji i oficjalnych portalach, nie na Wikipedii.</li>
     <li><strong>Każda z {len(ATTRACTIONS)} atrakcji</strong> ma pod opisem listę źródeł z linkami, więc możesz sprawdzić, skąd pochodzi dana informacja.</li>
     <li><strong>Klimat Poznania</strong> policzyliśmy z surowych danych IMGW z lat 1991–2020 (stacja Poznań-Ławica), a nie przepisaliśmy z innych stron.</li>
     <li><strong>Kalendarz wydarzeń</strong> zawiera tylko to, co potwierdza strona organizatora albo oficjalny portal. Daty kolejnej edycji wpisujemy dopiero wtedy, gdy organizator je ogłosi, nie na podstawie szacunków.</li>
@@ -1320,8 +1329,7 @@ def build_method():
   <h2>Gdy źródła się nie zgadzają</h2>
   <p>Nie wybieramy „na oko”. W takiej sytuacji robimy jedną z dwóch rzeczy: podajemy tylko to, co potwierdzają wszystkie źródła, i opisujemy rozbieżność z nazwami źródeł, albo pomijamy daną informację i odsyłamy do obiektu.</p>
   <ul>
-    <li><a href="atrakcje/fort-iii.html">Fort III</a>: dwa oficjalne portale różnie podają dni i godziny wejść. Napisaliśmy, co jest pewne, a rozbieżność opisaliśmy wprost.</li>
-    <li><a href="atrakcje/niewidzialna-ulica.html">Niewidzialna Ulica</a>: źródła podają różne ceny, więc odsyłamy do strony obiektu zamiast wpisywać jedną z nich.</li>
+    <li><a href="atrakcje/fort-va.html">Fort Va</a>: źródła różnie podają sezon zwiedzania: cały rok albo od maja do września. Piszemy, co podaje które, i prosimy potwierdzić termin przed wizytą.</li>
   </ul>
 </section>
 

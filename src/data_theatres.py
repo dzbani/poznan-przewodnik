@@ -4,7 +4,7 @@ Lista scen z POI poznan.pl „Teatry” i „Sale koncertowe”, adresy i kasy s
 Celowo BEZ repertuaru i cen spektakli (zmieniają się co miesiąc) — tylko linki do repertuaru.
 Pominięte małe sceny niezależne z listy poznan.pl (grają rzadko i po polsku)."""
 
-THEATRES_CHECKED = "05.12.2026"
+THEATRES_CHECKED = "02.01.2027"
 
 # lang: True = można iść bez znajomości polskiego (opera, balet, koncerty, taniec)
 THEATRES = [
@@ -37,7 +37,7 @@ THEATRES = [
         id="teatr-nowy", name="Teatr Nowy im. Izabelli Cywińskiej",
         kind="Teatr dramatyczny", lang=False, img="teatr-nowy", attraction=None,
         desc=["Legendą teatr stał się za dyrekcji Izabelli Cywińskiej, od 1973 roku. Wiele przedstawień z lat 1973–1989 to ważne wydarzenia w historii polskiego teatru.",
-              "W 1992 roku na scenie Teatru Nowego, podczas próby „Króla Leara”, zmarł Tadeusz Łomnicki.",
+              "W 1992 roku, podczas próby „Króla Leara” w Teatrze Nowym, zmarł Tadeusz Łomnicki.",
               "Kasa biletowa jest przy Scenie im. Tadeusza Łomnickiego (wejście od ul. Dąbrowskiego 5). Czynna jest od poniedziałku do soboty w godzinach 13:00–19:00 (lub do rozpoczęcia ostatniego spektaklu), a w niedziele, jeśli są spektakle, w godzinach 16:00–19:00."],
         address="ul. Dąbrowskiego 5, 60-838 Poznań",
         links=[("Repertuar", "https://teatrnowy.pl/repertuar/"), ("Ceny i zakup biletów", "https://teatrnowy.pl/ceny-zasady-kupna-biletow/")],
@@ -45,7 +45,7 @@ THEATRES = [
     dict(
         id="teatr-muzyczny", name="Teatr Muzyczny",
         kind="Musicale i komedie muzyczne", lang=False, img="teatr-muzyczny", attraction=None,
-        desc=["Teatr zaczął działać w 1956 roku jako Państwowa Operetka Poznańska. Dziś gra głównie musicale.",
+        desc=["Teatr zaczął działać w 1956 roku jako Państwowa Operetka Poznańska. Dziś gra musicale, operetki i koncerty.",
               "Przy ulicy Święty Marcin powstaje nowa siedziba teatru. Przed wizytą sprawdź na stronie teatru, gdzie odbywa się spektakl."],
         address="ul. Niezłomnych 1e, 61-894 Poznań",
         links=[("Repertuar i bilety", "https://teatr-muzyczny.pl/")],
@@ -53,7 +53,7 @@ THEATRES = [
     dict(
         id="ptt", name="Polski Teatr Tańca",
         kind="Taniec współczesny", lang=True, img=None, attraction=None,
-        desc=["Zespół założony w 1973 roku, którego pierwszym dyrektorem był choreograf Conrad Drzewiecki. Już w pierwszych latach zaliczano go do najlepszych zespołów w Europie i zapraszano na międzynarodowe festiwale. Współpracowali z nim choreografowie z całego świata, m.in. Mats Ek i Ohad Naharin."],
+        desc=["Zespół założony w 1973 roku, którego pierwszym dyrektorem był choreograf Conrad Drzewiecki. Pod jego kierownictwem zaliczano go do najlepszych zespołów w Europie i zapraszano na międzynarodowe festiwale. Później zespół pracował z choreografami z całego świata, m.in. Matsem Ekiem i Ohadem Naharinem."],
         address="ul. Taczaka 8, 61-818 Poznań",
         links=[("Repertuar i bilety", "https://ptt-poznan.pl/bilety/informacje")],
     ),
@@ -78,15 +78,26 @@ THEATRES = [
 THEATRE_SOURCES = [
     ("poznan.pl: Teatry (lista i opisy)", "https://www.poznan.pl/mim/main/teatry,poi,179/"),
     ("poznan.pl: Aula Uniwersytetu im. Adama Mickiewicza", "https://www.poznan.pl/mim/main/sale-koncertowe,poi,189,15/aula-uniwersytetu-im-adama-mickiewicza,16344.html"),
+    ("UAM: Collegium Minus (PDF)", "https://amu.edu.pl/__data/assets/pdf_file/0020/50537/Collegium-Minus.pdf"),
     ("Teatr Wielki: zaplanuj wizytę (kasy)", "https://opera.poznan.pl/pl/zaplanuj-wizyte"),
+    ("Filharmonia Poznańska: historia i patron", "https://filharmoniapoznanska.pl/o-filharmonii/historia-i-patron/"),
     ("Filharmonia Poznańska: kasa biletowa", "https://filharmoniapoznanska.pl/bilety-i-karnety/kasa-biletowa/"),
+    ("Poznańskie Słowiki: kim jesteśmy", "https://www.slowiki.poznan.pl/www/kimjestesmy.php"),
+    ("poznan.pl: Teatr Polski", "https://www.poznan.pl/mim/main/teatry,poi,179/teatr-polski,17932.html"),
+    ("Teatr Polski: historia", "https://teatr-polski.pl/historia/"),
     ("Teatr Polski: kontakt i kasa", "https://teatr-polski.pl/kontakt/"),
+    ("Teatr Nowy: historia", "https://teatrnowy.pl/historia-teatru-nowego/"),
     ("Teatr Nowy: ceny i zasady kupna biletów (kasa)", "https://teatrnowy.pl/ceny-zasady-kupna-biletow/"),
-    ("Teatr Animacji: kontakt", "https://teatranimacji.pl/pl/kontakt"),
-    ("Teatr Ósmego Dnia: kontakt", "https://teatrosmegodnia.pl/kontakt/"),
+    ("dzieje.pl: 25 lat temu zmarł Tadeusz Łomnicki", "https://dzieje.pl/aktualnosci/25-lat-temu-zmarl-tadeusz-lomnicki"),
+    ("poznan.pl: Teatr Muzyczny", "https://www.poznan.pl/mim/main/teatry,poi,179/-,16031.html"),
     ("poznan.pl: Jak będzie wyglądał nowy Teatr Muzyczny", "https://www.poznan.pl/mim/info/news/jak-bedzie-wygladal-nowy-teatr-muzyczny,272160.html"),
-    ("Wikipedia: Collegium Minus w Poznaniu", "https://pl.wikipedia.org/wiki/Collegium_Minus_w_Poznaniu"),
-    ("Wikipedia: Filharmonia Poznańska", "https://pl.wikipedia.org/wiki/Filharmonia_Pozna%C5%84ska_im._Tadeusza_Szeligowskiego"),
+    ("Teatr Muzyczny: strona teatru", "https://teatr-muzyczny.pl/"),
+    ("poznan.pl: Polski Teatr Tańca", "https://www.poznan.pl/mim/main/teatry,poi,179/polski-teatr-tanca,16032.html"),
+    ("Teatr Animacji: historia", "https://teatranimacji.pl/pl/teatr/historia--65"),
+    ("Teatr Animacji: kontakt", "https://teatranimacji.pl/pl/kontakt"),
+    ("poznan.pl: Teatr Ósmego Dnia", "https://www.poznan.pl/mim/main/teatry,poi,179/-,16036.html"),
+    ("Teatr Ósmego Dnia: o teatrze", "https://teatrosmegodnia.pl/teatr/"),
+    ("Teatr Ósmego Dnia: kontakt", "https://teatrosmegodnia.pl/kontakt/"),
 ]
 
 THEATRE_ATTR = [

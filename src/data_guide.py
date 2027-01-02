@@ -120,17 +120,15 @@ PLANS = [
 ]
 
 # ─── O Poznaniu ───
-# Źródło: poznan.pl, „Rys historyczny”; daty z podstron atrakcji w tym przewodniku.
-# Uzupełnienia 01.10.2026 sprawdzone w pl.wikipedia (Wielkie Księstwo Poznańskie, Cytadela, UAM, MTP,
-# PeWuKa, Marian Rejewski, Kraj Warty, powstania 1848 i 1918, pielgrzymki Jana Pawła II 1983 i 1997)
-# i w rysie historycznym poznan.pl (1939, 1945). Trzeci element (opcjonalny) = slug podstrony atrakcji.
+# Źródła: poznan.pl, podstrony atrakcji w tym przewodniku i strony urzędowe z HISTORY_SOURCES
+# (sprawdzone 02.01.2027). Wikipedii nie używamy. Trzeci element (opcjonalny) = slug podstrony atrakcji.
 HISTORY = [
     ("IX wiek", "Na Ostrowie Tumskim, między Wartą a Cybiną, powstaje gród."),
     ("X wiek", "Gród jest jedną z głównych siedzib księcia Mieszka I."),
     ("968", "W Poznaniu powstaje pierwsze biskupstwo na ziemiach polskich."),
     ("XI wiek", "W podziemiach katedry zachowały się relikty grobowców, najprawdopodobniej Mieszka I i Bolesława Chrobrego. W 1038 roku gród niszczy najazd czeskiego księcia Brzetysława I.", "ostrow-tumski"),
     ("1253", "Przemysł I nadaje Poznaniowi prawa miejskie. Na lewym brzegu Warty wytyczono Stary Rynek."),
-    ("XVI wiek", "Złoty wiek miasta. W 1519 roku biskup Jan Lubrański zakłada Akademię Lubrańskiego, w latach 1550–1560 Giovanni Battista di Quadro nadaje ratuszowi renesansowy wygląd, a w latach 70. jezuici otwierają kolegium, szkołę średnią z kursami akademickimi."),
+    ("XVI wiek", "Złoty wiek miasta. W 1519 roku biskup Jan Lubrański zakłada Akademię Lubrańskiego. W połowie XVI wieku, po pożarze miasta, włoski architekt Giovanni Battista di Quadro przebudowuje ratusz i nadaje mu renesansowy charakter. W 1573 roku jezuici otwierają kolegium, którego pierwszym rektorem zostaje ks. Jakub Wujek."),
     ("1793", "W II rozbiorze Polski Poznań zostaje przyłączony do Prus."),
     ("1806", "W listopadzie do Poznania przybywa Napoleon. Przez prawie trzy tygodnie mieszka w dawnym Kolegium Jezuickim.", "kolegium-jezuickie"),
     ("1815", "Po kongresie wiedeńskim Poznań zostaje siedzibą władz Wielkiego Księstwa Poznańskiego, części Prus. Namiestnikiem jest książę Antoni Radziwiłł."),
@@ -147,7 +145,38 @@ HISTORY = [
     ("2012", "Na przebudowanym Stadionie Miejskim odbywają się trzy mecze fazy grupowej Euro 2012.", "stadion"),
 ]
 
-# Źródło: poznan.pl, „Podania i legendy” (streszczenia własne); rogale: pl.wikipedia „Rogal świętomarciński”.
+# Źródła pod historią: (etykieta PL, etykieta EN, adres, język strony).
+HISTORY_SOURCES = [
+    ("poznan.pl: rys historyczny", "poznan.pl: historical outline",
+     "https://www.poznan.pl/mim/turystyka/rys-historyczny-poznania,p,25064,25065.html?wo_id=2024", "pl"),
+    ("poznan.pl: trasa „Najstarszy Poznań”", "poznan.pl: Oldest Poznań trail",
+     "https://www.poznan.pl/mim/turystyka/-,p,661,22074,22075.html", "pl"),
+    ("poznan.pl: Ratusz", "poznan.pl: Town Hall",
+     "https://www.poznan.pl/mim/wortals/turystyka/zabytki,poi,2572/ratusz,41233.html", "pl"),
+    ("poznan.pl: dawne kolegium jezuickie", "poznan.pl: former Jesuit College",
+     "https://www.poznan.pl/mim/main/zabytki,poi,2572/-,41221.html", "pl"),
+    ("Region Wielkopolska: Napoleon w Wielkopolsce", "Region Wielkopolska: Napoleon in Greater Poland",
+     "https://regionwielkopolska.pl/artykuly-dzieje-wielkopolski/napoleon-w-wielkopolsce/", "pl"),
+    ("zpe.gov.pl: zabór pruski 1815–1846", "zpe.gov.pl: the Prussian partition 1815–1846",
+     "https://zpe.gov.pl/a/wprowadzenie/DEVaAEgdt", "pl"),
+    ("zpe.gov.pl: Wiosna Ludów", "zpe.gov.pl: the Spring of Nations",
+     "https://zpe.gov.pl/a/DE7CHTELS", "pl"),
+    ("UAM: Collegium Minus (PDF)", "Adam Mickiewicz University: Collegium Minus (PDF)",
+     "https://amu.edu.pl/__data/assets/pdf_file/0020/50537/Collegium-Minus.pdf", "pl"),
+    ("kultura.poznan.pl: PeWuKa", "kultura.poznan.pl: the General National Exhibition",
+     "https://kultura.poznan.pl/mim/kultura/news/historia,c,8/swiadectwo-pracy-i-dojrzalosci-85-lat-pewuki,70795.html", "pl"),
+    ("IPN: złamanie szyfru Enigmy (PDF)", "IPN: breaking the Enigma cipher (PDF)",
+     "https://ipn.gov.pl/pl/dla-mediow/komunikaty/175923,90-lat-temu-Polacy-zlamali-szyfr-Enigmy.pdf", "pl"),
+    ("IPN: Poznański Czerwiec 1956", "IPN: Poznań June 1956",
+     "https://poznan.ipn.gov.pl/pl7/aktualnosci/145898,Infografiki-Poznanski-Czerwiec-1956-r.html", "pl"),
+    ("vatican.va: homilia Jana Pawła II z 1983 roku (po angielsku)", "vatican.va: John Paul II’s homily of 1983",
+     "https://www.vatican.va/content/john-paul-ii/en/homilies/1983/documents/hf_jp-ii_hom_19830620_beatificazione-ledochowska.html", "en"),
+    ("vatican.va: homilia Jana Pawła II z 1997 roku", "vatican.va: John Paul II’s homily of 1997",
+     "https://www.vatican.va/content/john-paul-ii/pl/homilies/1997/documents/hf_jp-ii_hom_19970603_giovani-poznan.html", "pl"),
+]
+
+# Źródła: poznan.pl, „Podania i legendy” (streszczenia własne); rogale: poznan.pl i unijna specyfikacja
+# Chronionego Oznaczenia Geograficznego (rozporządzenie wykonawcze Komisji (UE) nr 597/2013).
 LEGENDS = [
     ("O powstaniu Poznania",
      "Po długiej rozłące trzej bracia, Lech, Czech i Rus, spotkali się tam, gdzie Cybina wpada do Warty. Rozpoznali się od razu i zawołali: „Poznaję!”. Na pamiątkę spotkania zbudowali w tym miejscu gród i nazwali go Poznaniem."),
@@ -160,9 +189,18 @@ LEGENDS = [
     ("O mieczu św. Piotra",
      "Rzymski miecz z Muzeum Archidiecezjalnego ma być tym, którym św. Piotr odciął ucho słudze arcykapłana w Ogrodzie Oliwnym. Według Jana Długosza papież podarował go pierwszemu biskupowi poznańskiemu Jordanowi."),
     ("O rogalach świętomarcińskich",
-     "Według popularnej legendy w listopadzie 1891 roku proboszcz parafii św. Marcina, ks. Jan Lewicki, zaapelował do wiernych, by wzorem patrona pomogli biednym. Cukiernik Józef Melzer namówił swojego szefa, by upiec rogale. Zamożni poznaniacy je kupowali, a biedni dostawali za darmo. Kształt rogala ma przypominać podkowę zgubioną przez konia świętego. W rzeczywistości rogale na 11 listopada pieczono w Poznaniu wcześniej: najstarsza znana reklama pochodzi z 1860 roku."),
+     "Według popularnej legendy w listopadzie 1891 roku proboszcz parafii św. Marcina, ks. Jan Lewicki, zaapelował do wiernych, by wzorem patrona pomogli biednym. Cukiernik Józef Melzer namówił swojego szefa, by upiec rogale. Zamożni poznaniacy je kupowali, a biedni dostawali za darmo. Kształt rogala ma przypominać podkowę zgubioną przez konia świętego. W rzeczywistości rogale na 11 listopada pieczono w Poznaniu wcześniej: najstarsze znane ogłoszenie o nich pochodzi z 1852 roku."),
     ("O księżnej Ludgardzie",
      "Ludgarda, pierwsza żona Przemysła II, nie dała mu następcy. Według legendy w 1283 roku zginęła z tego powodu w łaźni u stóp poznańskiego zamku. Źródła historyczne podają jednak, że zmarła w Gnieźnie i tam ją pochowano."),
+]
+
+LEGEND_SOURCES = [
+    ("poznan.pl: podania i legendy (streszczenia)", "poznan.pl: tales and legends (summaries)",
+     "https://www.poznan.pl/mim/wortals/turystyka/podania-i-legendy,p,27888,27889.html", "pl"),
+    ("poznan.pl: Wół, Marcin i Poznań", "poznan.pl: Wół, Marcin and Poznań",
+     "https://www.poznan.pl/mim/wortals/kuchnia_wielkopolska/news,9780/wol-marcin-i-poznan-czyli-skad-wzial-sie-rogal-swietomarcinski,190986.html", "pl"),
+    ("specyfikacja rogala świętomarcińskiego (EUR-Lex)", "EU specification of the St Martin’s croissant (EUR-Lex)",
+     "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32013R0597", "pl"),
 ]
 
 # Źródło: poznan.pl, słownik gwary poznańskiej (hasła sprawdzone pojedynczo).
@@ -178,16 +216,32 @@ DIALECT = [
     ("glanc", "połysk (stąd „szneka z glancem”)"),
 ]
 
-# Źródło: Wikipedia, „Kuchnia wielkopolska”; rogal: Kapituła Rogala Świętomarcińskiego.
+# Źródła: CUISINE_SOURCES (visitpoznan.pl, wielkopolska.travel, gov.pl, IJHARS, specyfikacja ChOG).
 CUISINE = [
     ("Rogal świętomarciński", "Półfrancuskie ciasto z nadzieniem z białego maku. Od 2008 roku ma unijne Chronione Oznaczenie Geograficzne. Najwięcej je się ich 11 listopada."),
     ("Pyry z gzikiem", "Ziemniaki z twarożkiem ze śmietaną, szczypiorkiem albo cebulą."),
-    ("Szare kluski", "Kluski z surowych ziemniaków, podawane z kapustą, bigosem albo okrasą z cebulki."),
-    ("Czernina", "Zupa z krwi kaczej (dawniej gęsiej)."),
+    ("Szare kluski", "Kluski z surowych ziemniaków, okraszone boczkiem z cebulką i podawane z kiszoną kapustą."),
+    ("Czernina", "Zupa z krwi kaczej."),
     ("Plyndze", "Placki ziemniaczane (w gwarze plyndz, plendz albo plindz)."),
     ("Pieczona kaczka z jabłkami", "Podawana z modrą kapustą i pyzami."),
     ("Szneka z glancem", "Drożdżówka w kształcie ślimaka, polana lukrem."),
-    ("Ślepe ryby", "Gęsta zupa ziemniaczana. Ryb w niej nie ma, stąd nazwa."),
+    ("Ślepe ryby", "Zupa ziemniaczana z warzywami. Wbrew nazwie ryb w niej nie ma."),
+]
+
+CUISINE_SOURCES = [
+    ("visitpoznan.pl: dania kuchni regionalnej", "visitpoznan.pl: regional dishes",
+     "https://visitpoznan.pl/dania-kuchni-regionalnej", "pl"),
+    ("wielkopolska.travel: kuchnia regionalna (po angielsku)", "wielkopolska.travel: regional cuisine",
+     "https://wielkopolska.travel/en/regional-cuisine/", "en"),
+    ("gov.pl: szare kluski", "gov.pl: grey dumplings", "https://www.gov.pl/web/rolnictwo/szare-kluski", "pl"),
+    ("IJHARS: rogal świętomarciński", "IJHARS: St Martin’s croissant",
+     "https://www.gov.pl/web/ijhars/rogal-swietomarcinski-chog--najslodszy-symbol-poznania", "pl"),
+    ("specyfikacja rogala (EUR-Lex)", "EU specification of the croissant (EUR-Lex)",
+     "https://eur-lex.europa.eu/legal-content/PL/TXT/HTML/?uri=CELEX:32013R0597", "pl"),
+    ("poznan.pl: rogale z certyfikatami", "poznan.pl: certified croissants",
+     "https://www.poznan.pl/mim/info/news/rogale-swietomarcinskie-z-certyfikatami,265471.html", "pl"),
+    ("poznan.pl: wyróżnienia Michelin 2026", "poznan.pl: Michelin 2026 distinctions",
+     "https://www.poznan.pl/mim/info/news/25-restauracji-z-poznania-i-okolic-z-wyroznieniami-michelin-2026,281300.html", "pl"),
 ]
 
 # Źródło: IMGW-PIB, dane publiczne, miesięczne dane synoptyczne stacji Poznań-Ławica (352160330).

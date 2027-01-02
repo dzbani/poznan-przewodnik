@@ -8,7 +8,7 @@ import re
 from html import escape
 
 import seo
-from build import (plan_hours, LINKS_CHECKED, CHECKED as SITE_CHECKED, ATTRACTIONS, BY_SLUG, COORDS, PLANS, CALENDAR, tags, CAL_CHECKED, THEATRES, THEATRES_CHECKED, VIEWPOINTS, HISTORY, CLIMATE, distance_km, CONTACT_EMAIL, COPYRIGHT_YEAR, CREDITS, FONTS, GA_ID, SITE_URL,
+from build import (plan_hours, LINKS_CHECKED, CHECKED as SITE_CHECKED, ATTRACTIONS, BY_SLUG, COORDS, PLANS, CALENDAR, tags, CAL_CHECKED, THEATRES, THEATRES_CHECKED, VIEWPOINTS, HISTORY, HISTORY_SOURCES, LEGEND_SOURCES, CUISINE_SOURCES, source_links, CLIMATE, distance_km, CONTACT_EMAIL, COPYRIGHT_YEAR, CREDITS, FONTS, GA_ID, SITE_URL,
                    asset_v, icon, img_v, maps_url, media_html, quick_facts, route_url)
 from data_en import CATEGORIES_EN, EN
 from plans_en import PLANS_EN
@@ -742,13 +742,13 @@ def build_about_en():
 <section id="history">
   <h2>{L['h_history']}</h2>
   <ol class="timeline">{timeline}</ol>
-  <p class="muted">Sources (in Polish): {ext("https://www.poznan.pl/mim/turystyka/rys-historyczny-poznania,p,25064,25065.html?wo_id=2024", "poznan.pl: historical outline")}, Wikipedia articles on individual events, and the attraction pages in this guide.</p>
+  <p class="muted">Sources (mostly in Polish): {source_links(HISTORY_SOURCES, en=True)}, and the attraction pages in this guide.</p>
 </section>
 
 <section id="legends">
   <h2>{L['h_legends']}</h2>
   <div class="legends">{legends}</div>
-  <p class="muted">Sources (in Polish): {ext("https://www.poznan.pl/mim/wortals/turystyka/podania-i-legendy,p,27888,27889.html", "poznan.pl: tales and legends")} (summaries) and {ext("https://pl.wikipedia.org/wiki/Rogal_%C5%9Bwi%C4%99tomarci%C5%84ski", "Wikipedia: rogal świętomarciński")}.</p>
+  <p class="muted">Sources (in Polish): {source_links(LEGEND_SOURCES, en=True)}.</p>
 </section>
 
 <section id="dialect">
@@ -763,7 +763,7 @@ def build_about_en():
   <ul class="dishes">{dishes}</ul>
   <p>{L['food_p1'].format(rogal=rogal, pyry=pyry)}</p>
   <p>{L['food_p2']}</p>
-  <p class="muted">Sources (in Polish): {ext("https://pl.wikipedia.org/wiki/Kuchnia_wielkopolska", "Wikipedia: Greater Poland cuisine")}, {ext("https://www.poznan.pl/mim/info/news/25-restauracji-z-poznania-i-okolic-z-wyroznieniami-michelin-2026,281300.html", "poznan.pl: Michelin 2026 distinctions")}.</p>
+  <p class="muted">Sources (mostly in Polish): {source_links(CUISINE_SOURCES, en=True)}.</p>
 </section>
 
 <section id="climate">
