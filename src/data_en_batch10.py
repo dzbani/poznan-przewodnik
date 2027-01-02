@@ -202,7 +202,7 @@ EN_BATCH10 = {
         img_alt="The brick façade of the Lubrański Academy with the name above the entrance and exhibition boards in the courtyard",
         short="Sacred art in a Renaissance building of the 16th century: the sword of St Peter and King Jagiełło's monstrance.",
         badge="Closed Mon",
-        status=None,
+        status="The museum says that up to 6 January 2027 it opens only on 2 and 5 January, so it will be closed on Wednesday 6 January. It returns to its usual hours from 7 January.",
         lead="The Archdiocesan Museum was founded in 1894–1898 by Archbishop Florian Stablewski. It is one of the first museums in Poznań (Visit Poznań calls it the oldest) and one of the oldest museums of its kind in Poland. It is housed on Ostrów Tumski, in the building of the former Lubrański Academy, about 100 m from the cathedral.",
         sections=[
             ("What to see", [

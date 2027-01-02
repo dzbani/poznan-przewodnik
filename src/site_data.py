@@ -1763,6 +1763,7 @@ for _a in ATTRACTIONS:
 
 # Zamknięcia 6 stycznia 2027 według komunikatów instytucji, sprawdzone 2.01.2027.
 # Po 6.01 usunąć cały ten blok oraz w tłumaczeniach te same statusy (status=None) i wiersze „6 January 2027”.
+# Angielski status akademia-lubranskiego jest w data_en_batch10.py.
 _WMN_0601 = ("WMN: okres świąteczno-noworoczny w oddziałach (komunikat)",
              "https://www.wmn.poznan.pl/moje-aktualnosci/wielkopolskiego-muzeum-niepodleglosci-w-okresie-swiateczno-noworocznym/")
 _MILITARIUM_0601 = ("Według komunikatu z grudnia 2026 roku, wydanego jeszcze przez Wielkopolskie Muzeum Niepodległości, "
@@ -1771,6 +1772,8 @@ _STATUS_0601 = {
     "fotoplastykon": ("Od 2 do 5 stycznia 2027 roku Fotoplastykon jest nieczynny z powodu inwentury. "
                       "Zamknięty będzie też w środę 6 stycznia, bo w święta nie działa.",
                       ("poznan.pl: Fotoplastykon (godziny, ceny, inwentura)", "https://www.poznan.pl/mim/main/fotoplastykon,p,23153,45268.html")),
+    "akademia-lubranskiego": ("Muzeum podaje, że do 6 stycznia 2027 roku jest czynne tylko 2 i 5 stycznia, więc w środę 6 stycznia będzie zamknięte. Od 7 stycznia wraca do stałych godzin.",
+                              ("Akademia Lubrańskiego: muzeum w okresie świątecznym (plakat)", "https://akademialubranskiego.pl/wydarzenia/funkcjonowanie-muzeum-w-okresie-swiatecznym")),
     "muzeum-archeologiczne": ("Muzeum informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.",
                               ("Muzeum Archeologiczne: przerwa świąteczna (komunikat)", "https://nowa.muzarp.poznan.pl/pl/aktualnosci/927")),
     "genius-loci": ("Muzeum informuje, że w środę 6 stycznia 2027 roku rezerwat będzie nieczynny.",
