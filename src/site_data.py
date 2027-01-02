@@ -326,6 +326,7 @@ ATTRACTIONS = [
                 "Z Poznańską Kartą Turystyczną wstęp na wystawy stałe jest bezpłatny.",
                 "Dla rodzin z dziećmi przy zakupie biletów można bezpłatnie otrzymać Walizkę Muzealnych Tropicieli i Przewodnik Muzealnych Tropicieli.",
                 "Muzeum Narodowe w Poznaniu ma osiem oddziałów: Muzeum Sztuk Użytkowych w Zamku Królewskim, Ratusz – Muzeum Poznania, Wielkopolskie Muzeum Wojskowe, Muzeum Instrumentów Muzycznych i Muzeum Kultur Świata w Poznaniu oraz rezydencje poza miastem: Muzeum Pałac w Rogalinie, Muzeum Adama Mickiewicza w Śmiełowie i Muzeum Zamek w Gołuchowie.",
+                "Muzeum jest nieczynne 1 stycznia, w Wielki Piątek, Wielką Sobotę, Niedzielę i Poniedziałek Wielkanocny, w Boże Ciało, 1 listopada oraz 24, 25, 26 i 31 grudnia. W dni 6 stycznia, 1 i 3 maja, 15 sierpnia i 11 listopada jest czynne jak w niedzielę.",
             ]),
         ],
         address="al. Marcinkowskiego 9, 61-745 Poznań",
@@ -336,7 +337,8 @@ ATTRACTIONS = [
         sources=[("kultura.poznan.pl: Muzeum Narodowe", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/muzeum-narodowe-w-poznaniu,15730.html"),
                  ("Visit Poznań: Galeria Malarstwa i Rzeźby", "https://visitpoznan.pl/galeria-malarstwa-i-rzezby-muzeum-narodowe-w-poznaniu"),
                  ("MNP: O Muzeum", "https://mnp.art.pl/o-nas/muzeum"),
-                 ("MNP: Historia", "https://mnp.art.pl/o-nas/historia-2")],
+                 ("MNP: Historia", "https://mnp.art.pl/o-nas/historia-2"),
+                 ("MNP: Wizyta w Galerii Malarstwa i Rzeźby", "https://mnp.art.pl/profile/wizyta-galeria-malarstwa-i-rzezby")],
     ),
     dict(
         slug="rogalowe-muzeum", cat="muzea", name="Rogalowe Muzeum Poznania",
@@ -1809,4 +1811,10 @@ for _a in ATTRACTIONS:
 # Media w źródłach zastąpione oficjalnymi (lasek, Okrąglak, taras, Stary Rynek, pomnik Czerwca, Genius Loci, parowozownia), 2.01.2027.
 for _a in ATTRACTIONS:
     if _a["slug"] in ("lasek-katynski", "okraglak", "taras-widokowy-collegium-altum", "stary-rynek", "pomnik-czerwca-1956", "genius-loci", "parowozownia-wolsztyn", "morasko", "zamek-kornik"):
+        _a["checked"] = "02.01.2027"
+
+
+# Dni świąteczne dopisane na karcie Muzeum Narodowego, 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] == "muzeum-narodowe":
         _a["checked"] = "02.01.2027"

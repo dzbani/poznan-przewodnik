@@ -21,6 +21,7 @@ EN_BATCH3 = {
                 "With the Poznań Tourist Card, admission to the permanent exhibitions is free.",
                 "For families with children, the Museum Trackers' Suitcase and the Museum Trackers' Guide can be obtained free of charge when buying tickets.",
                 "The National Museum in Poznań has eight branches: the Museum of Decorative Arts in the Royal Castle, the Town Hall – Museum of Poznań, the Greater Poland Military Museum, the Musical Instruments Museum and the Museum of World Cultures in Poznań, and the residences outside the city: the Rogalin Palace Museum, the Adam Mickiewicz Museum in Śmiełów and the Gołuchów Castle Museum.",
+                "The museum is closed on 1 January, Good Friday, Holy Saturday, Easter Sunday and Easter Monday, Corpus Christi, 1 November and 24, 25, 26 and 31 December. On 6 January, 1 and 3 May, 15 August and 11 November Sunday hours apply.",
             ]),
         ],
         hours=[("Monday", "closed"), ("Tuesday–Wednesday", "10:00–16:00"), ("Thursday", "10:00–18:00"),
