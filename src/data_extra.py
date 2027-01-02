@@ -148,7 +148,7 @@ EXTRA = [
         ],
         address="ul. Ratajczaka 44 (Arkadia, wejście przez Centrum Informacji Kulturalnej), 61-728 Poznań",
         hours=[("Poniedziałek–piątek", "10:00–18:00"), ("Sobota", "10:00–17:00"), ("Niedziela i święta", "nieczynne")],
-        tickets=[("Ceny biletów", "na fotoplastykon.poznan.pl")],
+        tickets=[("Normalny", "6 zł"), ("Ulgowy", "3 zł"), ("Rodzinny", "12 zł"), ("Grupowy (od 10 osób)", "25 zł"), ("Dzieci do lat 3", "wstęp wolny")],
         phone="+48 61 854 07 52", www=("fotoplastykon.poznan.pl", "http://fotoplastykon.poznan.pl/"),
         credit="fotoplastykon",
         sources=[("Poznan.pl: Fotoplastykon Poznański", "https://www.poznan.pl/mim/turystyka/muzea-w-poznaniu,poi,202/-,71379.html"),

@@ -255,7 +255,7 @@ EN_BATCH3 = {
         img_alt="The Poznań Fotoplastikon: a round wooden device with brass eyepieces and black stools around it",
         short="A historic device for viewing three-dimensional photographs (stereophotography) on ul. Ratajczaka.",
         badge="Closed Sun",
-        status=None,
+        status="The Fotoplastikon is closed from 2 to 5 January 2027 for stocktaking. It will also be closed on Wednesday, 6 January, as it does not open on public holidays.",
         lead="The Fotoplastikon is a device for viewing stereophotographs, that is, two almost identical images which an optical system turns into one three-dimensional picture. The first true fotoplastikon was built by August Fuhrmann, and the device, also called the Kaiser-Panorama, was first put into operation in 1883. Zbigniew Herbert called it “a great brown barrel”.",
         sections=[
             ("History", [
@@ -271,7 +271,7 @@ EN_BATCH3 = {
             ]),
         ],
         hours=[("Monday–Friday", "10:00–18:00"), ("Saturday", "10:00–17:00"), ("Sundays and public holidays", "closed")],
-        tickets=[("Ticket prices", "at fotoplastykon.poznan.pl")],
+        tickets=[("Standard", "PLN 6"), ("Reduced", "PLN 3"), ("Family", "PLN 12"), ("Group (10 or more)", "PLN 25"), ("Children up to 3", "free")],
     ),
     "stare-zoo": dict(
         name="Old Zoo",

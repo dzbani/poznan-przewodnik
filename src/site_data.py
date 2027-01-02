@@ -1762,6 +1762,9 @@ _WMN_0601 = ("WMN: okres świąteczno-noworoczny w oddziałach (komunikat)",
 _MILITARIUM_0601 = ("Według komunikatu z grudnia 2026 roku, wydanego jeszcze przez Wielkopolskie Muzeum Niepodległości, "
                     "w środę 6 stycznia 2027 roku muzeum będzie nieczynne.")
 _STATUS_0601 = {
+    "fotoplastykon": ("Od 2 do 5 stycznia 2027 roku Fotoplastykon jest nieczynny z powodu inwentury. "
+                      "Zamknięty będzie też w środę 6 stycznia, bo w święta nie działa.",
+                      ("poznan.pl: Fotoplastykon (godziny, ceny, inwentura)", "https://www.poznan.pl/mim/main/fotoplastykon,p,23153,45268.html")),
     "muzeum-archeologiczne": ("Muzeum informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.",
                               ("Muzeum Archeologiczne: przerwa świąteczna (komunikat)", "https://nowa.muzarp.poznan.pl/pl/aktualnosci/927")),
     "genius-loci": ("Muzeum informuje, że w środę 6 stycznia 2027 roku rezerwat będzie nieczynny.",
