@@ -10,12 +10,12 @@ EN_BATCH6 = {
         short="An island with the ruins of Mieszko I's palace, the probable site of Poland's baptism. You reach the island by ferry.",
         badge="Tue–Sun",
         status="The island is closed at the moment. In 2027 the ferry and the residence on the island operate from 14 April to 29 October.",
-        lead="Ostrów Lednicki is the largest of five islands on Lake Lednica, between Poznań and Gniezno. Under Mieszko I and Bolesław the Brave it was the site of one of the state's main strongholds. The ruins of a stone palace with a chapel and baptismal pools survive, which is why the island is considered the probable site of Poland's baptism in 966.",
+        lead="Ostrów Lednicki is the largest island (about 7.5 hectares) on Lake Lednica, between Poznań and Gniezno. Under Mieszko I and Bolesław the Brave it was the site of one of the state's main strongholds. The ruins of a stone palace with a chapel and baptismal pools survive, which is why the island is considered the probable site of Poland's baptism in 966.",
         sections=[
             ("History", [
-                "Just before 966 Mieszko I built a stone palace (palatium) on the island, joined to a chapel, and a separate church. At the end of the 1980s archaeologists uncovered the bowls of baptismal pools in the ruins.",
-                "Wooden bridges linked the island with the shore on the road from Poznań to Gniezno. In 1038 the stronghold was destroyed by the invasion of the Czech duke Bretislav I. It was later surrounded by a new rampart, which survives to this day and is up to 9 metres high.",
-                "Since 1969 the Museum of the First Piasts at Lednica has operated here, and since 1994 the island has been a Historic Monument of Poland. It is the setting of “The Old Tale” (Stara baśń) by Józef Ignacy Kraszewski.",
+                "Under Mieszko I a stone palace (palatium) was built on the island, with a chapel that also served as a baptistery. In 1987–1989 archaeologists discovered two baptismal pools in it.",
+                "Wooden bridges linked the island with the shore on the road from Poznań to Gniezno. The invasion of the Czech duke Bretislav I in 1038 ended the stronghold's heyday: it was rebuilt, but never regained its former importance. The rampart you can still see is about 8 metres high (it once reached 12) and almost half a kilometre long.",
+                "Since 1969 the island has been in the care of a museum, today the Museum of the First Piasts at Lednica, and since 1994 it has been a Historic Monument of Poland. Local legends inspired, among others, Józef Ignacy Kraszewski, who in “The Old Tale” (Stara baśń) described the legendary history of an island called Ostrów.",
             ]),
             ("What to see", [
                 "The ruins of the palatium with its chapel and of the stronghold church, and the ramparts of the former stronghold.",
@@ -53,23 +53,23 @@ EN_BATCH6 = {
         short="A fortified settlement more than 2,700 years old, with a reconstructed rampart, gate and wooden houses by the lake.",
         badge="Daily",
         status=None,
-        lead="Biskupin is one of the most famous archaeological sites in Europe. On a peninsula of Lake Biskupin stood a fortified settlement from the early Iron Age. The timber for its construction was felled in 748 BC, many centuries before the first Piast strongholds. The museum lies in the Kuyavian-Pomeranian Voivodeship and is the farthest of the day trips in the guide.",
+        lead="Biskupin is one of the most famous archaeological sites in Europe. On a peninsula of Lake Biskupin stood a fortified settlement from the turn of the Bronze and Iron Ages. Most of the timber for it was felled in the winter of 738/737 BC, many centuries before the first Piast strongholds. The museum lies in the Kuyavian-Pomeranian Voivodeship.",
         sections=[
             ("The discovery", [
-                "In 1933, after the water level of the lake fell, wooden piles emerged from the water. The teacher Walenty Szwajcer informed Professor Józef Kostrzewski of Poznań about them. Excavations began in 1934 and continued until the outbreak of the Second World War.",
+                "In 1932 the Gąsawka river was deepened, the lake level fell and wooden piles appeared. In spring 1933 the local teacher Walenty Szwajcer took an interest in them, and in the autumn he told Professor Józef Kostrzewski of Poznań about the find. Excavations began in 1934 and continued until the outbreak of the Second World War.",
             ]),
             ("The settlement", [
-                "The stronghold stood on a marshy island. It had 11 parallel streets paved with timber, a ring road and a mighty rampart. It held about 106 houses in which 800–1,000 people could live.",
-                "Today you can see full-size reconstructions of the rampart, the breakwater, the gate, streets and houses, and a museum pavilion with exhibitions. Scenes for the films “With Fire and Sword” and “The Old Tale” were shot at Biskupin.",
+                "The stronghold stood on a marshy island, which is now a peninsula. It had 106 houses in 13 rows separated by wood-paved streets, a ring street and a rampart of timber crates filled with earth, sand and stones. Up to 1,000 people could have lived there.",
+                "Today you can see full-size reconstructions of parts of the stronghold: the footbridge, the gate, several sections of the rampart, the breakwater, two rows of houses and a street; there is also a museum pavilion with exhibitions. Scenes for the films “With Fire and Sword” and “The Old Tale” were shot at Biskupin.",
             ]),
             ("Good to know", [
                 "From May to September educators and re-enactors of old crafts work in the reserve. There is no cash machine at Biskupin, so it is worth carrying cash for craftsmen's wares. Tickets at the ticket office can be bought by card.",
-                "In September the Archaeological Festival is held, the first such festival in Poland. Different ticket prices apply during the festival.",
+                "The Archaeological Festival, first held in 1995, takes place in September. Different ticket prices apply during the festival.",
                 "A dog may enter the reserve on a lead and muzzled, but not the pavilion and buildings. Parking is free.",
             ]),
         ],
         hours=[("May–September", "9:00–18:00"), ("April, October", "9:00–17:00"), ("November–March", "9:00–16:00"),
-               ("Closed", "1 Jan, Easter Sunday, 1 Nov, 25 Dec")],
+               ("Closed", "1 Jan, 28 Mar (Easter Sunday), 1 Nov, 24–26 Dec (the museum’s visitor page lists only 25 Dec in December)")],
         tickets=[("Standard", "PLN 28"), ("Reduced (pupils, students, pensioners)", "PLN 19"), ("Family (2+2)", "PLN 75"),
                  ("Children under 7", "free")],
         getting=[("Car", "Most convenient by car. The museum car park is free."),
@@ -80,19 +80,19 @@ EN_BATCH6 = {
         img_alt="The Gothic cathedral in Gniezno on Lech Hill",
         short="The tomb of St Adalbert, the site of five royal coronations and the Romanesque Gniezno Doors of the 12th century.",
         badge="Mon–Sat",
-        status=None,
+        status="A Christmas break announced by the Archdiocesan Museum lasts on Lech Hill until 6 January 2027. The notice does not say what is closed, so call before you come: +48 602 708 231.",
         lead="The Gothic cathedral on Lech Hill in Gniezno, the first capital of Poland, has been the main church of the Gniezno metropolis since the year 1000. It is the burial place of St Adalbert, patron of Poland, the site of five royal coronations and the seat of the Primates of Poland. Since 1994 it has been a Historic Monument of Poland.",
         sections=[
             ("History", [
-                "The first church on the hill was built under Mieszko I, before 992. Its remains survive in the cathedral's crypts.",
+                "Mieszko I built a church here, where his wife, Duchess Dobrawa, was buried. In the cathedral's crypts you can see fragments of earlier pre-Romanesque and Romanesque buildings.",
                 "In March 1000 Emperor Otto III came to the tomb of St Adalbert. At the Congress of Gniezno he met Bolesław the Brave, and the first Polish church metropolis was established at that time.",
-                "The Gniezno Doors are Romanesque bronze doors, made probably between 1175 and 1200, under Duke Mieszko III the Old. The reliefs tell the life and martyrdom of St Adalbert.",
+                "The Gniezno Doors are Romanesque bronze doors, cast around 1175, in the time of Duke Mieszko III the Old. The reliefs tell the life and martyrdom of St Adalbert.",
             ]),
             ("What to see", [
                 "The Gniezno Doors. Entry to them is with a guide, included in the ticket price.",
                 "The cathedral crypts with remains of the oldest churches, also with a guide included in the ticket price.",
                 "A viewing terrace on the tower (from May to October).",
-                "The Museum of the Gniezno Archdiocese with the cathedral treasury. The most valuable item is a golden chalice of the 10th century, known as the chalice of St Adalbert.",
+                "The Museum of the Gniezno Archdiocese with the cathedral treasury. One of its treasures is a golden chalice of the 10th century, known as the chalice of St Adalbert.",
             ]),
             ("Good to know", [
                 "On Sundays the cathedral, the museum and the viewing terrace are closed to visitors.",

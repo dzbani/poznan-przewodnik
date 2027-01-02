@@ -1749,3 +1749,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("muzeum-lesnictwa-goluchow", "palac-smielow", "fiedler", "szreniawa", "parowozownia-wolsztyn"):
         _a["checked"] = "02.01.2027"
+
+# Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 5: Dziekanowice, Lednica, Biskupin, Gniezno), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("wpe-dziekanowice", "ostrow-lednicki", "biskupin", "mppp-gniezno", "katedra-gniezno"):
+        _a["checked"] = "02.01.2027"

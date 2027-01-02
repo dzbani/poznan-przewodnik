@@ -353,7 +353,7 @@ EN_BATCH7 = {
         short="Craters left by a meteorite shower about 5,000 years ago and Morasko Hill, Poznań's highest elevation.",
         badge="Free",
         status=None,
-        lead="The Morasko Meteorite nature reserve, established in 1976, lies on the northern edge of Poznań and covers about 55 hectares. It protects craters formed by the fall of iron meteorites about 5,000 years ago, and a fragment of oak-hornbeam forest.",
+        lead="The Morasko Meteorite nature reserve, established in 1976, lies on the northern edge of Poznań, on the border with Suchy Las Commune, and covers about 55 hectares. It protects craters formed by the fall of iron meteorites about 5,000 years ago, and a fragment of oak-hornbeam forest.",
         sections=[
             ("Craters and meteorites", [
                 "There are seven craters in the reserve. The largest is about 100 metres across and 11.5 metres deep, and some of them are filled with water.",

@@ -20,8 +20,8 @@
 "hash": "80f308288bef052796c69e37d557b4ca"
 },
 "atrakcje/biskupin.html": {
-"date": "2027-01-01",
-"hash": "2fbc1d1317c76698a2021030f6c65fe8"
+"date": "2027-01-02",
+"hash": "c49546b228150306f533e1d9c6dc4bc2"
 },
 "atrakcje/brama-poznania.html": {
 "date": "2027-01-01",
@@ -152,8 +152,8 @@
 "hash": "3e2d6edf6426c62a50b6e0c79ce16284"
 },
 "atrakcje/katedra-gniezno.html": {
-"date": "2027-01-01",
-"hash": "3333f09e9f612f18dc33681d01c2e57b"
+"date": "2027-01-02",
+"hash": "00ad5b924da6148601139d037d1362d9"
 },
 "atrakcje/kolegium-jezuickie.html": {
 "date": "2027-01-01",
@@ -269,15 +269,15 @@
 },
 "atrakcje/morasko.html": {
 "date": "2027-01-02",
-"hash": "7c1fa679abe676de280d6c5bc7232a05"
+"hash": "2212e36389ea8f15e7a0d7d160b73061"
 },
 "atrakcje/most-biskupa-jordana.html": {
 "date": "2027-01-01",
 "hash": "9ddffcd305a07705a5cd61bd925ac4ec"
 },
 "atrakcje/mppp-gniezno.html": {
-"date": "2027-01-01",
-"hash": "b255fe2c6b103eb9265b807b7c6f46ba"
+"date": "2027-01-02",
+"hash": "9e66913931499a2851f199a28032fb48"
 },
 "atrakcje/mury-miejskie.html": {
 "date": "2027-01-01",
@@ -404,8 +404,8 @@
 "hash": "6aa9ce741bc25326d425c1f9c064cf87"
 },
 "atrakcje/ostrow-lednicki.html": {
-"date": "2027-01-01",
-"hash": "337fd18a734610a820ec354d2c792b6d"
+"date": "2027-01-02",
+"hash": "cb34d882ef91b9dd710c02ba46307b76"
 },
 "atrakcje/ostrow-tumski.html": {
 "date": "2027-01-01",
@@ -656,8 +656,8 @@
 "hash": "54f5b75cb05ffcdb8a1a0da0df60a471"
 },
 "atrakcje/wpe-dziekanowice.html": {
-"date": "2027-01-01",
-"hash": "1f11617fa3e3a0e681e3614b998a211c"
+"date": "2027-01-02",
+"hash": "2122a2705e623e5419478c3b735926bf"
 },
 "atrakcje/wpn.html": {
 "date": "2027-01-02",
@@ -712,8 +712,8 @@
 "hash": "f69d2ba70ff227de37850381aed919bf"
 },
 "en/attractions/biskupin.html": {
-"date": "2027-01-01",
-"hash": "066b2c8e3af4197cb7787b3c63ce7f90"
+"date": "2027-01-02",
+"hash": "bf1f17336c012c60bb0e4c7f342882f2"
 },
 "en/attractions/brama-poznania.html": {
 "date": "2027-01-01",
@@ -844,8 +844,8 @@
 "hash": "cc51a0c3381078afc1c6265e34b2ff86"
 },
 "en/attractions/katedra-gniezno.html": {
-"date": "2027-01-01",
-"hash": "276b0399cb10ec0a1d4d7e793e497efe"
+"date": "2027-01-02",
+"hash": "cb07dcdd7c4e59186efb1566ec788000"
 },
 "en/attractions/kolegium-jezuickie.html": {
 "date": "2027-01-01",
@@ -961,15 +961,15 @@
 },
 "en/attractions/morasko.html": {
 "date": "2027-01-02",
-"hash": "56fca824233a64d1b9c366f74f91d93a"
+"hash": "d6c015ce6b6548169e3bb986c122b23f"
 },
 "en/attractions/most-biskupa-jordana.html": {
 "date": "2027-01-01",
 "hash": "0587056c40ae8c764e019b282d1c3ccc"
 },
 "en/attractions/mppp-gniezno.html": {
-"date": "2027-01-01",
-"hash": "b3aeeb159d4454cfcdc9eda5fc8e8fec"
+"date": "2027-01-02",
+"hash": "9d6141a5b0c51dc70622efffc703b523"
 },
 "en/attractions/mury-miejskie.html": {
 "date": "2027-01-01",
@@ -1096,8 +1096,8 @@
 "hash": "73aa06119eebb0fe304d3ae1dffba1f9"
 },
 "en/attractions/ostrow-lednicki.html": {
-"date": "2027-01-01",
-"hash": "4e2af21db9877ea4c00d2487e7ac7a0f"
+"date": "2027-01-02",
+"hash": "d1d196ed03d2a6bc6129d9b55bc2579a"
 },
 "en/attractions/ostrow-tumski.html": {
 "date": "2027-01-01",
@@ -1348,8 +1348,8 @@
 "hash": "9578f6fbb4958245f6fc2d016786f997"
 },
 "en/attractions/wpe-dziekanowice.html": {
-"date": "2027-01-01",
-"hash": "c6607126ac90686921b86217d54dc81e"
+"date": "2027-01-02",
+"hash": "876ffad043263979e41d135cab60173f"
 },
 "en/attractions/wpn.html": {
 "date": "2027-01-02",
@@ -1385,7 +1385,7 @@
 },
 "en/changes.html": {
 "date": "2027-01-02",
-"hash": "d47ba9b5a4950f88a1fdcb2c2db05613"
+"hash": "e92f898b9d8357b576dbd82fc65de3aa"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
@@ -1397,7 +1397,7 @@
 },
 "en/index.html": {
 "date": "2027-01-02",
-"hash": "295b9fb379f424cf93a90c4ae04647b4"
+"hash": "5cf189eec94a275d639da7029ea27bb5"
 },
 "en/map.html": {
 "date": "2027-01-02",
@@ -1433,7 +1433,7 @@
 },
 "index.html": {
 "date": "2027-01-02",
-"hash": "8a28fbf87d259c15fef21f857cc06796"
+"hash": "8a61f1d1ba43fab4eea97d357189b020"
 },
 "informacje.html": {
 "date": "2027-01-02",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-02",
-"hash": "656f4a39880b1e79183b058f530d2f1a"
+"hash": "75b77302925f7f327258f57b71beef4f"
 }
 }

@@ -11,10 +11,10 @@ EN_BATCH8 = {
         short="A museum about the birth of the Piast state in Poland's first capital. Free admission on Sundays.",
         badge="Daily",
         status=None,
-        lead="The museum in Gniezno tells the story of the beginnings of the Polish state, the early Middle Ages and the history of the town. It was founded in 1973, and the permanent exhibition in the present building opened in 1983. A visit to the whole museum takes about an hour and a half.",
+        lead="The museum in Gniezno tells the story of the beginnings of the Polish state, the early Middle Ages and the history of the town. It became an independent museum in 1973, and its first main exhibition opened in 1983. A visit to the whole museum takes about an hour and a half.",
         sections=[
             ("About the museum", [
-                "The museum grew out of archaeological research carried out in Gniezno since 1948. The building on ul. Kostrzewskiego was built as part of a complex commemorating Mieszko I and Bolesław the Brave.",
+                "The museum grew out of archaeological research carried out in Gniezno since the late 1940s. The building on ul. Kostrzewskiego was built as part of a complex commemorating Mieszko I and Bolesław the Brave.",
             ]),
             ("Exhibitions", [
                 "The main exhibition “The Beginnings of the Polish State” about the first Piasts and Poland in the early Middle Ages.",
@@ -127,20 +127,20 @@ EN_BATCH8 = {
         short="An open-air museum of an old Greater Poland village on Lake Lednica: cottages, a church, a mill and windmills. Open April to October.",
         badge="April–October",
         status="The park is closed at the moment. In 2027 it will be open from 14 April to 29 October.",
-        lead="The Greater Poland Ethnographic Park in Dziekanowice is an open-air museum that shows a traditional Greater Poland village of the turn of the 19th and 20th centuries. It belongs to the Museum of the First Piasts at Lednica and lies on Lake Lednica, not far from Ostrów Lednicki.",
+        lead="The Greater Poland Ethnographic Park in Dziekanowice is an open-air museum that shows a traditional Greater Poland village of the 19th century. It belongs to the Museum of the First Piasts at Lednica and lies on Lake Lednica, not far from Ostrów Lednicki.",
         sections=[
             ("About the open-air museum", [
-                "Construction began on 29 September 1975, the first exhibition was opened on 1 June 1982, and the park gained museum status on 25 May 1993.",
-                "The open-air museum has houses, farm buildings and barns with their furnishings. The oldest objects date from 1602 and the youngest from 1935.",
+                "The park was built from the mid-1970s, opened to visitors in the early 1980s and has been a branch of the museum since 1993.",
+                "The open-air museum has houses, farm buildings and barns moved here from various parts of Greater Poland. Most carry a dated inscription on one of their structural parts: the oldest is from 1602 (the house from Zdrój, much of it reconstructed), the youngest from 1935.",
             ]),
             ("What to see", [
                 "Village farmsteads, a wooden church and a chapel.",
-                "A Baroque manor house with a farmstead, an inn, a water mill and windmills.",
-                "Farmstead interiors with original furnishings, showing the life and work of the old village.",
+                "A manor house – a copy of a Baroque building from Studzieniec, with interiors from the interwar period – with its farm, as well as an inn, a forge, a water mill and windmills.",
+                "Farmstead interiors with household equipment, dishes, tools and clothing, showing the life and work of the old village.",
             ]),
             ("Good to know", [
                 "Tickets are sold until 45 minutes before the exhibition closes, and audio guides are handed out until an hour before closing. The ticket office closes for a break Tue–Fri 12:40–13:00, and at weekends and on public holidays 13:40–14:00.",
-                "Parking is free. Guides and museum lessons are booked by email (wpe@lednica.pl).",
+                "Parking is free. Guides and educational classes are booked by email (edukacja@lednica.pl).",
                 "Ostrów Lednicki belongs to the same museum and has similar hours, but its own tickets.",
                 "The museum's main building at Dziekanowice 32, with the permanent exhibition, is open in 2027 from 6 January to 19 December, Tuesday to Sunday: 9:00–17:00 on weekdays, 10:00–17:00 at weekends and on public holidays (10:00–18:00 from 1 May to 30 September). It is also closed on 27–29 March and 1 November. A ticket with an audio guide costs PLN 30, reduced PLN 20, and admission is free on Thursdays.",
             ]),

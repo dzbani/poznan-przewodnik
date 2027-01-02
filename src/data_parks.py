@@ -252,7 +252,7 @@ PARKS = [
         short="Kratery po deszczu meteorytów sprzed ok. 5 tys. lat i Góra Moraska, najwyższe wzniesienie Poznania.",
         badge="Bezpłatnie",
         status=None,
-        lead="Rezerwat przyrody Meteoryt Morasko, utworzony w 1976 roku, leży na północnym skraju Poznania i zajmuje ok. 55 hektarów. Chroni kratery, które powstały po upadku żelaznych meteorytów około 5 tysięcy lat temu, oraz fragment lasu dębowo-grabowego.",
+        lead="Rezerwat przyrody Meteoryt Morasko, utworzony w 1976 roku, leży na północnym skraju Poznania, przy granicy z gminą Suchy Las, i zajmuje ok. 55 hektarów. Chroni kratery, które powstały po upadku żelaznych meteorytów około 5 tysięcy lat temu, oraz fragment lasu dębowo-grabowego.",
         sections=[
             ("Kratery i meteoryty", [
                 "W rezerwacie jest siedem kraterów. Największy ma ok. 100 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
@@ -280,6 +280,7 @@ PARKS = [
             ("Nauka w Polsce (PAP): meteoryt o wadze 271 kg", "https://naukawpolsce.pl/aktualnosci/news,28219,poznan-na-morasku-znaleziono-meteoryt-o-wadze-271-kg.html"),
             ("Nauka w Polsce (PAP): największy w Polsce meteoryt i rezerwat", "https://naukawpolsce.pl/aktualnosci/news,28600,w-poznaniu-mozna-ogladac-najwiekszy-w-polsce-meteoryt.html"),
             ("UAM: kratery na Morasku (po angielsku)", "https://amu.edu.pl/en/news-and-events/news/space-at-your-fingertips"),
+                 ("Państwowy Instytut Geologiczny: rezerwat Meteoryt Morasko (położenie)", "https://geostanowiska.pgi.gov.pl/1406"),
         ],
     ),
     dict(
