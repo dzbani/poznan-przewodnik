@@ -1805,5 +1805,5 @@ for _a in ATTRACTIONS:
 
 # Media w źródłach zastąpione oficjalnymi (lasek, Okrąglak, taras, Stary Rynek, pomnik Czerwca, Genius Loci, parowozownia), 2.01.2027.
 for _a in ATTRACTIONS:
-    if _a["slug"] in ("lasek-katynski", "okraglak", "taras-widokowy-collegium-altum", "stary-rynek", "pomnik-czerwca-1956", "genius-loci", "parowozownia-wolsztyn"):
+    if _a["slug"] in ("lasek-katynski", "okraglak", "taras-widokowy-collegium-altum", "stary-rynek", "pomnik-czerwca-1956", "genius-loci", "parowozownia-wolsztyn", "morasko"):
         _a["checked"] = "02.01.2027"

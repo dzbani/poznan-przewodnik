@@ -113,7 +113,7 @@ CAL_EN = {
         place="Plac Wolności and the Old Market Square",
         when="Every year from the second half of November to 6 January",
         note="Plac Wolności: from 20 November 2026 to 6 January 2027. Old Market Square: from 21 November 2026 to 6 January 2027. According to the terms of the Estrada Poznańska competition, the next edition on the Old Market Square is to run from 19 November 2027 to 6 January 2028.",
-        desc=["Christmas fairs in the very centre: stalls with decorations, handicrafts and food, performances by artists and workshops for children. It is the only fair the city allows on the Old Market Square."],
+        desc=["Christmas fairs in the very centre: stalls with decorations, handicrafts and food, performances by artists and workshops for children."],
     ),
     "ice-festival": dict(
         name="Poznań Ice Festival",
@@ -175,10 +175,10 @@ CAL_EN = {
     "swieto-bamberskie": dict(
         name="Festival of Poznań Traditions and Bamber Day",
         place="Old Market Square and surroundings",
-        when="Every year on the first weekend of August",
+        when="Every year in August",
         note="The date for 2027 has not been announced yet.",
-        desc=["The celebration commemorates the arrival of the Bambers, settlers from around Bamberg. The most important part is the parade in Bamber costumes: in 2026 it went on 2 August from ul. Mostowa to the Old Market Square, where in front of the town hall the historic contract was read out and the figure of the Bamberka was decorated with a garland.",
-              "The festival is accompanied by workshops, demonstrations and concerts."],
+        desc=["The celebration commemorates the city's first contract with settlers from around Bamberg, signed in 1719. On the Old Market Square, by the Bamberka Well, part of that contract is read out and the Bamberka figure is decorated with a garland.",
+              "In 2026 the parade was due to set off on 2 August at 14:00 from the Museum of the Poznań Bambers on ul. Mostowa and pass through the Old Market Square to the Free Courtyard of the City Hall. The festival programme also included concerts, workshops and guided walks."],
     ),
     "festiwal-dobrego-smaku": dict(
         name="National Festival of Good Taste",
@@ -231,9 +231,9 @@ CAL_EN = {
         name="ZORZA – Dawid Podsiadło's festival",
         place="Ławica Airport",
         when="In summer, in 2027 from June to August in several Polish cities",
-        note="The date and venue in Poznań are given by ticketing services. We have not confirmed the line-up for the Poznań stop.",
+        note="The dates and venues are listed by eBilet, where the organiser (MIRANDA Sp. z o.o.) sells tickets. The line-up was announced for the whole tour, not separately for Poznań.",
         desc=["A summer music festival that in 2027 visits several Polish cities, including Poznań. Its initiator is Dawid Podsiadło. Instead of single concerts, the festival presents special projects bringing together artists of different sensibilities.",
-              "In Poznań the festival takes place on 16 and 17 July at Ławica Airport. The PIK Poznań service lists among the artists, among others, Dawid Podsiadło, Daria Zawiałow, Brodka, Mrozu, Sobel and Szczyl. Admission is ticketed."],
+              "In Poznań the festival takes place on 16 and 17 July at Ławica Airport. Announced duets: on Friday Dawid Podsiadło and Sobel, Daria Zawiałow and Brodka, and Kasia Lins and Szczyl; on Saturday Dawid Podsiadło and Vito Bambino, Mrozu and Fukaj, and Hubert. and Kosmonauci. Admission is ticketed."],
     ),
     "bittersweet": dict(
         name="BitterSweet Festival",
@@ -459,7 +459,7 @@ CAL_EN = {
         name="Letnie Brzmienia (Summer Sounds) in Poznań",
         place="Plac Marka, Poznań International Fair",
         when="In summer, over two days",
-        note="The days and venue are given by the organiser; the year 2027 is confirmed by the Kulturalne Media website.",
+        note="The days and venue are given by the organiser.",
         desc=["Open-air concerts by Polish artists, part of a tour of several cities: in 2027 these are Warsaw, Kraków, Wrocław and Poznań.",
               "The organiser's Poznań line-up includes Zalewski, LemON with an orchestra, Dawid Kwiatkowski, Natalia Szroeder and Margaret. Admission is ticketed: one-day tickets and two-day passes are sold by Eventim."],
     ),

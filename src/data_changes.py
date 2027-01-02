@@ -14,7 +14,7 @@ SEASONAL = ["zamek-kornik", "ostrow-lednicki", "wpe-dziekanowice", "giecz", "szr
 RULES = [
     dict(sort="2026-10-05", when="stan na 5.10.2026", kind="Termin",
          title="Betlejem Poznańskie 2026/27: znane terminy",
-         text="Jarmark na Placu Wolności rusza 20 listopada 2026, na Starym Rynku 21 listopada 2026. Oba trwają do 6 stycznia 2027. To jedyny jarmark, który miasto dopuszcza na Starym Rynku.",
+         text="Jarmark na Placu Wolności rusza 20 listopada 2026, na Starym Rynku 21 listopada 2026. Oba trwają do 6 stycznia 2027.",
          page=("kalendarz.html#betlejem", "Kalendarz wydarzeń"),
          src=("Betlejem Poznańskie (organizator)", "https://betlejempoznanskie.pl/")),
     dict(sort="2026-02-01", when="od 1.02.2026", kind="Zasady",

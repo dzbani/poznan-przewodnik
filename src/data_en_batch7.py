@@ -357,8 +357,8 @@ EN_BATCH7 = {
         sections=[
             ("Craters and meteorites", [
                 "There are seven craters in the reserve. The largest is about 100 metres across and 11.5 metres deep, and some of them are filled with water.",
-                "The first meteorite was found here in 1914, and more are found to this day. In 2017 a meteorite nicknamed “Kruszynka” (“the crumb”) was dug up outside the reserve; after cleaning it weighs 271 kg and is the largest meteorite found in Poland.",
-                "Morasko is one of the few places in the world that have both the craters and the meteorites that made them.",
+                "The first meteorite was found here in 1914, and more are found to this day. In 2018 the AMU Museum of the Earth displayed “Kruszynka” (“the crumb”), a meteorite dug up at Morasko: after cleaning it weighs 271 kg and is the largest meteorite found in Poland.",
+                "The Morasko craters are the only place in Poland, and one of just 200 in the world, where direct traces of such an impact from space have survived.",
             ]),
             ("Nature", [
                 "Most of the reserve is covered by grąd, that is, oak-hornbeam forest. In spring martagon lily, asarabacca and lily of the valley, among others, bloom here.",

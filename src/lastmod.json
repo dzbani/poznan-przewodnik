@@ -269,7 +269,7 @@
 },
 "atrakcje/morasko.html": {
 "date": "2027-01-02",
-"hash": "2212e36389ea8f15e7a0d7d160b73061"
+"hash": "baeb9a7a1c89a37e42b1b8ba58d8c680"
 },
 "atrakcje/most-biskupa-jordana.html": {
 "date": "2027-01-01",
@@ -961,7 +961,7 @@
 },
 "en/attractions/morasko.html": {
 "date": "2027-01-02",
-"hash": "d6c015ce6b6548169e3bb986c122b23f"
+"hash": "e697ca139e8cfccc5fc7f734407f7f2b"
 },
 "en/attractions/most-biskupa-jordana.html": {
 "date": "2027-01-01",
@@ -1381,15 +1381,15 @@
 },
 "en/calendar.html": {
 "date": "2027-01-02",
-"hash": "c152fb61a60cd886d32a446ddbeaa334"
+"hash": "836735cd21d5b56edf9f412b84ecc25b"
 },
 "en/changes.html": {
 "date": "2027-01-02",
-"hash": "01b1285b2f0d34bd150bc307d19dd25a"
+"hash": "d68a27d313e4243af1252c3f53852f7f"
 },
 "en/christmas-markets.html": {
-"date": "2026-12-21",
-"hash": "597bcc2b9cc4427890cd53298d0335b5"
+"date": "2027-01-02",
+"hash": "939699217a3c4246b08cbb2cdd31766f"
 },
 "en/how-we-verify.html": {
 "date": "2027-01-02",
@@ -1397,7 +1397,7 @@
 },
 "en/index.html": {
 "date": "2027-01-02",
-"hash": "d57b6b2536966c5443d90c2c66268694"
+"hash": "b126815acff72d17bfe62c50d3346601"
 },
 "en/map.html": {
 "date": "2027-01-02",
@@ -1425,7 +1425,7 @@
 },
 "en/theatres.html": {
 "date": "2027-01-02",
-"hash": "0c99f3dabcccd6d98a874a9c8ae908d1"
+"hash": "7ed34f68ab5f159b800759b37fc9f1c0"
 },
 "en/viewpoints.html": {
 "date": "2027-01-02",
@@ -1433,7 +1433,7 @@
 },
 "index.html": {
 "date": "2027-01-02",
-"hash": "16e8eea1c2454eecaf3d603e85a6cd8a"
+"hash": "7eebbf34f52bccc8bb77444d39e4dd3f"
 },
 "informacje.html": {
 "date": "2027-01-02",
@@ -1444,12 +1444,12 @@
 "hash": "3904deda204db84175441a1c92497c2d"
 },
 "jarmark-swiateczny.html": {
-"date": "2026-12-21",
-"hash": "efb756d64fbf1356cbcdd691d1f2d2ef"
+"date": "2027-01-02",
+"hash": "df4676f6bf327bf315f6bfff9ee1916f"
 },
 "kalendarz.html": {
 "date": "2027-01-02",
-"hash": "33ebcd3b0d0640745b1ff49e2a5a5c1b"
+"hash": "6cfeeb86e88de590e16c6d2c609d46e2"
 },
 "mapa.html": {
 "date": "2027-01-02",
@@ -1477,7 +1477,7 @@
 },
 "teatry.html": {
 "date": "2027-01-02",
-"hash": "4ecc470eda3d5fc6347fdef9357d87e3"
+"hash": "31136c544ad4b153c87f96d2a225a1cc"
 },
 "zdjecia.html": {
 "date": "2026-12-31",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-02",
-"hash": "1a333c97c581fd4a239964a8fb6b7074"
+"hash": "57f59b971c08721219ebb9d0cc44e397"
 }
 }

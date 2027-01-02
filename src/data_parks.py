@@ -256,8 +256,8 @@ PARKS = [
         sections=[
             ("Kratery i meteoryty", [
                 "W rezerwacie jest siedem kraterów. Największy ma ok. 100 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
-                "Pierwszy meteoryt znaleziono tu w 1914 roku, a kolejne odnajdywane są do dziś. W 2017 roku poza rezerwatem wydobyto meteoryt nazwany „Kruszynką”, który po oczyszczeniu waży 271 kg. To największy meteoryt znaleziony w Polsce.",
-                "Morasko to jedno z nielicznych miejsc na świecie, w których są i kratery, i meteoryty, które je utworzyły.",
+                "Pierwszy meteoryt znaleziono tu w 1914 roku, a kolejne odnajdywane są do dziś. W 2018 roku w Muzeum Ziemi UAM pokazano wydobytą na Morasku „Kruszynkę”: po oczyszczeniu waży 271 kg i jest największym meteorytem znalezionym w Polsce.",
+                "Kratery na Morasku to jedyne w Polsce i jedno z zaledwie 200 miejsc na świecie, gdzie zachowały się bezpośrednie ślady takiego uderzenia z kosmosu.",
             ]),
             ("Przyroda", [
                 "Większość rezerwatu porasta grąd, czyli las dębowo-grabowy. Wiosną kwitną tu m.in. lilia złotogłów, kopytnik i konwalia.",
@@ -277,8 +277,9 @@ PARKS = [
         credit="morasko",
         sources=[
             ("PTOP „Salamandra”: Rezerwat Meteoryt Morasko", "https://www.salamandra.org.pl/rezerwat/"),
-            ("Nauka w Polsce (PAP): meteoryt o wadze 271 kg", "https://naukawpolsce.pl/aktualnosci/news,28219,poznan-na-morasku-znaleziono-meteoryt-o-wadze-271-kg.html"),
-            ("Nauka w Polsce (PAP): największy w Polsce meteoryt i rezerwat", "https://naukawpolsce.pl/aktualnosci/news,28600,w-poznaniu-mozna-ogladac-najwiekszy-w-polsce-meteoryt.html"),
+            ("poznan.pl: „Kruszynka” o wadze 271 kg (18.03.2018)", "https://www.poznan.pl/mim/rm/news,1202/kruszynka-o-wadze-271-kg,116463.html"),
+            ("Muzeum Ziemi UAM: kolekcja meteorytów (pierwsze znalezisko w 1914 roku)", "https://muzeumziemi.amu.edu.pl/kolekcja-meteorytow/"),
+            ("Wydział Fizyki i Astronomii UAM: kratery na Morasku", "https://www.fizyka.amu.edu.pl/aktualnosci/aktualnosci-szkoly/wyklady/2025/wyklad-otwarty-ioa-9.05.25"),
             ("UAM: kratery na Morasku (po angielsku)", "https://amu.edu.pl/en/news-and-events/news/space-at-your-fingertips"),
                  ("Państwowy Instytut Geologiczny: rezerwat Meteoryt Morasko (położenie)", "https://geostanowiska.pgi.gov.pl/1406"),
         ],

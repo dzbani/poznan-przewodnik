@@ -88,7 +88,7 @@ THEATRE_SOURCES = [
     ("Teatr Polski: kontakt i kasa", "https://teatr-polski.pl/kontakt/"),
     ("Teatr Nowy: historia", "https://teatrnowy.pl/historia-teatru-nowego/"),
     ("Teatr Nowy: ceny i zasady kupna biletów (kasa)", "https://teatrnowy.pl/ceny-zasady-kupna-biletow/"),
-    ("dzieje.pl: 25 lat temu zmarł Tadeusz Łomnicki", "https://dzieje.pl/aktualnosci/25-lat-temu-zmarl-tadeusz-lomnicki"),
+    ("poznan.pl: Teatr Nowy (śmierć Tadeusza Łomnickiego w 1992 roku)", "https://www.poznan.pl/mim/wortals/wortal,704/teatry,poi,179,14/-,17934.html"),
     ("poznan.pl: Teatr Muzyczny", "https://www.poznan.pl/mim/main/teatry,poi,179/-,16031.html"),
     ("poznan.pl: Jak będzie wyglądał nowy Teatr Muzyczny", "https://www.poznan.pl/mim/info/news/jak-bedzie-wygladal-nowy-teatr-muzyczny,272160.html"),
     ("Teatr Muzyczny: strona teatru", "https://teatr-muzyczny.pl/"),

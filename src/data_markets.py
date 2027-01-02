@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Strona „Jarmarki świąteczne w Poznaniu” (jarmark-swiateczny.html) i jej wersja angielska
-(en/christmas-markets.html). Dane tylko ze stron organizatorów i PIK, sprawdzone MARKETS_CHECKED.
+(en/christmas-markets.html). Dane ze stron organizatorów i poznan.pl, sprawdzone MARKETS_CHECKED.
 Po zmianie polskiej części: zaktualizuj EN i uruchom python src/check_en.py --stamp-markets"""
 
 MARKETS_CHECKED = "07.12.2026"
@@ -13,14 +13,14 @@ PL = dict(
     lead="W Poznaniu działają dwa duże jarmarki bożonarodzeniowe: Betlejem Poznańskie w ścisłym centrum, na Placu Wolności i Starym Rynku (do 6 stycznia 2027), oraz Jarmark Świąteczny na Targach, przy dworcu Poznań Główny (zakończył się 20 grudnia 2026).",
     summary_h="W skrócie",
     summary=[
-        ("Plac Wolności (Betlejem Poznańskie)", "20 listopada 2026 – 6 stycznia 2027", "Stoiska czynne 11:00–21:00 (według PIK).", "plac-wolnosci"),
-        ("Stary Rynek (Betlejem Poznańskie)", "21 listopada 2026 – 6 stycznia 2027", "Godzin organizator nie podaje na stronie.", "stary-rynek"),
+        ("Plac Wolności (Betlejem Poznańskie)", "20 listopada 2026 – 6 stycznia 2027", "Stoiska czynne od 11:00 do 21:00, w piątki i soboty do 22:00 (według poznan.pl).", "plac-wolnosci"),
+        ("Stary Rynek (Betlejem Poznańskie)", "21 listopada 2026 – 6 stycznia 2027", "Stoiska czynne od 11:00 do 21:00, w piątki i soboty do 22:00 (według poznan.pl).", "stary-rynek"),
         ("Międzynarodowe Targi Poznańskie (Jarmark Świąteczny na Targach)", "14 listopada – 20 grudnia 2026 (zakończony)", "Wt–czw 15:00–21:00, pt–sob 11:00–22:00, nd 11:00–21:00, w poniedziałki nieczynne.", None),
     ],
     entry_note="Strony organizatorów nie podają biletu wstępu na teren jarmarków. Płatne są poszczególne atrakcje, np. karuzele i koło widokowe.",
     sections=[
         ("betlejem", "Betlejem Poznańskie: Plac Wolności i Stary Rynek", [
-            "Jarmark w centrum organizują Miasto Poznań, Międzynarodowe Targi Poznańskie i Anna Dorna Events. To jedyny jarmark, który miasto dopuszcza na Starym Rynku.",
+            "Jarmark w centrum organizują Miasto Poznań, Międzynarodowe Targi Poznańskie i Anna Dorna Events.",
             "Na stoiskach są ozdoby świąteczne, rękodzieło i jedzenie. Poznańskie Centrum Informacji Turystycznej wśród atrakcji Betlejem wymienia karuzelę, Młyńskie Koło Marzeń z widokiem na miasto, lodowisko, grzane wino i gorące kakao.",
         ]),
         ("program", "Program Betlejem do 6 stycznia (wybór)", [
@@ -64,7 +64,7 @@ PL = dict(
 
 SOURCES = [
     ("Betlejem Poznańskie (organizator): terminy i program 2026/27", "https://betlejempoznanskie.pl/"),
-    ("PIK Poznań: Jarmark Bożonarodzeniowy – Betlejem Poznańskie", "https://pik.poznan.pl/jarmark-bozonarodzeniowy-betlejem-poznanskie/"),
+    ("poznan.pl: Betlejem Poznańskie na Placu Wolności i Starym Rynku (godziny stoisk)", "https://www.poznan.pl/mim/info/news/betlejem-poznanskie-na-placu-wolnosci-i-starym-rynku,290840.html"),
     ("Jarmark Świąteczny na Targach (organizator)", "https://jarmark.poznan.pl/pl/"),
     ("Jarmark na Targach: atrakcje i ceny", "https://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/atrakcje-na-jarmarku/"),
     ("Jarmark na Targach: kalendarium wydarzeń", "https://jarmark.poznan.pl/pl/o-jarmarku/informacje-o-jarmarku/kalendarium-wydarzen/"),
@@ -79,14 +79,14 @@ EN = dict(
     lead="Poznań has two large Christmas markets: Betlejem Poznańskie (Poznań Bethlehem) right in the centre, on Plac Wolności and the Old Market Square (until 6 January 2027), and the Christmas Market at the Poznań International Fair, next to Poznań Główny station (ended on 20 December 2026).",
     summary_h="At a glance",
     summary=[
-        ("Plac Wolności (Betlejem Poznańskie)", "20 November 2026 – 6 January 2027", "Stalls open 11:00–21:00 (according to the city tourist information centre).", "plac-wolnosci"),
-        ("Old Market Square (Betlejem Poznańskie)", "21 November 2026 – 6 January 2027", "The organiser does not give opening hours on its website.", "stary-rynek"),
+        ("Plac Wolności (Betlejem Poznańskie)", "20 November 2026 – 6 January 2027", "Stalls open 11:00–21:00, until 22:00 on Fridays and Saturdays (according to poznan.pl).", "plac-wolnosci"),
+        ("Old Market Square (Betlejem Poznańskie)", "21 November 2026 – 6 January 2027", "Stalls open 11:00–21:00, until 22:00 on Fridays and Saturdays (according to poznan.pl).", "stary-rynek"),
         ("Poznań International Fair (Christmas Market at the fairgrounds)", "14 November – 20 December 2026 (ended)", "Tue–Thu 15:00–21:00, Fri–Sat 11:00–22:00, Sun 11:00–21:00, closed on Mondays.", None),
     ],
     entry_note="The organisers' websites do not mention an entrance ticket to the market grounds. Individual attractions, such as the carousels and the observation wheel, are paid.",
     sections=[
         ("betlejem", "Betlejem Poznańskie: Plac Wolności and the Old Market Square", [
-            "The market in the centre is organised by the City of Poznań, the Poznań International Fair and Anna Dorna Events. It is the only market the city allows on the Old Market Square.",
+            "The market in the centre is organised by the City of Poznań, the Poznań International Fair and Anna Dorna Events.",
             "The stalls sell Christmas decorations, crafts and food. The Poznań tourist information centre lists among the attractions a carousel, an observation wheel with a view of the city (Młyńskie Koło Marzeń), an ice rink, mulled wine and hot chocolate.",
         ]),
         ("program", "Betlejem programme until 6 January (selection)", [

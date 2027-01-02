@@ -11,7 +11,7 @@ RULES_EN = {
     "2026-10-05": dict(
         when="as of 5 October 2026",
         title="Betlejem Poznańskie 2026/27: known dates",
-        text="The fair on Plac Wolności opens on 20 November 2026 and the one on the Old Market Square on 21 November 2026. Both run until 6 January 2027. It is the only Christmas fair the city allows on the Old Market Square.",
+        text="The fair on Plac Wolności opens on 20 November 2026 and the one on the Old Market Square on 21 November 2026. Both run until 6 January 2027.",
         page=("calendar.html#betlejem", "Events calendar"),
         src="Betlejem Poznańskie (organiser)"),
     "2026-02-01": dict(
