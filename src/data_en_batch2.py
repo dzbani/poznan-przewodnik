@@ -98,7 +98,7 @@ EN_BATCH2 = {
         img_alt="The Imperial Castle in Poznań seen from above, with the clock tower",
         short="Wilhelm II's Neo-Romanesque residence from 1905–1910. Today the Zamek Culture Centre.",
         badge="Daily",
-        status=None,
+        status="The Zamek Culture Centre says it will be closed on Wednesday, 6 January 2027.",
         lead="The Imperial Castle was built in 1905–1910 as the residence of Wilhelm II, the last German emperor (poznan.pl counts the construction from 1904). It is a Neo-Romanesque building designed by Franz Schwechten, dominated by a 74-metre clock tower. After the damage of the Second World War the tower was lowered; poznan.pl gives either 20 or 30 m.",
         sections=[
             ("About the place", [
@@ -251,7 +251,7 @@ EN_BATCH2 = {
         ],
         hours=[("Park", "open to everyone"), ("Armament Museum (Mar–Oct)", "Tue–Sat 10:00–17:00, Sun 10:00–16:00"),
                ("Armament Museum (Nov–Feb)", "Tue–Sun 10:00–16:00"),
-               ("“Poznań” Army Museum", "Tue–Sun 10:00–16:00 (from 20 Jan 2026)"), ("Monday", "museums closed")],
+               ("“Poznań” Army Museum", "Tue–Sun 10:00–16:00 (from 20 Jan 2026)"), ("Monday", "museums closed"), ("6 January 2027", "museums closed")],
         tickets=[("Park", "free"), ("Armament Museum", "PLN 15, reduced PLN 10, children under 7 free"),
                  ("“Poznań” Army Museum", "PLN 10, reduced PLN 6"),
                  ("Combined ticket for both museums", "PLN 20, reduced PLN 12"), ("Tuesday", "museums free")],

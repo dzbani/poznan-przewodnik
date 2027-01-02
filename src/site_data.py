@@ -1754,3 +1754,41 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("wpe-dziekanowice", "ostrow-lednicki", "biskupin", "mppp-gniezno", "katedra-gniezno"):
         _a["checked"] = "02.01.2027"
+
+# Zamknięcia 6 stycznia 2027 według komunikatów instytucji, sprawdzone 2.01.2027.
+# Po 6.01 usunąć cały ten blok oraz w tłumaczeniach te same statusy (status=None) i wiersze „6 January 2027”.
+_WMN_0601 = ("WMN: okres świąteczno-noworoczny w oddziałach (komunikat)",
+             "https://www.wmn.poznan.pl/moje-aktualnosci/wielkopolskiego-muzeum-niepodleglosci-w-okresie-swiateczno-noworocznym/")
+_MILITARIUM_0601 = ("Według komunikatu z grudnia 2026 roku, wydanego jeszcze przez Wielkopolskie Muzeum Niepodległości, "
+                    "w środę 6 stycznia 2027 roku muzeum będzie nieczynne.")
+_STATUS_0601 = {
+    "muzeum-archeologiczne": ("Muzeum informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.",
+                              ("Muzeum Archeologiczne: przerwa świąteczna (komunikat)", "https://nowa.muzarp.poznan.pl/pl/aktualnosci/927")),
+    "genius-loci": ("Muzeum informuje, że w środę 6 stycznia 2027 roku rezerwat będzie nieczynny.",
+                    ("Genius Loci: przerwa świąteczna (komunikat)", "https://rezerwat.muzarp.poznan.pl/pl/aktualnosci/561")),
+    "muzeum-powstania": ("Muzeum informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.", _WMN_0601),
+    "muzeum-uzbrojenia": (_MILITARIUM_0601, _WMN_0601),
+    "muzeum-armii-poznan": (_MILITARIUM_0601, _WMN_0601),
+    "mppp-gniezno": ("Muzeum informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.",
+                     ("MPPP: Świąteczna przerwa w Muzeum (komunikat)", "https://www.muzeumgniezno.pl/aktualnosc,516,swiateczna-przerwa-w-muzeum.html")),
+    "zamek-cesarski": ("Centrum Kultury Zamek informuje, że w środę 6 stycznia 2027 roku będzie nieczynne.",
+                       ("CK Zamek: zwiedzanie i audioprzewodniki", "https://ckzamek.pl/podstrony/6071-zwiedzanie-zamku/")),
+}
+_GODZINY_0601 = {
+    "cytadela": (("6.01.2027", "muzea nieczynne"), _WMN_0601),
+    "palac-dzialynskich": (("6.01.2027", "czytelnia nieczynna"),
+                           ("PAN Biblioteka Kórnicka: godziny w okresie świąteczno-noworocznym (komunikat)",
+                            "https://www.bkpan.poznan.pl/informacje/godziny-otwarcia-biblioteki-w-okresie-swiateczno-noworocznym/")),
+}
+for _a in ATTRACTIONS:
+    if _a["slug"] in _STATUS_0601:
+        _text, _source = _STATUS_0601[_a["slug"]]
+        _a["status"] = ("warning", _text)
+    elif _a["slug"] in _GODZINY_0601:
+        _row, _source = _GODZINY_0601[_a["slug"]]
+        _a["hours"] = list(_a["hours"]) + [_row]
+    else:
+        continue
+    if _source[1] not in [_u for _, _u in _a["sources"]]:
+        _a["sources"] = list(_a["sources"]) + [_source]
+    _a["checked"] = "02.01.2027"

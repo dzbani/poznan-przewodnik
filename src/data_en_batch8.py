@@ -10,7 +10,7 @@ EN_BATCH8 = {
         img_alt="The building of the Museum of the Origins of the Polish State in Gniezno",
         short="A museum about the birth of the Piast state in Poland's first capital. Free admission on Sundays.",
         badge="Daily",
-        status=None,
+        status="The museum says it will be closed on Wednesday, 6 January 2027.",
         lead="The museum in Gniezno tells the story of the beginnings of the Polish state, the early Middle Ages and the history of the town. It became an independent museum in 1973, and its first main exhibition opened in 1983. A visit to the whole museum takes about an hour and a half.",
         sections=[
             ("About the museum", [
@@ -261,7 +261,7 @@ EN_BATCH8 = {
         img_alt="The entrance to the Armament Museum in Cytadela Park, with tanks and an aeroplane in front of the gate",
         short="Tanks, guns and aircraft within the walls of the former Fort Winiary on the Citadel. Free admission on Tuesdays.",
         badge="Tue free",
-        status=None,
+        status="According to a December 2026 notice, still issued by the Greater Poland Independence Museum, the museum will be closed on Wednesday, 6 January 2027.",
         lead="The Armament Museum is in Cytadela Park, in the remains of the 19th-century Fort Winiary. Since 1 January 2027 it and the “Poznań” Army Museum have formed an independent institution, the Militarium Citadel Museum in Poznań (before that it was a branch of the Greater Poland Independence Museum). It has a large collection of military equipment, including tanks and aircraft in the open air.",
         sections=[
             ("What to see", [
@@ -295,7 +295,7 @@ EN_BATCH8 = {
         img_alt="An information board and a brick gatepost with the “Muzeum Armii Poznań” sign, among the greenery of Cytadela Park",
         short="The 1939 combat trail of the “Poznań” Army in the casemates of Fort Winiary. Free admission on Tuesdays.",
         badge="Tue free",
-        status=None,
+        status="According to a December 2026 notice, still issued by the Greater Poland Independence Museum, the museum will be closed on Wednesday, 6 January 2027.",
         lead="The “Poznań” Army Museum is housed in the casemates of Fort Winiary in Cytadela Park. It tells the story of the “Poznań” Army, commanded in 1939 by Gen. Tadeusz Kutrzeba, and of the army of the Second Polish Republic in Greater Poland. Since 1 January 2027 it and the Armament Museum have formed an independent institution, the Militarium Citadel Museum in Poznań (before that it was a branch of the Greater Poland Independence Museum).",
         sections=[
             ("What to see", [

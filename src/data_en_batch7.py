@@ -7,7 +7,7 @@ EN_BATCH7 = {
         img_alt="A wooden model made of logs and stones in the exhibition of the Genius Loci Archaeological Reserve, beside a glass staircase",
         short="The original defensive rampart of a 10th-century stronghold on Ostrów Tumski.",
         badge="Sun free",
-        status=None,
+        status="The museum says the reserve will be closed on Wednesday, 6 January 2027.",
         lead="The Genius Loci reserve on Ostrów Tumski shows the excellently preserved structures of the defensive rampart of the Poznań stronghold from the 10th century. It is run by the Archaeological Museum and opened in 2012.",
         sections=[
             ("What to see", [
@@ -192,7 +192,7 @@ EN_BATCH7 = {
             ]),
         ],
         hours=[("Façade", "visible around the clock"), ("Reading room", "Mon–Wed and Fri 9 am–4 pm, Thu 9 am–7 pm"),
-               ("Secretariat", "Mon–Fri 9 am–4 pm")],
+               ("Secretariat", "Mon–Fri 9 am–4 pm"), ("6 January 2027", "reading room closed")],
         tickets=[("Viewing the façade", "free"), ("Reading room", "open to everyone")],
     ),
     "wzgorze-sw-wojciecha": dict(

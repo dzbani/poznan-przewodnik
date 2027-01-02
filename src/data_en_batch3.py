@@ -33,7 +33,7 @@ EN_BATCH3 = {
         img_alt="The neoclassical Guardhouse on the Old Market Square with flags on its façade",
         short="The story of the victorious uprising of 1918–1919 in the neoclassical Guardhouse on the square.",
         badge="Tue free",
-        status=None,
+        status="The museum says it will be closed on Wednesday, 6 January 2027.",
         lead="The Museum of the Greater Poland Uprising 1918–1919 is housed in the Guardhouse (Odwach) on the Old Market Square, in a building from 1787. The museum has been here since 2001. It used to be a branch of the Greater Poland Independence Museum, and since 1 January 2027 the institution has been called the Museum of the Greater Poland Uprising 1918–1919 in Poznań.",
         sections=[
             ("What to see", [
@@ -58,7 +58,7 @@ EN_BATCH3 = {
         img_alt="A carved Renaissance portal with a wrought-iron gate at the entrance to the Górka Palace, home of the Archaeological Museum",
         short="The prehistory of Greater Poland and ancient Egypt in the Renaissance Górka Palace.",
         badge="Tue free",
-        status=None,
+        status="The museum says it will be closed on Wednesday, 6 January 2027.",
         lead="The Archaeological Museum is housed in the Górka Palace on ul. Wodna, right next to the Old Market Square. Its origins go back to 1857, when the Museum of Polish and Slavic Antiquities in the Grand Duchy of Poznań was founded at the Poznań Society of Friends of Learning; from 1882 it was called the Mielżyński Museum. The museum opened in the rebuilt Górka Palace on 8 June 1968.",
         sections=[
             ("What to see", [
