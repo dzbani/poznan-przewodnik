@@ -252,12 +252,12 @@ PARKS = [
         short="Kratery po deszczu meteorytów sprzed ok. 5 tys. lat i Góra Moraska, najwyższe wzniesienie Poznania.",
         badge="Bezpłatnie",
         status=None,
-        lead="Rezerwat przyrody Meteoryt Morasko, utworzony w 1976 roku, leży na północnym skraju Poznania, przy granicy z Suchym Lasem. Chroni kratery, które według większości badaczy powstały po upadku żelaznych meteorytów około 5 tysięcy lat temu, oraz fragment lasu dębowo-grabowego.",
+        lead="Rezerwat przyrody Meteoryt Morasko, utworzony w 1976 roku, leży na północnym skraju Poznania i zajmuje ok. 55 hektarów. Chroni kratery, które powstały po upadku żelaznych meteorytów około 5 tysięcy lat temu, oraz fragment lasu dębowo-grabowego.",
         sections=[
             ("Kratery i meteoryty", [
-                "W rezerwacie jest sześć kraterów (Towarzystwo „Salamandra” podaje siedem). Największy ma około 90 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
-                "Pierwszy meteoryt znaleziono tu w 1914 roku. Kolejne odnajdywane są do dziś. W 2012 roku wykopano meteoryt o masie około 261 kg, największy znany w Polsce.",
-                "Poznań to jedno z nielicznych miast na świecie, które mają w swoich granicach kratery meteorytowe.",
+                "W rezerwacie jest siedem kraterów. Największy ma ok. 100 metrów średnicy i 11,5 metra głębokości, a część z nich wypełnia woda.",
+                "Pierwszy meteoryt znaleziono tu w 1914 roku, a kolejne odnajdywane są do dziś. W 2017 roku poza rezerwatem wydobyto meteoryt nazwany „Kruszynką”, który po oczyszczeniu waży 271 kg. To największy meteoryt znaleziony w Polsce.",
+                "Morasko to jedno z nielicznych miejsc na świecie, w których są i kratery, i meteoryty, które je utworzyły.",
             ]),
             ("Przyroda", [
                 "Większość rezerwatu porasta grąd, czyli las dębowo-grabowy. Wiosną kwitną tu m.in. lilia złotogłów, kopytnik i konwalia.",
@@ -277,7 +277,9 @@ PARKS = [
         credit="morasko",
         sources=[
             ("PTOP „Salamandra”: Rezerwat Meteoryt Morasko", "https://www.salamandra.org.pl/rezerwat/"),
-            ("Wikipedia: Rezerwat przyrody Meteoryt Morasko", "https://pl.wikipedia.org/wiki/Rezerwat_przyrody_Meteoryt_Morasko"),
+            ("Nauka w Polsce (PAP): meteoryt o wadze 271 kg", "https://naukawpolsce.pl/aktualnosci/news,28219,poznan-na-morasku-znaleziono-meteoryt-o-wadze-271-kg.html"),
+            ("Nauka w Polsce (PAP): największy w Polsce meteoryt i rezerwat", "https://naukawpolsce.pl/aktualnosci/news,28600,w-poznaniu-mozna-ogladac-najwiekszy-w-polsce-meteoryt.html"),
+            ("UAM: kratery na Morasku (po angielsku)", "https://amu.edu.pl/en/news-and-events/news/space-at-your-fingertips"),
         ],
     ),
     dict(
@@ -295,7 +297,7 @@ PARKS = [
             ]),
             ("Warto wiedzieć", [
                 "Przy polanie z górką rośnie okazały wiąz szypułkowy, przesadzony tu w 2002 roku z centrum Poznania.",
-                "Przy ścieżce jest śródleśny staw z polaną i ławkami. W lesie są też place zabaw.",
+                "Przy ścieżce jest śródleśny staw z polaną i ławkami. Na polanie z górką są też plac zabaw i siłownia zewnętrzna.",
                 "Parking jest przy ulicy Strzegomskiej. Rowerem można tu dojechać drogami rowerowymi, m.in. od strony stadionu.",
             ]),
         ],
@@ -306,7 +308,7 @@ PARKS = [
         credit="lasek-marcelinski",
         sources=[
             ("poznan.pl: Rowerem po Lasku Marcelińskim", "https://www.poznan.pl/mim/main/-,p,35473,35918,35919.html"),
-            ("Wikipedia: Lasek Marceliński", "https://pl.wikipedia.org/wiki/Lasek_Marceli%C5%84ski"),
+            ("Poznański Budżet Obywatelski 2019: oświetlenie polany (plac zabaw, siłownia)", "https://pbo2019.um.poznan.pl/i/pbo-2019/proposal/600-O%C5%9Bwietlenie__Lasek_Marceli%C5%84ski"),
         ],
     ),
 ]

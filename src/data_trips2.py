@@ -411,14 +411,15 @@ TRIPS2 = [
         lead="Park Krajobrazowy Puszcza Zielonka to jeden z największych kompleksów leśnych środkowej Wielkopolski, położony zaledwie kilka kilometrów na północny wschód od Poznania. Utworzono go w 1993 roku, ma 12 202 hektary, a leśny krajobraz jest tu poprzecinany jeziorami i rzekami.",
         sections=[
             ("Przyroda", [
-                "Teren parku w większości pokrywa las. Na jego terenie jest pięć rezerwatów przyrody: Jezioro Czarne, Jezioro Pławno, Klasztorne Modrzewie koło Dąbrówki Kościelnej, Las mieszany w Nadleśnictwie Łopuchówko oraz Żywiec dziewięciolistny.",
-                "Na terenie parku leżą liczne jeziora. Do najbardziej znanych należą Czarne, Pławno i Bolechowskie, inne źródła wymieniają też Kościołek, Leśne, Kamińskie i Miejskie. Ich liczba zależy od tego, jaką definicję zbiornika wodnego przyjąć. Płyną tu Warta, Trojanka i Struga Wierzenicka. Żyją tu jelenie, dziki, bobry, żurawie i ptaki drapieżne.",
+                "Lasy zajmują 78% parku. Jest w nim pięć rezerwatów przyrody: Jezioro Czarne, Jezioro Pławno, Klasztorne Modrzewie koło Dąbrówki Kościelnej, Las mieszany w Nadleśnictwie Łopuchówko oraz Żywiec dziewięciolistny.",
+                "Na terenie parku leżą liczne jeziora, a ich liczba zależy od tego, jaką definicję zbiornika wodnego przyjąć. Do najbardziej znanych należą Czarne, Pławno i Bolechowskie, a największe jest Jezioro Stęszewskie. Dwa główne cieki to Trojanka, która już poza parkiem łączy się z Wartą, i Dzwonówka. Żyją tu jelenie, dziki, bobry, żurawie i ptaki drapieżne.",
                 "Na terenie parku działa Leśny Zakład Doświadczalny, placówka badawcza Uniwersytetu Przyrodniczego w Poznaniu.",
             ]),
             ("Co zobaczyć", [
-                "Dziewiczą Górę (143 m n.p.m.), najwyższe wzniesienie w okolicach Poznania, z dostrzegalnią pożarową, z której widać puszczę i miasto.",
-                "Szlak Kościołów Drewnianych wokół Puszczy Zielonka: 12 zabytkowych świątyń w Kicinie, Wierzenicy, Uzarzewie, Węglewie, Sławnie, Łagiewnikach Kościelnych, Kiszkowie, Jabłkowie, Raczkowie, Skokach, Rejowcu i Długiej Goślinie. Perłą szlaku jest kościół św. Mikołaja w Wierzenicy, jeden z najstarszych w Wielkopolsce. Między Kicinem a Wierzenicą stoją też rzeźbione kapliczki Tajemnic Różańca.",
-                "Arboretum Leśne w Zielonce, ośrodek dydaktyczny uczelni przyrodniczej, oraz ścieżki dydaktyczne wokół Zielonki.",
+                "Dziewiczą Górę (143 m n.p.m.), najwyższe wzniesienie parku, z 40-metrową wieżą, która służy jako dostrzegalnia pożarowa i punkt widokowy na Poznań i okolice. Wejście (171 schodów) jest bezpłatne, a godziny zależą od sezonu, więc przed wyjazdem sprawdź je na stronie Nadleśnictwa Łopuchówko.",
+                "Szlak Kościołów Drewnianych wokół Puszczy Zielonka: 12 zabytkowych świątyń w Kicinie, Wierzenicy, Uzarzewie, Węglewie, Sławnie, Łagiewnikach Kościelnych, Kiszkowie, Jabłkowie, Raczkowie, Skokach, Rejowcu i Długiej Goślinie. Kościół św. Mikołaja w Wierzenicy należy do dziesięciu najstarszych drewnianych kościołów w Wielkopolsce, a jego nawa i prezbiterium pochodzą sprzed 1589 roku. Między Kicinem a Wierzenicą stoją też rzeźbione kapliczki Tajemnic Różańca.",
+                "Arboretum Leśne w Zielonce, prowadzone przez Leśny Zakład Doświadczalny w Murowanej Goślinie: na 86 hektarach rosną kolekcje drzew, krzewów i roślin zielnych, a spacerować można tylko po 23-hektarowej części parkowej.",
+                "Ścieżkę edukacyjną o roślinności wokół Jeziora Zielonka.",
             ]),
             ("Warto wiedzieć", [
                 "Teren parku jest ogólnodostępny, a wstęp bezpłatny. W parku są oznakowane trasy rowerowe.",
@@ -435,10 +436,13 @@ TRIPS2 = [
             ("Komunikacja", "Połączenie z Poznania sprawdź w wyszukiwarce tras (link powyżej)."),
         ]),
         sources=[("ZPKWW: Park Krajobrazowy Puszcza Zielonka", "https://zpkww.pl/parki/park-krajobrazowy-puszcza-zielonka/informacje-ogolne/"),
-                 ("Wikipedia: Park Krajobrazowy Puszcza Zielonka", "https://pl.wikipedia.org/wiki/Park_Krajobrazowy_Puszcza_Zielonka"),
+                 ("ZPKWW: położenie i krajobraz parku", "https://zpkww.pl/parki/park-krajobrazowy-puszcza-zielonka/polozenie-i-krajobraz/"),
+                 ("ZPKWW: walory przyrodnicze parku", "https://zpkww.pl/parki/park-krajobrazowy-puszcza-zielonka/walory-przyrodnicze/"),
+                 ("ZPKWW: warto zobaczyć (kościół w Wierzenicy, arboretum)", "https://zpkww.pl/parki/park-krajobrazowy-puszcza-zielonka/warto-zobaczyc/"),
+                 ("ZPKWW: przewodnik „Puszcza Zielonka i okolice” (PDF)", "https://www.zpkww.pl/wp-content/uploads/2018/11/Przewodnik-Puszcza-Zielonka-i-okolice_Bogucki-Wyd-Naukowe.pdf"),
+                 ("Nadleśnictwo Łopuchówko: wieża widokowa na Dziewiczej Górze", "https://lopuchowko.poznan.lasy.gov.pl/wieza-widokowa-na-dziewiczej-gorze"),
                  ("Region Wielkopolska: Park Krajobrazowy Puszcza Zielonka", "https://regionwielkopolska.pl/en/katalog-obiektow/the-puszcza-zielonka-landscape-park/"),
-                 ("Visit Poznań: Szlak Kościołów Drewnianych wokół Puszczy Zielonki (lista 12 kościołów)", "https://visitpoznan.pl/szlak-kosciolow-drewnianych-wokol-puszczy-zielonki"),
-                 ("Wielkopolska Ciekawie: kościoły drewniane Puszczy Zielonki (Droga Różańcowa)", "https://wielkopolskaciekawie.pl/wycieczki/puszcza-zielonka-atrakcje-koscioly-drewniane/")],
+                 ("Visit Poznań: Szlak Kościołów Drewnianych wokół Puszczy Zielonki (lista 12 kościołów)", "https://visitpoznan.pl/szlak-kosciolow-drewnianych-wokol-puszczy-zielonki")],
     ),
     dict(
         slug="czmoniec-bobrowy-szlak", cat="wycieczki", name="Wieża widokowa i Bobrowy Szlak w Czmońcu",

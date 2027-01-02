@@ -20,7 +20,7 @@ EN_BATCH12 = {
             ]),
             ("Good to know", [
                 "By the clearing with the hill grows an imposing English elm, transplanted here in 2002 from the centre of Poznań.",
-                "By the trail there is a pond in the forest with a clearing and benches. There are also playgrounds in the forest.",
+                "By the trail there is a pond in the forest with a clearing and benches. The clearing with the hill also has a playground and an outdoor gym.",
                 "The car park is on ul. Strzegomska. You can get here by bike along cycle routes, among others from the stadium side.",
             ]),
         ],

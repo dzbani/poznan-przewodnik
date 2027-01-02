@@ -1181,17 +1181,17 @@ MORE = [
         sections=[
             ("O parku", [
                 "To park w stylu angielskim. Rośnie tu około 3000 drzew i 12 000 krzewów, obok gatunków rodzimych także egzotyczne, m.in. choina kanadyjska, cypryśnik błotny i daglezja.",
-                "Spiętrzona Bogdanka tworzy Stawy Sołackie o nieregularnych brzegach.",
+                "Na Bogdance, przepływającej przez cały park, leżą Stawy Sołackie.",
                 "Od 1983 roku park jest wpisany do rejestru zabytków razem z willową dzielnicą Sołacz.",
             ]),
             ("Co zobaczyć", [
                 "Stawy, mostki i wodospad na Bogdance.",
                 "Zieloną wiatę tramwajową przy ulicy Małopolskiej z 1913 roku, kiedy do Sołacza dojechał tramwaj.",
                 "Rzeźbę „Dwie kobiety” Sylwestra Ambroziaka z 2008 roku.",
-                "Budynek z 1912 roku, w którym po remoncie w 2022 roku działa hotel z restauracją Port Sołacz.",
+                "Budynek z Wystawy Wschodnioniemieckiej z 1911 roku, przeniesiony do parku w 1912 roku, w którym po remoncie w 2022 roku działa hotel z restauracją Port Sołacz.",
             ]),
             ("Warto wiedzieć", [
-                "W parku są place zabaw i alejki spacerowe. Można tu spotkać m.in. mandarynki i dzięcioły.",
+                "W parku są alejki spacerowe, ławki i plac zabaw.",
             ]),
         ],
         address="Park Sołacki, 60-631 Poznań",
@@ -1201,7 +1201,8 @@ MORE = [
         credit="park-solacki",
         sources=[("poznan.pl: Park Sołacki – zieleń z ponad 100-letnią historią", "https://www.poznan.pl/mim/info/news/park-solacki-zielen-z-ponad-100-letnia-historia,265390.html"),
                  ("Rada Osiedla Sołacz: Na Sołaczu (wpis do rejestru zabytków)", "https://solacz.poznan.pl/solacz/"),
-                 ("Wikipedia: Park Sołacki", "https://pl.wikipedia.org/wiki/Park_Sołacki")],
+                 ("poznan.pl: Park Sołacki (styl, drzewa, stawy)", "https://poznan.pl/mim/uefaeuro2012/park-solacki,p,20892,20910,21828.html"),
+                 ("Poznański Budżet Obywatelski: rozbudowa placu zabaw w parku (PDF)", "https://budzet.um.poznan.pl/pbo2018/wp-content/uploads/2017/09/Stan-realizacji-II-kwarta%C5%82-2017-25.09.pdf")],
     ),
     dict(
         slug="trakt-krolewsko-cesarski", cat="zabytki", name="Trakt Królewsko-Cesarski",
@@ -1548,7 +1549,7 @@ def _source_tier(_url):
     if _h in ("pl.wikipedia.org", "en.wikipedia.org", "dzieje.pl", "poznan.tvp.pl", "turturi.com", "woia.pl"):
         return 2
     if _h in ("poznan.pl", "kultura.poznan.pl", "visitpoznan.pl", "regionwielkopolska.pl", "ztm.poznan.pl", "mpk.poznan.pl", "bracz.edu.pl",
-              "sm.poznan.pl", "poznan.uw.gov.pl", "solacz.poznan.pl"):
+              "sm.poznan.pl", "poznan.uw.gov.pl", "solacz.poznan.pl", "pbo2019.um.poznan.pl", "budzet.um.poznan.pl"):
         return 1
     return 0
 for _a in ATTRACTIONS:
@@ -1712,3 +1713,8 @@ for _a in ATTRACTIONS:
         _a["hours"] = list(_a["hours"]) + [("6.01.2027", "nieczynne")]
     if _a["cat"] == "wycieczki":
         _a["checked"] = "01.01.2027"
+
+# Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 1: przyroda), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("puszcza-zielonka", "wpn", "morasko", "jezioro-kierskie", "lasek-marcelinski", "park-wilsona", "fontanna-park-wilsona", "park-solacki"):
+        _a["checked"] = "02.01.2027"

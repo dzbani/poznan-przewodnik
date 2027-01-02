@@ -218,14 +218,15 @@ EN_BATCH6 = {
         lead="The Zielonka Forest Landscape Park is one of the largest forest complexes of central Greater Poland, only a few kilometres north-east of Poznań. It was established in 1993, covers 12,202 hectares, and its forest landscape is crossed by lakes and rivers.",
         sections=[
             ("Nature", [
-                "Most of the park is covered with forest. There are five nature reserves on its territory: Lake Czarne, Lake Pławno, Klasztorne Modrzewie near Dąbrówka Kościelna, the Mixed Forest in the Łopuchówko Forest District, and Żywiec dziewięciolistny (the nine-leaved toothwort).",
-                "Numerous lakes lie in the park. The best known are Czarne, Pławno and Bolechowskie, and other sources also list Kościołek, Leśne, Kamińskie and Miejskie. Their number depends on how a body of water is defined. The Warta, the Trojanka and the Struga Wierzenicka flow through it. Deer, wild boar, beavers, cranes and birds of prey live here.",
+                "Forests cover 78% of the park. There are five nature reserves on its territory: Lake Czarne, Lake Pławno, Klasztorne Modrzewie near Dąbrówka Kościelna, the Mixed Forest in the Łopuchówko Forest District, and Żywiec dziewięciolistny (the nine-leaved toothwort).",
+                "Numerous lakes lie in the park, and their number depends on how a body of water is defined. The best known are Czarne, Pławno and Bolechowskie, and the largest is Lake Stęszewskie. The two main watercourses are the Trojanka, which joins the Warta outside the park, and the Dzwonówka. Deer, wild boar, beavers, cranes and birds of prey live here.",
                 "The park is home to the Forest Experimental Station (Leśny Zakład Doświadczalny), a research facility of the Poznań University of Life Sciences.",
             ]),
             ("What to see", [
-                "Dziewicza Góra (143 m above sea level), the highest elevation near Poznań, with a fire lookout from which you can see the forest and the city.",
-                "The Trail of Wooden Churches around the Zielonka Forest: 12 historic churches in Kicin, Wierzenica, Uzarzewo, Węglewo, Sławno, Łagiewniki Kościelne, Kiszkowo, Jabłkowo, Raczkowo, Skoki, Rejowiec and Długa Goślina. The jewel of the trail is the church of St Nicholas in Wierzenica, one of the oldest in Greater Poland. Between Kicin and Wierzenica there are also carved wayside shrines of the Mysteries of the Rosary.",
-                "The Forest Arboretum in Zielonka, an educational centre of a natural sciences university, and educational paths around Zielonka.",
+                "Dziewicza Góra (143 m above sea level), the highest point of the park, with a 40 m tower that serves as a fire lookout and a viewpoint over Poznań and the surroundings. Entry (171 steps) is free, and opening hours vary with the season, so check them on the website of the Łopuchówko Forest District before you go.",
+                "The Trail of Wooden Churches around the Zielonka Forest: 12 historic churches in Kicin, Wierzenica, Uzarzewo, Węglewo, Sławno, Łagiewniki Kościelne, Kiszkowo, Jabłkowo, Raczkowo, Skoki, Rejowiec and Długa Goślina. The church of St Nicholas in Wierzenica is one of the ten oldest wooden churches in Greater Poland, and its nave and chancel date from before 1589. Between Kicin and Wierzenica there are also carved wayside shrines of the Mysteries of the Rosary.",
+                "The Forest Arboretum in Zielonka, run by the Forest Experimental Station in Murowana Goślina: collections of trees, shrubs and herbaceous plants grow on 86 hectares, and visitors can walk only in the 23-hectare park section.",
+                "An educational path about the plants around Lake Zielonka.",
             ]),
             ("Good to know", [
                 "The park is open to everyone and admission is free. There are marked cycle routes in the park.",

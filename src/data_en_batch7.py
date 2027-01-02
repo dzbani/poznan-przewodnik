@@ -304,23 +304,24 @@ EN_BATCH7 = {
     ),
     "park-wilsona": dict(
         name="Wilson Park",
-        img_alt="The Wilson Monument and flowers in Wilson Park",
-        short="The former first botanical garden of Poznań, with the Wilson Monument, a concert shell and the Palm House.",
+        img_alt="The sculpture “Perseus and Andromeda”, the concert shell and flowers in Wilson Park",
+        short="Poznań's oldest public park, once a botanical garden, with a concert shell, the Perseus sculpture and the Palm House.",
         badge="Free",
         status=None,
-        lead="Wilson Park in Łazarz began as Poznań's first botanical garden. It was founded in 1902 and completed in 1904 to a design by Hermann Kube. It covers 7.2 hectares.",
+        lead="Wilson Park in Łazarz is the oldest public park in Poznań. It began as a tree nursery set up by the City Beautification Society in 1834, and in 1902–1904 a botanical garden was laid out here to a design by Hermann Kube. The park covers 7.2 hectares.",
         sections=[
             ("History", [
-                "As early as 1834 the City Beautification Society set up a tree nursery here. The botanical garden operated until 1925.",
+                "The botanical garden operated here until the mid-1920s. When a new garden opened on ul. Dąbrowskiego, the park was named after Woodrow Wilson.",
                 "In 1951–1990 the park bore the name of Marcin Kasprzak. In 1990 it returned to the name of the US president Woodrow Wilson, who helped Poland regain independence in 1918.",
-                "In 1931 the Wilson Monument was unveiled here, carved by Gutzon Borglum, the creator of the sculptures on Mount Rushmore.",
+                "In 1931 the Wilson Monument by Gutzon Borglum, the creator of the sculptures on Mount Rushmore, was unveiled here, funded by Ignacy Jan Paderewski. The Nazis destroyed it, and since 1994 a bust of the president by Zofia Trzcińska-Kamińska has stood by the entrance.",
             ]),
             ("What to see", [
-                "A concrete concert shell from 1936.",
+                "A masonry concert shell from 1936.",
                 "The sculpture “Perseus and Andromeda” of 1891, moved to the park in 1956.",
                 "The Poznań Palm House, currently closed for rebuilding.",
             ]),
         ],
+        address="Łazarz, by ul. Głogowska and ul. Matejki, Poznań",
         hours=[("Park", "daily 5:00–22:00")],
         tickets=[("Admission", "free")],
     ),
@@ -353,12 +354,12 @@ EN_BATCH7 = {
         short="Craters left by a meteorite shower about 5,000 years ago and Morasko Hill, Poznań's highest elevation.",
         badge="Free",
         status=None,
-        lead="The Morasko Meteorite nature reserve, established in 1976, lies on the northern edge of Poznań, by the border with Suchy Las. It protects craters that, according to most researchers, were formed by the fall of iron meteorites about 5,000 years ago, and a fragment of oak-hornbeam forest.",
+        lead="The Morasko Meteorite nature reserve, established in 1976, lies on the northern edge of Poznań and covers about 55 hectares. It protects craters formed by the fall of iron meteorites about 5,000 years ago, and a fragment of oak-hornbeam forest.",
         sections=[
             ("Craters and meteorites", [
-                "There are six craters in the reserve (the “Salamandra” society gives seven). The largest is about 90 metres across and 11.5 metres deep, and some of them are filled with water.",
-                "The first meteorite was found here in 1914. More are found to this day. In 2012 a meteorite of about 261 kg was dug up, the largest known in Poland.",
-                "Poznań is one of the few cities in the world that have meteorite craters within their boundaries.",
+                "There are seven craters in the reserve. The largest is about 100 metres across and 11.5 metres deep, and some of them are filled with water.",
+                "The first meteorite was found here in 1914, and more are found to this day. In 2017 a meteorite nicknamed “Kruszynka” (“the crumb”) was dug up outside the reserve; after cleaning it weighs 271 kg and is the largest meteorite found in Poland.",
+                "Morasko is one of the few places in the world that have both the craters and the meteorites that made them.",
             ]),
             ("Nature", [
                 "Most of the reserve is covered by grąd, that is, oak-hornbeam forest. In spring martagon lily, asarabacca and lily of the valley, among others, bloom here.",

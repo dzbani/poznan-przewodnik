@@ -79,7 +79,7 @@ FINAL = [
         short="Największe jezioro Poznania: żeglarstwo, kąpieliska i 12 km brzegu do spacerów.",
         badge="Bezpłatnie",
         status=None,
-        lead="Jezioro Kierskie to wydłużona rynna ciągnąca się od Krzyżownik do Kiekrza, długa na około 4,5 km i szeroka na kilkaset metrów. Ma 285 hektarów powierzchni i 37,6 metra głębokości.",
+        lead="Jezioro Kierskie to wydłużona rynna ciągnąca się od Krzyżownik do Kiekrza, o długości 4,8 km. Ma 285 hektarów powierzchni i do 37,6 metra głębokości. To największe naturalne jezioro w granicach Poznania.",
         sections=[
             ("Co tu robić", [
                 "Żeglować. W 1933 roku w Kiekrzu powstał Jacht Klub Wielkopolski, a dziś przystanie ma tu kilkanaście klubów żeglarskich.",
@@ -89,7 +89,6 @@ FINAL = [
             ]),
             ("Warto wiedzieć", [
                 "Niedaleko, w Krzyżownikach, znajduje się Przeciwatomowy Schron i Galeria Plakatu.",
-                "Źródła podają różne wymiary jeziora. Portal miasta pisze o długości 4,8 km i szerokości 2,1 km, inne źródła o około 4,5 km długości i szerokości do 0,8 km. Szerokość 2,1 km nie pasuje do powierzchni 285 ha, dlatego w opisie przyjęliśmy mniejsze wartości.",
             ]),
         ],
         address="Jezioro Kierskie, Poznań-Kiekrz 60-480",
@@ -98,7 +97,7 @@ FINAL = [
         phone=None, www=("poznan.pl", P + "jeziora,poi,2574/jezioro-kierskie,41236.html"),
         credit="jezioro-kierskie",
         sources=[("poznan.pl: Jezioro Kierskie", P + "jeziora,poi,2574/jezioro-kierskie,41236.html"),
-                 ("Wikipedia: Jezioro Kierskie", "https://pl.wikipedia.org/wiki/Jezioro_Kierskie")],
+                 ("poznan.pl: Poznań lakes (po angielsku)", "https://poznan.pl/mim/turystyka/en/-,p,673.html")],
     ),
     dict(
         slug="jezioro-strzeszynskie", cat="przyroda", name="Jezioro Strzeszyńskie",
@@ -180,31 +179,31 @@ FINAL = [
     ),
     dict(
         slug="park-wilsona", cat="przyroda", name="Park Wilsona",
-        img="park-wilsona", img_alt="Pomnik Wilsona i kwiaty w Parku Wilsona",
-        short="Dawny pierwszy ogród botaniczny Poznania, z pomnikiem Wilsona, muszlą koncertową i Palmiarnią.",
+        img="park-wilsona", img_alt="Rzeźba „Perseusz i Andromeda”, muszla koncertowa i kwiaty w Parku Wilsona",
+        short="Najstarszy publiczny park Poznania, dawny ogród botaniczny, z muszlą koncertową, rzeźbą Perseusza i Palmiarnią.",
         badge="Bezpłatnie",
         status=None,
-        lead="Park Wilsona na Łazarzu powstał jako pierwszy ogród botaniczny Poznania. Założono go w 1902 roku i ukończono w 1904 roku według projektu Hermanna Kube. Ma 7,2 hektara.",
+        lead="Park Wilsona na Łazarzu to najstarszy publiczny park Poznania. Zaczęło się od szkółki drzew, którą w 1834 roku założyło Towarzystwo Upiększania Miasta, a w latach 1902–1904 według projektu Hermanna Kube urządzono tu ogród botaniczny. Park ma 7,2 hektara.",
         sections=[
             ("Historia", [
-                "Już w 1834 roku Towarzystwo Upiększania Miasta założyło tu szkółkę drzew. Ogród botaniczny działał do 1925 roku.",
+                "Ogród botaniczny działał tu do połowy lat 20. XX wieku. Gdy nowy ogród otwarto przy ulicy Dąbrowskiego, park otrzymał imię Woodrowa Wilsona.",
                 "W latach 1951–1990 park nosił imię Marcina Kasprzaka. W 1990 roku wrócił do imienia prezydenta USA Woodrowa Wilsona, który przyczynił się do odzyskania przez Polskę niepodległości w 1918 roku.",
-                "W 1931 roku odsłonięto tu pomnik Wilsona dłuta Gutzona Borgluma, twórcy rzeźb na Mount Rushmore.",
+                "W 1931 roku odsłonięto tu pomnik Wilsona dłuta Gutzona Borgluma, twórcy rzeźb na Mount Rushmore, ufundowany przez Ignacego Jana Paderewskiego. Hitlerowcy go zniszczyli, a od 1994 roku przy wejściu stoi popiersie prezydenta autorstwa Zofii Trzcińskiej-Kamińskiej.",
             ]),
             ("Co zobaczyć", [
-                "Betonową muszlę koncertową z 1936 roku.",
+                "Murowaną muszlę koncertową z 1936 roku.",
                 "Rzeźbę „Perseusz i Andromeda” z 1891 roku, przeniesioną do parku w 1956 roku.",
                 "Palmiarnię Poznańską, obecnie zamkniętą z powodu przebudowy.",
             ]),
         ],
-        address="ul. Śniadeckich 30, 61-001 Poznań",
+        address="Łazarz, przy ul. Głogowskiej i ul. Matejki, Poznań",
         hours=[("Park", "codziennie 5:00–22:00")],
         tickets=[("Wstęp", "bezpłatnie")],
         phone=None, www=("palmiarnia.poznan.pl", "https://palmiarnia.poznan.pl/park-wilsona/godziny-otwarcia/"),
         credit="park-wilsona",
         sources=[("Palmiarnia Poznańska: godziny otwarcia Parku Wilsona", "https://palmiarnia.poznan.pl/park-wilsona/godziny-otwarcia/"),
                  ("poznan.pl: Park Thomasa Woodrowa Wilsona", "https://www.poznan.pl/mim/turystyka/-,p,112,142.html"),
-                 ("Wikipedia: Park Wilsona w Poznaniu", "https://pl.wikipedia.org/wiki/Park_Wilsona_w_Poznaniu")],
+                 ("poznan.pl: Park Wilsona – zabytek w sercu miasta", "https://www.poznan.pl/mim/info/news/park-wilsona-zabytek-w-sercu-miasta,265680.html")],
     ),
     dict(
         slug="park-chopina", cat="przyroda", name="Park Chopina",

@@ -39,7 +39,7 @@ EN_BATCH8 = {
         short="Forests, lakes and glacial hills just outside Poznań, with the ruins of a small castle on an island in Lake Góreckie. Free entry.",
         badge="Free",
         status=None,
-        lead="The Greater Poland National Park was established on 16 April 1957 south of Poznań, between Luboń, Stęszew and Mosina. It covers about 7,584 hectares (75.84 km²). Its initiator, Prof. Adam Wodziczko, called the area a museum of glacial landforms and a living museum of nature.",
+        lead="The Greater Poland National Park was established by a regulation of 16 April 1957. It lies about 15 km south of Poznań and covers 7,584 hectares (75.84 km²). The idea of creating it was put forward in 1922 by Prof. Adam Wodziczko, who called the area a museum of glacial landforms and a living museum of nature.",
         sections=[
             ("Nature", [
                 "The park protects a landscape shaped by the ice sheet: moraines, eskers, dunes and ribbon lakes. The Bukowsko-Mosiński Esker is 37 km long, the longest in Poland. In 18 strict-protection areas with a total area of 260 hectares nature develops without human interference.",
@@ -52,7 +52,7 @@ EN_BATCH8 = {
             ]),
             ("Good to know", [
                 "There is no charge for entering the park. Only the Natural History Museum is paid.",
-                "The park is visited by as many as about 1.2 million people a year.",
+                "More than a million tourists visit the park every year.",
                 "There are 9 car parks in the park. Eight are paid (parking meter or app), and the car park by Trzcielińskie Bagno is free.",
                 "The park website gives two dates for the start of Sunday opening of the museum: 1 March (home page) and 1 April (museum page). Before a Sunday in March, call: +48 61 898 23 00.",
             ]),
@@ -62,7 +62,7 @@ EN_BATCH8 = {
                ("Museum, Sundays 1 Apr–30 Sep", "11:00–18:00"), ("Museum, Saturdays and Sundays in winter", "closed")],
         tickets=[("Entry to the park", "free"), ("Natural History Museum", "PLN 10, reduced PLN 5")],
         getting=[("Train", "The nearest station to the park's headquarters is Puszczykówko on the Poznań–Wrocław line. From the station you walk along ul. Dworcowa towards Jeziory."),
-                 ("Trails from stations", "From Puszczykowo station the red and yellow trails begin, from Stęszew station the green and blue ones, and through Mosina station runs the blue trail linking the park with the Rogalin Landscape Park."),
+                 ("Walking trails", "The 11.4 km Bernard Chrzanowski trail runs from Puszczykowo to Puszczykówko, the 12.1 km Cyryl Ratajski trail from Mosina to Stęszew, and the 9.15 km Tadeusz Smoluchowski trail from Trzebaw-Rosnówko station to Szreniawa station."),
                  ("Car", "To Jeziory along county road no. 2495 (Komorniki – Jeziory – Puszczykowo).")],
     ),
     "szreniawa": dict(

@@ -39,17 +39,17 @@ EN_BATCH11 = {
         sections=[
             ("About the park", [
                 "It is a park in the English style. About 3,000 trees and 12,000 shrubs grow here, including exotic species as well as native ones, among them the Canadian hemlock, the bald cypress and the Douglas fir.",
-                "The dammed Bogdanka forms the Sołacz Ponds with irregular shores.",
+                "The Sołacz Ponds lie on the Bogdanka, which flows through the whole park.",
                 "Since 1983 the park has been entered in the register of monuments together with the villa district of Sołacz.",
             ]),
             ("What to see", [
                 "Ponds, little bridges and a waterfall on the Bogdanka.",
                 "A green tram shelter on ul. Małopolska from 1913, when the tram reached Sołacz.",
                 "The sculpture “Two Women” by Sylwester Ambroziak of 2008.",
-                "A building of 1912 in which, after renovation in 2022, a hotel with the Port Sołacz restaurant operates.",
+                "A building from the East German Exhibition of 1911, moved to the park in 1912, in which a hotel with the Port Sołacz restaurant has operated since its renovation in 2022.",
             ]),
             ("Good to know", [
-                "The park has playgrounds and walking paths. You may meet, among others, mandarin ducks and woodpeckers.",
+                "The park has walking paths, benches and a playground.",
             ]),
         ],
         address="Sołacki Park, 60-631 Poznań",
@@ -62,7 +62,7 @@ EN_BATCH11 = {
         short="Poznań's largest lake: sailing, bathing areas and 12 km of shore for walks.",
         badge="Free",
         status=None,
-        lead="Lake Kierskie is an elongated channel stretching from Krzyżowniki to Kiekrz, about 4.5 km long and several hundred metres wide. It covers 285 hectares and is 37.6 metres deep.",
+        lead="Lake Kierskie is an elongated channel stretching from Krzyżowniki to Kiekrz, 4.8 km long. It covers 285 hectares and is up to 37.6 metres deep. It is the largest natural lake within Poznań.",
         sections=[
             ("What to do here", [
                 "Sail. The Greater Poland Yacht Club was founded in Kiekrz in 1933, and today a dozen or so sailing clubs have marinas here.",
@@ -72,7 +72,6 @@ EN_BATCH11 = {
             ]),
             ("Good to know", [
                 "Not far away, in Krzyżowniki, is the Nuclear Shelter and Poster Gallery.",
-                "Sources give different dimensions of the lake. The city portal gives a length of 4.8 km and a width of 2.1 km, while other sources give a length of about 4.5 km and a width of up to 0.8 km. A width of 2.1 km does not fit an area of 285 ha, so in this description we have used the smaller values.",
             ]),
         ],
         address="Lake Kierskie, Poznań-Kiekrz 60-480",

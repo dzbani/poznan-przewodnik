@@ -399,6 +399,7 @@ EN_BATCH13 = {
                 "The fountain has the shape of an eight-armed star, and water spurts from its centre. In the evening it is lit with coloured lights.",
             ]),
         ],
+        address="Wilson Park, Łazarz, by ul. Głogowska and ul. Matejki, Poznań",
         hours=[("Park", "daily 5:00–22:00")],
         tickets=FREE,
     ),

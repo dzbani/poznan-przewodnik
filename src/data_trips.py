@@ -319,7 +319,7 @@ TRIPS = [
         short="Lasy, jeziora i polodowcowe wzgórza tuż za Poznaniem, z ruinami zameczku na wyspie Jeziora Góreckiego. Wstęp bezpłatny.",
         badge="Bezpłatnie",
         status=None,
-        lead="Wielkopolski Park Narodowy powstał 16 kwietnia 1957 roku na południe od Poznania, między Luboniem, Stęszewem a Mosiną. Ma ok. 7584 hektarów (75,84 km²). Jego inicjator, prof. Adam Wodziczko, nazwał ten teren muzeum form polodowcowych i żywym muzeum przyrody.",
+        lead="Wielkopolski Park Narodowy utworzono rozporządzeniem z 16 kwietnia 1957 roku. Leży ok. 15 km na południe od Poznania i zajmuje 7584 hektary (75,84 km²). Z ideą jego powstania wystąpił w 1922 roku prof. Adam Wodziczko, który nazwał ten teren muzeum form polodowcowych i żywym muzeum przyrody.",
         sections=[
             ("Przyroda", [
                 "Park chroni krajobraz ukształtowany przez lądolód: moreny, ozy, wydmy i jeziora rynnowe. Oz Bukowsko-Mosiński ma 37 km długości, najwięcej w Polsce. W 18 obszarach ochrony ścisłej o łącznej powierzchni 260 hektarów przyroda rozwija się bez ingerencji człowieka.",
@@ -332,7 +332,7 @@ TRIPS = [
             ]),
             ("Warto wiedzieć", [
                 "Za wejście na teren parku nie pobiera się opłat. Płatne jest tylko Muzeum Przyrodnicze.",
-                "Park odwiedza rocznie nawet około 1,2 mln osób.",
+                "Park odwiedza co roku ponad milion turystów.",
                 "W parku jest 9 parkingów. Osiem jest płatnych (parkometr lub aplikacja), a bezpłatny jest parking przy Trzcielińskim Bagnie.",
                 "Strona parku podaje dwie daty początku niedzielnego otwarcia muzeum: 1 marca (strona główna) i 1 kwietnia (podstrona muzeum). Przed marcową niedzielą zadzwoń: 61 898 23 00.",
             ]),
@@ -345,7 +345,7 @@ TRIPS = [
         credit="wpn",
         trip=dict(lat=52.26984, lon=16.79714, getting=[
             ("Pociąg", "Najbliżej siedziby parku jest stacja Puszczykówko na linii Poznań–Wrocław. Z dworca idzie się ulicą Dworcową w stronę Jezior."),
-            ("Szlaki od stacji", "Ze stacji Puszczykowo zaczynają się szlaki czerwony i żółty, ze stacji Stęszew zielony i niebieski, a przez stację Mosina prowadzi szlak niebieski łączący park z Rogalińskim Parkiem Krajobrazowym."),
+            ("Szlaki piesze", "Z Puszczykowa do Puszczykówka prowadzi 11,4-kilometrowa trasa im. Bernarda Chrzanowskiego, z Mosiny do Stęszewa 12,1-kilometrowa trasa im. Cyryla Ratajskiego, a od stacji Trzebaw-Rosnówko do stacji Szreniawa trasa im. Tadeusza Smoluchowskiego (9,15 km)."),
             ("Samochód", "Do Jezior drogą powiatową nr 2495 (Komorniki – Jeziory – Puszczykowo)."),
         ]),
         sources=[("WPN: informacje o biletach (wstęp bezpłatny)", "https://wpn.gov.pl/informacje-o-biletach"),
@@ -354,8 +354,13 @@ TRIPS = [
                  ("WPN: atrakcje turystyczne", "https://wpn.gov.pl/atrakcje-turystyczne"),
                  ("WPN: ścieżki edukacyjne", "https://wpn.gov.pl/sciezki-edukacyjne"),
                  ("WPN: parkingi", "https://wpn.gov.pl/parkingi"),
-                 ("ekologia.pl: przewodnik po WPN (dojazd koleją, szlaki od stacji)", "https://www.ekologia.pl/srodowisko/przewodnik-po-wielkopolskim-parku-narodowym-praktyczne-wskazowki-i-ekoturystyka/"),
-                 ("Wikipedia: Wielkopolski Park Narodowy", "https://pl.wikipedia.org/wiki/Wielkopolski_Park_Narodowy")],
+                 ("WPN: szlaki turystyczne", "https://wpn.gov.pl/szlaki-turystyczne"),
+                 ("WPN: dziedzictwo kulturowe (historia parku)", "https://wpn.gov.pl/dziedzictwo-kulturowe"),
+                 ("WPN: obszary ochrony ścisłej", "https://wpn.gov.pl/obszary-ochrony-scislej"),
+                 ("WPN: przyroda nieożywiona", "https://wpn.gov.pl/przyroda-nieozywiona"),
+                 ("Dz.U. 1957 nr 24 poz. 114: rozporządzenie o utworzeniu parku", "https://eli.gov.pl/eli/DU/1957/114/ogl"),
+                 ("RDOŚ w Poznaniu: Wielkopolskie w liczbach (powierzchnia parku)", "https://www.gov.pl/web/rdos-poznan/wielkopolskie-w-liczbach"),
+                 ("poznan.pl: Wielkopolski National Park (po angielsku)", "https://poznan.pl/mim/turystyka/en/-,p,186,195.html")],
     ),
     dict(
         slug="szreniawa", cat="wycieczki", name="Muzeum Rolnictwa w Szreniawie",
