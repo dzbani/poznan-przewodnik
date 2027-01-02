@@ -189,16 +189,16 @@ EN_BATCH2 = {
     "nowe-zoo": dict(
         name="New Zoo",
         img_alt="Elephants in the New Zoo in Poznań",
-        short="120 hectares of forest, an elephant house, a bear sanctuary and birds of prey.",
+        short="About 120 hectares, an elephant house, a bear sanctuary and birds of prey.",
         badge="Daily",
         status=None,
-        lead="The New Zoo opened on 16 September 1974 on Biała Góra above Lake Malta. It covers 120 hectares and is the second-largest zoo in Poland.",
+        lead="The New Zoo opened on 16 September 1974 on Biała Góra above Lake Malta. It covers about 120 hectares.",
         sections=[
             ("What to see", [
                 "The elephant house with an outdoor area for African elephants.",
-                "A three-hectare bear sanctuary, created together with a German-Austrian foundation.",
-                "A collection of birds of prey and owls, one of the richest in Europe.",
-                "The black rhinoceros pavilion and the nocturnal animals pavilion.",
+                "A three-hectare bear sanctuary, created together with the Austrian organisation Vier Pfoten (Four Paws).",
+                "Birds of prey, including bearded vultures and Andean condors, and owls.",
+                "The pavilion for giraffes and black rhinoceroses and the nocturnal animals pavilion.",
                 "Fort III from 1877–1881, a fragment of the former Poznań Fortress.",
             ]),
             ("Good to know", [
@@ -206,6 +206,7 @@ EN_BATCH2 = {
                 "You do not need to print your ticket; the code on your phone is enough.",
                 "Parking is paid from 1 April to 31 October.",
                 "The ticket offices close an hour before the zoo closes.",
+                "From November to February the elephant house has shorter hours than the zoo: 10:00–14:00 on weekdays and until 15:00 at weekends.",
             ]),
         ],
         hours=[("March and October", "9:00–17:00"), ("April–September", "9:00–19:00"), ("November–February", "9:00–16:00")],
@@ -267,12 +268,12 @@ EN_BATCH2 = {
         img_alt="Inside the Poznań Palm House",
         short="One of the largest palm houses in Europe. Currently closed for rebuilding.",
         badge="Closed",
-        status="The Palm House is temporarily closed to visitors because of rebuilding work (announcement of 31 August 2026). No reopening date has been announced.",
-        lead="The Palm House in Wilson Park has operated since 1911. It covers 4,600 m² and is the largest palm house in Poland and one of the largest in Europe.",
+        status="The Palm House is temporarily closed to visitors because of rebuilding work (announcement of 31 August 2026). The city says some of the rebuilt pavilions on the ul. Matejki side are to reopen at the end of 2028, and the remaining work will continue until 2030.",
+        lead="The Palm House in Wilson Park has operated since 1911. It covers 4,600 m² and is one of the largest in Europe.",
         sections=[
             ("About the place", [
-                "About 1,100 plant species grow in 12 pavilions. The aquariums hold 170 species of fish.",
-                "The Palm House was closed once before, in 1978, because of the poor condition of its structure. After rebuilding in 1983–1992 it reopened in October 1992.",
+                "Before the rebuilding the Palm House had ten exhibition pavilions and two service pavilions, about 1,100 plant species and an aquarium with 170 species of fish.",
+                "The Palm House was closed once before, in 1978, because of its poor condition. After ten years of rebuilding it reopened on 1 October 1992.",
             ]),
             ("Good to know", [
                 "Wilson Park, where the Palm House stands, is open as usual.",

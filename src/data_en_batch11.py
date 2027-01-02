@@ -8,15 +8,15 @@ EN_BATCH11 = {
     "bulwary-warta": dict(
         name="Warta Boulevards (Wartostrada)",
         img_alt="The city beach on the Warta at Szeląg",
-        short="The Wartostrada: 13.6 km of pedestrian and cycle paths along the river, with city beaches in summer.",
+        short="The Wartostrada: more than 13 km of pedestrian and cycle paths along the river, with city beaches in summer.",
         badge="Free",
         status=None,
-        lead="The Wartostrada is a system of pedestrian and cycle paths along the Warta. Two routes on both banks of the river are 13.6 km long in total and run from the Przemysł I Bridge in the south to the Lech Bridge in the north.",
+        lead="The Wartostrada is a system of pedestrian and cycle paths along the Warta. The routes on both banks of the river are more than 13 km long in total and run from the Przemysł I Bridge in the south to the Lech Bridge in the north.",
         sections=[
             ("About the route", [
-                "Construction of the Wartostrada began in 2011, and the route was extended in 2015–2020 and 2020–2022. The paths are intended for pedestrians and cyclists of every level.",
+                "The first sections of the Wartostrada were built from 2011, and in 2015–2022 the route was extended with European Union funding.",
                 "The route links, among others, the Queen Jadwiga Bridge, the St Roch Bridge and the Bolesław the Brave Bridge. It passes the Gate of Poznań and runs through Szeląg Park and Park nad Wartą.",
-                "Along the route are viewpoints, bicycle repair stations and Bike&Ride car parks.",
+                "Along the route are self-service bicycle repair points, and there are Bike&Ride bicycle parking areas at the St Roch and Bolesław the Brave bridges and at Poznań Garbary station.",
             ]),
             ("City beaches", [
                 "In summer city beaches operate on the Warta, among others in Chwaliszewo and at Szeląg. The city announces the season dates and attractions every year.",

@@ -256,7 +256,7 @@ EN_BATCH7 = {
         short="A tour of the Euro 2012 stadium: the dressing room, the tunnel, the dugout and the club museum.",
         badge="Mon–Sat",
         status=None,
-        lead="The City Stadium on ul. Bułgarska is the home of Lech Poznań. The rebuilt venue opened on 20 September 2010, and in 2012 it hosted three group-stage matches of Euro 2012. It has more than 40,000 seats (sources give 42,837 or 43,269).",
+        lead="The City Stadium on ul. Bułgarska is the home of Lech Poznań. The rebuilt venue opened on 20 September 2010, and in 2012 it hosted three group-stage matches of Euro 2012. It has about 43,000 seats.",
         sections=[
             ("The tour", [
                 "The stadium can be visited only with a guide; independent entry is not possible. The tour lasts about an hour, for groups of up to 35 people, in Polish or English. It includes the visitors' dressing room (the route does not lead to the home dressing room), the tunnel through which the players walk out onto the pitch, the dugouts and the multimedia Lech Poznań Museum.",

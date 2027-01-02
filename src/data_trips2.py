@@ -453,8 +453,8 @@ TRIPS2 = [
         lead="W Czmońcu, w gminie Kórnik, na skraju rozległych łąk w dolinie Warty stoi drewniana wieża widokowa. Stoi na Bobrowym Szlaku, ścieżce przyrodniczej prowadzącej przez starorzecza Warty.",
         sections=[
             ("Co zobaczyć", [
-                "Drewnianą wieżę widokową o wysokości około 14 m, otwartą w 2010 roku. Zbudowano ją z inicjatywy sołtysa Czmońca, a platforma na szczycie mieści jednocześnie do 20 osób. Widać z niej łąki, starorzecza Warty i kępy drzew. Inne źródła podają wysokość wieży 14–15 m.",
-                "Bobrowy Szlak, ścieżkę przyrodniczą w dolinie Warty, przez łąki i starorzecza. Można do niej dojść od północy, a ścieżka prowadzi do wieży.",
+                "Drewnianą wieżę widokową o wysokości około 14–15 m, otwartą 15 stycznia 2009 roku. Taras widokowy jest na wysokości około 11 m i mieści jednocześnie do 20 osób. Wieżę zbudowano z inicjatywy sołtysa Czmońca. Widać z niej łąki, starorzecza Warty i kępy drzew.",
+                "Bobrowy Szlak, ścieżkę przyrodniczą w dolinie Warty, przez łąki i starorzecza. Ma trzy warianty o długości od około 2 do 4 km, a wieża stoi przy czerwonym, najdłuższym.",
             ]),
             ("Warto wiedzieć", [
                 "Według portalu Visit Poznań do wieży można dojechać samochodem ulicą Malwową (droga gruntowa). Nieoznakowany parking jest kilkaset metrów od wieży. Można też dojść pieszo Bobrowym Szlakiem od północy.",
@@ -471,8 +471,9 @@ TRIPS2 = [
             ("Samochód", "Ulicą Malwową (droga gruntowa) do nieoznakowanego parkingu kilkaset metrów od wieży."),
             ("Komunikacja", "Połączenie z Poznania sprawdź w wyszukiwarce tras (link powyżej)."),
         ]),
-        sources=[("Visit Poznań: Wieża widokowa w Czmońcu (dojazd, stan 10.02.2024)", "https://visitpoznan.pl/wieza-widokowa-w-czmoncu"),
-                 ("Wikipedia: Czmoniec (wieża widokowa, 2010)", "https://pl.wikipedia.org/wiki/Czmoniec")],
+        sources=[("Visit Poznań: Wieża widokowa w Czmońcu (dojazd, stan 21.12.2026)", "https://visitpoznan.pl/wieza-widokowa-w-czmoncu"),
+                 ("Zespół Parków Krajobrazowych: ścieżka „Bobrowy Szlak” (PDF)", "https://www.zpkww.pl/wp-content/uploads/2018/05/Bobrowy-Szlak-srodki-druk-1.pdf"),
+                 ("Kórniczanin 2/2009: otwarcie wieży widokowej w Czmońcu (PDF)", "https://file.kornik.pl/korniczanin/2009/2-2009.pdf")],
         see_also=[("Punkty widokowe w Poznaniu: wszystkie wieże i tarasy", "punkty-widokowe")],
     ),
 ]

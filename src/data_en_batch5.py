@@ -72,8 +72,8 @@ EN_BATCH5 = {
         lead="In Czmoniec, in Kórnik municipality, on the edge of wide meadows in the Warta valley, stands a wooden viewing tower. It is part of the Beaver Trail (Bobrowy Szlak), a nature trail through the oxbow lakes of the Warta.",
         sections=[
             ("What to see", [
-                "A wooden viewing tower about 14 m high, opened in 2010. It was built on the initiative of the village head of Czmoniec, and the platform at the top holds up to 20 people at a time. From it you see meadows, oxbow lakes of the Warta and clumps of trees. Other sources give the height of the tower as 14–15 m.",
-                "The Beaver Trail, a nature trail in the Warta valley, through meadows and oxbow lakes. You can reach it from the north, and the trail leads to the tower.",
+                "A wooden viewing tower about 14–15 m high, opened on 15 January 2009. The viewing terrace is about 11 m above the ground and holds up to 20 people at a time. The tower was built on the initiative of the village head of Czmoniec. From it you see meadows, oxbow lakes of the Warta and clumps of trees.",
+                "The Beaver Trail, a nature trail in the Warta valley, through meadows and oxbow lakes. It has three variants, about 2 to 4 km long, and the tower stands on the red one, the longest.",
             ]),
             ("Good to know", [
                 "According to the Visit Poznań portal, you can reach the tower by car along ul. Malwowa (a dirt road). An unmarked car park is a few hundred metres from the tower. You can also walk along the Beaver Trail from the north.",

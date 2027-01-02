@@ -485,13 +485,13 @@ ATTRACTIONS = [
         short="22 hektary roślin: alpinarium, rosarium i kolekcje piwonii, kosaćców i liliowców.",
         badge="Wstęp wolny",
         status=None,
-        lead="Ogród Botaniczny Uniwersytetu im. Adama Mickiewicza założono w 1925 roku (prace nad jego tworzeniem trwały od 1922). Zajmuje około 22 hektarów, a na jego terenie rośnie ponad 6000 taksonów roślin.",
+        lead="Ogród Botaniczny Uniwersytetu im. Adama Mickiewicza założono w 1925 roku (prace nad jego tworzeniem trwały od 1922). Zajmuje około 22 hektarów, a na jego terenie rośnie ponad 7 tysięcy gatunków i odmian roślin.",
         sections=[
             ("Co zobaczyć", [
-                "Alpinarium z roślinami gór od strefy umiarkowanej po subarktyczną, o powierzchni około 6000 m², z blisko 1300 taksonami, urządzone głównie z granitu i wapieni (około 3 tys. ton), z siedmioma zbiornikami wodnymi.",
+                "Alpinarium z roślinami gór stref subpolarnej, umiarkowanej i podzwrotnikowej, o powierzchni około 6000 m², z blisko 1300 taksonami, urządzone głównie z granitu i wapieni (około 3 tys. ton), z siedmioma zbiornikami wodnymi.",
                 "Rosarium z 2950 różami w 29 odmianach oraz kolekcje piwonii (około 120 odmian), kosaćców (około 230) i liliowców (około 280).",
                 "Kolekcja roślin rzadkich, zagrożonych wyginięciem i chronionych w Polsce (Dział Roślin Rzadkich i Zagrożonych, pięć kwater).",
-                "Kolekcję głazów narzutowych z największym w Poznaniu eratykiem skandynawskim, ważącym blisko 150 ton.",
+                "Kolekcję głazów narzutowych, najbogatszą w Polsce według portalu kultura.poznan.pl. Największy z nich, gnejs o wadze 150 ton, przywieziono w 1994 roku z Jarosławska na Pomorzu Zachodnim.",
                 "Partery ogrodowe leżą na wspólnej osi z Pawilonem Ekspozycyjno-Dydaktycznym, widocznym na zdjęciu głównym.",
             ]),
         ],
@@ -501,52 +501,52 @@ ATTRACTIONS = [
         phone="+48 61 829 20 13", www=("ogrod.amu.edu.pl", "https://ogrod.amu.edu.pl/"),
         credit="ogrod-botaniczny",
         sources=[("Ogród Botaniczny UAM: godziny otwarcia", "https://ogrod.amu.edu.pl/en/en-godziny-otwarcia/"),
-                 ("PIK Poznań: Ogród Botaniczny UAM", "https://pik.poznan.pl/miejsca/ogrod-botaniczny-uniwersytetu-im-adama-mickiewicza-w-poznaniu/"),
                  ("Ogród Botaniczny UAM: kolekcje gruntowe", "https://ogrod.amu.edu.pl/kolekcje-gruntowe/"),
                  ("Ogród Botaniczny UAM: kolekcje szklarniowe", "https://ogrod.amu.edu.pl/kolekcje-szklarniowe/"),
                  ("Ogród Botaniczny UAM: historia i działalność", "https://ogrod.amu.edu.pl/historia-i-dzialalnosc/"),
-                 ("Wikipedia: Ogród Botaniczny UAM", "https://pl.wikipedia.org/wiki/Ogród_Botaniczny_Uniwersytetu_im._Adama_Mickiewicza_w_Poznaniu")],
+                 ("kultura.poznan.pl: Co piszczy w botaniku", "https://kultura.poznan.pl/mim/kultura/news/historia,c,8/co-piszczy-w-botaniku,255263.html")],
     ),
     dict(
         slug="palmiarnia", cat="przyroda", name="Palmiarnia Poznańska",
         img="palmiarnia-hero", img_alt="Wnętrze Palmiarni Poznańskiej",
         short="Jedna z największych palmiarni w Europie. Obecnie zamknięta z powodu przebudowy.",
         badge="Zamknięte",
-        status=("closed", "Palmiarnia jest czasowo zamknięta dla zwiedzających w związku z przebudową obiektu (komunikat z 31.08.2026). Data ponownego otwarcia nie została ogłoszona."),
-        lead="Palmiarnia w Parku Wilsona działa od 1911 roku. Ma 4600 m² powierzchni i jest największą palmiarnią w Polsce oraz jedną z największych w Europie.",
+        status=("closed", "Palmiarnia jest czasowo zamknięta dla zwiedzających w związku z przebudową obiektu (komunikat z 31.08.2026). Miasto zapowiada, że część przebudowanych pawilonów od strony ul. Matejki zostanie otwarta pod koniec 2028 roku, a pozostałe prace potrwają do 2030 roku."),
+        lead="Palmiarnia w Parku Wilsona działa od 1911 roku. Ma 4600 m² powierzchni i należy do największych w Europie.",
         sections=[
             ("O miejscu", [
-                "W 12 pawilonach rośnie około 1100 gatunków roślin. W akwariach żyje 170 gatunków ryb.",
-                "Palmiarnię zamknięto już raz, w 1978 roku, z powodu złego stanu konstrukcji. Po przebudowie z lat 1983–1992 otwarto ją ponownie w październiku 1992 roku.",
+                "Przed przebudową Palmiarnia miała dziesięć pawilonów wystawienniczych i dwa pawilony zaplecza, około 1100 gatunków roślin oraz akwarium ze 170 gatunkami ryb.",
+                "Palmiarnię zamknięto już raz, w 1978 roku, z powodu złego stanu. Po dziesięciu latach przebudowy otwarto ją ponownie 1 października 1992 roku.",
             ]),
             ("Warto wiedzieć", [
                 "Park Wilsona, w którym stoi Palmiarnia, jest dostępny normalnie.",
                 "O terminie otwarcia palmiarnia poinformuje na swojej stronie internetowej.",
             ]),
         ],
-        address="ul. Matejki 18, 60-766 Poznań",
+        address="ul. Matejki 18, 60-767 Poznań",
         hours=[("Obecnie", "zamknięte (przebudowa)")],
         tickets=[("Obecnie", "brak zwiedzania")],
         phone=None, www=("palmiarnia.poznan.pl", "https://palmiarnia.poznan.pl/"),
         credit="palmiarnia-hero",
         sources=[("Palmiarnia Poznańska: komunikat o zamknięciu", "https://palmiarnia.poznan.pl/"),
-                 ("Wikipedia: Palmiarnia Poznańska", "https://pl.wikipedia.org/wiki/Palmiarnia_Poznańska")],
+                 ("poznan.pl: rusza przebudowa Palmiarni Poznańskiej", "https://www.poznan.pl/mim/info/news/rusza-przebudowa-palmiarni-poznanskiej,284410.html"),
+                 ("kultura.poznan.pl: dzieje Palmiarni", "https://kultura.poznan.pl/mim/kultura/news/historia,c,8/dzieje-palmiarni,161579.html")],
     ),
 
     # ─── RODZINA ───
     dict(
         slug="nowe-zoo", cat="rodzina", name="Nowe Zoo",
         img="zoo", img_alt="Słonie w Nowym Zoo w Poznaniu",
-        short="120 hektarów lasu, słoniarnia, azyl dla niedźwiedzi i ptaki drapieżne.",
+        short="Około 120 hektarów, słoniarnia, azyl dla niedźwiedzi i ptaki drapieżne.",
         badge="Codziennie",
         status=None,
-        lead="Nowe Zoo otwarto 16 września 1974 roku na Białej Górze nad Maltą. Ma 120 hektarów powierzchni i jest drugim co do wielkości ogrodem zoologicznym w Polsce.",
+        lead="Nowe Zoo otwarto 16 września 1974 roku na Białej Górze nad Maltą. Ma około 120 hektarów powierzchni.",
         sections=[
             ("Co zobaczyć", [
                 "Słoniarnię z wybiegiem dla słoni afrykańskich.",
-                "Trzyhektarowy azyl dla niedźwiedzi, stworzony razem z niemiecko-austriacką fundacją.",
-                "Kolekcję ptaków drapieżnych i sów, jedną z najbogatszych w Europie.",
-                "Pawilon nosorożców czarnych i pawilon zwierząt nocnych.",
+                "Trzyhektarowy azyl dla niedźwiedzi, stworzony razem z austriacką organizacją Vier Pfoten (Four Paws).",
+                "Ptaki drapieżne, m.in. orłosępy brodate i kondory wielkie, oraz sowy.",
+                "Pawilon Żyraf i Nosorożców Czarnych oraz Pawilon Zwierząt Nocnych.",
                 "Fort III z lat 1877–1881, fragment dawnej Twierdzy Poznań.",
             ]),
             ("Warto wiedzieć", [
@@ -554,6 +554,7 @@ ATTRACTIONS = [
                 "Biletu nie trzeba drukować, wystarczy kod w telefonie.",
                 "Parking jest płatny od 1 kwietnia do 31 października.",
                 "Kasy zamykają się godzinę przed zamknięciem zoo.",
+                "Od listopada do lutego słoniarnia jest otwarta krócej niż zoo: w dni powszednie od 10:00 do 14:00, w weekendy do 15:00.",
             ]),
         ],
         address="ul. Krańcowa 81, 61-070 Poznań",
@@ -563,7 +564,12 @@ ATTRACTIONS = [
         credit="zoo",
         sources=[("Zoo Poznań: ceny biletów", "https://zoo.poznan.pl/ceny-biletow-wstepu-do-ogrodu-zoologicznego/"),
                  ("Zoo Poznań: informacje – Nowe Zoo", "https://zoo.poznan.pl/informacje-nowe-zoo/"),
-                 ("Wikipedia: Nowe Zoo w Poznaniu", "https://pl.wikipedia.org/wiki/Nowe_Zoo_w_Poznaniu")],
+                 ("Zoo Poznań: godziny zimowe od 1 listopada 2026", "https://zoo.poznan.pl/2026/11/01/zmiana-godzin-otwarcia-nowego-i-starego-zoo/"),
+                 ("Zoo Poznań: spotkania przy słoniarni", "https://zoo.poznan.pl/2023/04/28/dluuuugi-weekend-w-nowym-zoo/"),
+                 ("Zoo Poznań: Dzień Sępów w Nowym Zoo", "https://zoo.poznan.pl/2026/09/04/miedzynarodowy-dzien-sepow-w-nowym-zoo/"),
+                 ("poznan.pl: Od menażerii do Nowego Zoo", "https://www.poznan.pl/mim/wortals/cik/news,1200/od-menazerii-do-nowego-zoo,235893.html"),
+                 ("poznan.pl: niedźwiedzi azyl w poznańskim zoo", "https://www.poznan.pl/mim/wos/news/niedzwiedzi-azyl-w-poznanskim-zoo,65825.html"),
+                 ("poznan.pl: Fort III", "https://www.poznan.pl/mim/turystyka/fortyfikacje,poi,2575/-,51119.html")],
     ),
     dict(
         slug="stare-zoo", cat="rodzina", name="Stare Zoo",
@@ -1082,7 +1088,7 @@ MORE = [
         desc="Z przewodnikiem: szatnia gości, tunel, ławki rezerwowych i Muzeum Lecha, ok. godziny. Bilet 35 zł, ulgowy 25 zł. Terminy zależą od wydarzeń.",
         badge="Pn–sb",
         status=None,
-        lead="Stadion Miejski przy ulicy Bułgarskiej to dom Lecha Poznań. Przebudowany obiekt otwarto 20 września 2010 roku, a w 2012 roku rozegrano tu trzy mecze fazy grupowej Euro 2012. Ma ponad 40 tysięcy miejsc (źródła podają 42 837 lub 43 269).",
+        lead="Stadion Miejski przy ulicy Bułgarskiej to dom Lecha Poznań. Przebudowany obiekt otwarto 20 września 2010 roku, a w 2012 roku rozegrano tu trzy mecze fazy grupowej Euro 2012. Ma około 43 tysięcy miejsc.",
         sections=[
             ("Zwiedzanie", [
                 "Stadion zwiedza się wyłącznie z przewodnikiem, samodzielne wejście nie jest możliwe. Wycieczka trwa około godziny, w grupie do 35 osób, po polsku lub angielsku. Obejmuje szatnię gości (trasa nie prowadzi do szatni gospodarzy), tunel, którym piłkarze wychodzą na boisko, ławki rezerwowych i multimedialne Muzeum Lecha Poznań.",
@@ -1107,7 +1113,9 @@ MORE = [
         phone="+48 660 423 851", www=("bilety.lechpoznan.pl", "https://bilety.lechpoznan.pl/CMS?page=zwiedzanie"),
         credit="stadion",
         sources=[("Lech Poznań: zwiedzanie stadionu i muzeum", "https://bilety.lechpoznan.pl/CMS?page=zwiedzanie"),
-                 ("Wikipedia: Stadion Miejski w Poznaniu", "https://pl.wikipedia.org/wiki/Stadion_Miejski_w_Poznaniu")],
+                 ("Lech Poznań: stadiony Kolejorza", "https://www.lechpoznan.pl/stadiony,40.html"),
+                 ("UEFA: otwarcie stadionu w Poznaniu (po angielsku)", "https://www.uefa.com/uefaeuro/history/news/0254-0d7c972ee3a9-67bb06cab4ff-1000--sting-gig-launches-poznan-venue/"),
+                 ("poznan.pl: podsumowanie EURO 2012 w Poznaniu", "https://www.poznan.pl/mim/prezydent/news/podsumowanie-euro-2012-w-poznaniu,53442.html")],
     ),
     dict(
         slug="jezyce", cat="wspolczesny", name="Jeżyce",
@@ -1146,15 +1154,15 @@ MORE = [
     dict(
         slug="bulwary-warta", cat="przyroda", name="Bulwary nad Wartą",
         img="bulwary-warta", img_alt="Plaża miejska nad Wartą na Szelągu",
-        short="Wartostrada: 13,6 km ścieżek pieszych i rowerowych wzdłuż rzeki, latem plaże miejskie.",
+        short="Wartostrada: ponad 13 km ścieżek pieszych i rowerowych wzdłuż rzeki, latem plaże miejskie.",
         badge="Bezpłatnie",
         status=None,
-        lead="Wartostrada to system ścieżek pieszych i rowerowych wzdłuż Warty. Dwie trasy po obu brzegach rzeki mają łącznie 13,6 km i prowadzą od Mostu Przemysła I na południu do Mostu Lecha na północy.",
+        lead="Wartostrada to system ścieżek pieszych i rowerowych wzdłuż Warty. Trasy po obu brzegach rzeki mają łącznie ponad 13 km i prowadzą od Mostu Przemysła I na południu do Mostu Lecha na północy.",
         sections=[
             ("O trasie", [
-                "Budowa Wartostrady zaczęła się w 2011 roku, a trasę rozbudowywano w latach 2015–2020 i 2020–2022. Ścieżki są przeznaczone dla pieszych i rowerzystów na każdym poziomie.",
+                "Pierwsze odcinki Wartostrady powstawały od 2011 roku, a w latach 2015–2022 trasę rozbudowano z dofinansowaniem Unii Europejskiej.",
                 "Trasa łączy m.in. Most Królowej Jadwigi, Most św. Rocha i Most Bolesława Chrobrego. Prowadzi obok Bramy Poznania i przez parki: Park Szelągowski i Park nad Wartą.",
-                "Na trasie są punkty widokowe, stacje naprawy rowerów i parkingi Bike&Ride.",
+                "Przy trasie są samoobsługowe punkty naprawy rowerów, a rowerowe parkingi Bike&Ride działają przy mostach św. Rocha i Chrobrego oraz przy dworcu Poznań Garbary.",
             ]),
             ("Plaże miejskie", [
                 "Latem nad Wartą działają plaże miejskie, m.in. na Chwaliszewie i Szelągu. Terminy sezonu i atrakcje miasto ogłasza co roku.",
@@ -1168,7 +1176,9 @@ MORE = [
         tickets=[("Wstęp", "bezpłatnie")],
         phone=None, www=("poznan.pl", "https://www.poznan.pl/"),
         credit="bulwary-warta",
-        sources=[("Wikipedia: Wartostrada", "https://pl.wikipedia.org/wiki/Wartostrada"),
+        sources=[("poznan.pl: Wartostrada", "https://www.poznan.pl/mim/main/-,p,69501,69503,69506.html"),
+                 ("Metropolia Poznań: budowa Wartostrady", "https://zit.metropoliapoznan.pl/poznaj-projekty/lista-beneficjentow-zit/budowa-wartostrady-pieszo-rowerowej"),
+                 ("poznan.pl: nowy odcinek Wartostrady", "https://www.poznan.pl/mim/rewitalizacja/news,1194/nowy-odcinek-wartostrady,117926.html"),
                  ("poznan.pl: plaże miejskie", "https://www.poznan.pl/mim/main/-,p,1182,25430,25431.html")],
     ),
     dict(
@@ -1549,7 +1559,7 @@ def _source_tier(_url):
     if _h in ("pl.wikipedia.org", "en.wikipedia.org", "dzieje.pl", "poznan.tvp.pl", "turturi.com", "woia.pl"):
         return 2
     if _h in ("poznan.pl", "kultura.poznan.pl", "visitpoznan.pl", "regionwielkopolska.pl", "ztm.poznan.pl", "mpk.poznan.pl", "bracz.edu.pl",
-              "sm.poznan.pl", "poznan.uw.gov.pl", "solacz.poznan.pl", "pbo2019.um.poznan.pl", "budzet.um.poznan.pl"):
+              "sm.poznan.pl", "poznan.uw.gov.pl", "solacz.poznan.pl", "pbo2019.um.poznan.pl", "budzet.um.poznan.pl", "zit.metropoliapoznan.pl"):
         return 1
     return 0
 for _a in ATTRACTIONS:
@@ -1717,4 +1727,9 @@ for _a in ATTRACTIONS:
 # Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 1: przyroda), 2.01.2027.
 for _a in ATTRACTIONS:
     if _a["slug"] in ("puszcza-zielonka", "wpn", "morasko", "jezioro-kierskie", "lasek-marcelinski", "park-wilsona", "fontanna-park-wilsona", "park-solacki"):
+        _a["checked"] = "02.01.2027"
+
+# Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 2: bulwary, palmiarnia, ogrody, stadion, Czmoniec), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("bulwary-warta", "palmiarnia", "ogrod-botaniczny", "nowe-zoo", "stadion", "czmoniec-bobrowy-szlak"):
         _a["checked"] = "02.01.2027"
