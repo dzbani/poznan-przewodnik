@@ -11,7 +11,7 @@ EN_BATCH7 = {
         lead="The Genius Loci reserve on Ostrów Tumski shows the excellently preserved structures of the defensive rampart of the Poznań stronghold from the 10th century. It is run by the Archaeological Museum and opened in 2012.",
         sections=[
             ("What to see", [
-                "Timber-and-earth structures of the stronghold's rampart from the second half of the 10th century, preserved in the ground for more than a thousand years. The rampart was about 12 m high and up to 30 m wide at the base, and it surrounded the northern part of the stronghold.",
+                "Timber-and-earth structures of the stronghold's rampart from the 10th century, preserved in the ground for more than a thousand years. The rampart was about 10–12 m high and 20–25 m wide at the base.",
                 "In the basement, a hall with the remains of the rampart and a corridor with the foundations of Bishop Lubrański's wall.",
                 "Multimedia: a 3D film in the cinema room, info kiosks and a hologram of the stronghold.",
                 "The permanent exhibitions “Generation 966”, “Monuments of Ostrów Tumski” and “Cross-section of (P)oznań”, as well as temporary exhibitions.",

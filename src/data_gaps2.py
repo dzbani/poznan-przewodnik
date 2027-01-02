@@ -139,7 +139,7 @@ GAPS2 = [
             ]),
             ("Tablice", [
                 "Przy drodze do Fortu VII stoi tablica informacyjna ufundowana przez Poznański Oddział IPN.",
-                "18 września 2026 roku obok dębów pojawiły się granitowe płyty z imieniem i nazwiskiem ofiary, datą urodzenia i miejscem śmierci, a tam gdzie pozwalała dokumentacja, także ze stopniem wojskowym. Kody QR prowadzą do serwisu „Katyń 1940” z życiorysami.",
+                "18 września 2026 roku przy dębach odsłonięto i poświęcono 116 imiennych tabliczek. Znajdujące się na nich kody QR prowadzą do biogramów ofiar.",
             ]),
             ("Warto wiedzieć", [
                 "Lasek leży tuż obok Fortu VII, dawnego niemieckiego obozu, który dziś jest Muzeum Martyrologii Wielkopolan. Oba miejsca łatwo połączyć w jednej wizycie.",
@@ -155,7 +155,8 @@ GAPS2 = [
             ("poznan.pl: Lasek Katyński", P + "parki,poi,3338/lasek-katynski,86720.html"),
             ("poznan.pl: W sąsiedztwie Fortu VII zasadzono dęby pamięci", "https://www.poznan.pl/mim/info/news/w-sasiedztwie-fortu-vii-zasadzono-deby-pamieci,141103.html"),
             ("poznan.pl: 116 dębów pamięci", "https://www.poznan.pl/mim/rm/news,1202/inicjatywy-radnych,c,13/116-debow-pamieci,153082.html"),
-            ("TenPoznan.pl: granitowe tablice w Lasku Katyńskim (22.09.2026)", "https://tenpoznan.pl/imiona-i-nazwiska-ofiar-zbrodni-katynskiej-wyryto-na-granitowych-tablicach/"),
+            ("IX Liceum Ogólnokształcące w Poznaniu: odsłonięcie imiennych tabliczek (18.09.2026)", "https://lo9.poznan.pl/z-zycia-szkoly/uroczystosc-odsloniecia-i-poswiecenia-imiennych-tabliczek-upamietniajacych-wielkopolskie-ofiary-zbrodni-katynskiej/"),
+            ("raszkow.pl: delegacja gminy na uroczystości w Lasku Katyńskim (24.09.2026)", "https://www.raszkow.pl/aktualnosci/n,419898,delegacja-z-jankowa-zalesnego-na-uroczystosci-w-poznanskim-lasku-katynskim.html"),
         ],
         checked="06.10.2026",
     ),

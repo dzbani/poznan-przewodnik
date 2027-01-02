@@ -196,7 +196,7 @@ EN_BATCH6 = {
             ("What to see", [
                 "The collection includes 30 steam locomotives and 19 historic carriages (according to the depot's website), among them the famous Pm36-2 “Beautiful Helen” of 1937. In 2026 the scheduled trains were hauled mainly by the Pt47-65 locomotive.",
                 "A historic turntable from 1907, the water tower and working repair workshops, where the machines and equipment are kept in the style of the 1950s.",
-                "Every year at the turn of April and May the Steam Locomotive Parade takes place (the jubilee 30th edition was held on 2 May 2026).",
+                "The depot holds the Steam Locomotive Parade; its jubilee 30th edition took place on 2 May 2026.",
             ]),
             ("Good to know", [
                 "The depot's website advises coming shortly before a locomotive departs, to see the traditional preparation of a steam engine for the road.",

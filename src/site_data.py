@@ -26,7 +26,7 @@ ATTRACTIONS = [
         img="hero-rynek", img_alt="Kolorowe kamienice i ratusz przy Starym Rynku w Poznaniu",
         short="Serce miasta od XIII wieku. Renesansowy ratusz i koziołki trykające się o 12:00 i 15:00.",
         badge="Bezpłatnie",
-        status=("warning", "Muzeum w Ratuszu (Ratusz – Muzeum Poznania) jest zamknięte dla zwiedzających z powodu prac konserwatorsko-remontowych. Ponowne otwarcie wszystkich przestrzeni planowane jest w 2028 roku. Termin może ulec zmianie, sprawdź aktualny komunikat muzeum. Pokazy koziołków odbywają się codziennie o 12:00 i 15:00."),
+        status=("warning", "Muzeum w Ratuszu (Ratusz – Muzeum Poznania) jest zamknięte dla zwiedzających z powodu prac konserwatorsko-remontowych. Ponowne otwarcie wszystkich przestrzeni planowane jest na przełomie 2027 i 2028 roku. Termin może ulec zmianie, sprawdź aktualny komunikat muzeum. Pokazy koziołków odbywają się codziennie o 12:00 i 15:00."),
         lead="Stary Rynek to główny plac Starego Miasta w Poznaniu. W jego środku stoi ratusz, którego najstarsza wzmianka pochodzi z 1310 roku.",
         sections=[
             ("O miejscu", [
@@ -52,7 +52,7 @@ ATTRACTIONS = [
             ]),
         ],
         address="Stary Rynek 1, 61-768 Poznań (Ratusz)",
-        hours=[("Plac", "dostępny całą dobę"), ("Koziołki", "codziennie o 12:00 i 15:00"), ("Muzeum w Ratuszu", "zamknięte; ponowne otwarcie planowane w 2028 r.")],
+        hours=[("Plac", "dostępny całą dobę"), ("Koziołki", "codziennie o 12:00 i 15:00"), ("Muzeum w Ratuszu", "zamknięte; otwarcie planowane na przełomie 2027/2028")],
         tickets=[("Plac i koziołki", "bezpłatnie")],
         phone=["+48 61 856 81 93", "+48 61 852 56 13"], email="ratusz@mnp.art.pl", www=("Oficjalna strona muzeum", "https://mnp.art.pl/ratusz-muzeum-poznania"),
         credit="hero-rynek",
@@ -61,8 +61,7 @@ ATTRACTIONS = [
                  ("poznan.pl: Ratusz (Odkryj Poznań)", "https://www.poznan.pl/mim/wortals/turystyka/zabytki,poi,2572/ratusz,41233.html"),
                  ("poznan.pl: Przewodnik po Starym Rynku (pręgierz, Bamberka, domki budnicze)", "https://www.poznan.pl/mim/staryrynek/index.html?co=plan"),
                  ("poznan.pl: Podania i legendy Poznania", "https://www.poznan.pl/mim/turystyka/legendy-poznania,p,27888.html"),
-                 ("kultura.poznan.pl: Ratusz – Muzeum Poznania (remont)", "https://kultura.poznan.pl/mim/kultura/object.html?id_klasy=202&lang=&id_cz=12&id_obiektu=40787"),
-                 ("TVP Poznań: remont ratusza i koziołki", "https://poznan.tvp.pl/93014656/ratusz-poznan-remont-rusztowania-zamkniecie-koziolki-poznan-zamkniecie-kiedy-koniec-prac-muzeum-mieszkancow-stary-rynek")],
+                 ("kultura.poznan.pl: Ratusz – Muzeum Poznania", "https://kultura.poznan.pl/mim/kultura/object.html?id_klasy=202&lang=&id_cz=12&id_obiektu=40787")],
     ),
     dict(
         slug="ostrow-tumski", cat="zabytki", name="Ostrów Tumski i Archikatedra",
@@ -795,16 +794,16 @@ MORE = [
         lead="Pomnik na placu Adama Mickiewicza, nazywany Poznańskimi Krzyżami, upamiętnia bunt robotników z 28 czerwca 1956 roku.",
         sections=[
             ("O pomniku", [
-                "28 czerwca 1956 roku robotnicy Zakładów im. Stalina, dziś Zakładów Cegielskiego, podjęli strajk generalny i zorganizowali demonstrację, krwawo stłumioną przez milicję i wojsko. Według badań IPN zginęło co najmniej 58 osób, a kilkaset zostało rannych.",
+                "28 czerwca 1956 roku robotnicy Zakładów im. Stalina, dziś Zakładów Cegielskiego, przerwali pracę i wyszli na ulice, a do strajku przyłączyły się inne poznańskie zakłady. Demonstrację krwawo stłumiły milicja i wojsko. Według ustaleń IPN zginęło co najmniej 58 osób, a kilkaset zostało rannych.",
                 "Postulat budowy pomnika zgłosił 10 października 1980 roku Roman Schefke z Akademii Rolniczej w Poznaniu na zebraniu delegatów NSZZ „Solidarność” Regionu Wielkopolska. 6 listopada 1980 roku powstał Społeczny Komitet Budowy Pomnika Poznańskiego Czerwca 1956, któremu przewodniczył Roman Brandstaetter.",
                 "Konkurs na projekt rozstrzygnięto 28 stycznia 1981 roku, a wpłynęło do niego 67 prac. Komitet nie zaakceptował zwycięskiego projektu „Kierunek”, a jego autorzy wycofali go 5 lutego 1981 roku. Wybrano projekt „Jedność” rzeźbiarza Adama Graczyka i architekta Włodzimierza Wojciechowskiego.",
-                "Pomnik stanął na placu Adama Mickiewicza, obok pomnika wieszcza, w miejscu, gdzie wcześniej stał Pomnik Wdzięczności. Pierwotnie planowano kamień, ale ze względu na krótki termin użyto platerowanej blachy nierdzewnej z Huty Batory w Chorzowie. Budowę w znacznym stopniu wykonali, w większości społecznie i po godzinach pracy, pracownicy Zakładów im. H. Cegielskiego, a także ZNTK i Pometu.",
-                "23 maja 1981 roku wmurowano w podstawę akt erekcyjny. Pomnik odsłonięto 28 czerwca 1981 roku. Dokonał tego Stanisław Matyja, uważany za nieformalnego przywódcę buntu z 1956 roku. Na odsłonięcie przyszło szacunkowo 200 tysięcy osób, wśród nich Lech Wałęsa i Anna Walentynowicz, a odczytano telegram od Jana Pawła II.",
+                "Pomnik stanął na placu Adama Mickiewicza, obok pomnika wieszcza, w miejscu, gdzie wcześniej stał Pomnik Wdzięczności. Trudno było o odpowiednią stal: przydział i zgodę na wytop blachy uzyskano dopiero po interwencji przedstawicieli „Solidarności” z zakładów Cegielskiego u ministra przemysłu ciężkiego. Znaczna część prac spadła na pracowników Zakładów im. H. Cegielskiego, którzy większość robót wykonywali społecznie i po godzinach pracy; w budowie brały udział także m.in. ZNTK i Pomet.",
+                "23 maja 1981 roku wmurowano w podstawę akt erekcyjny. Pomnik odsłonięto 28 czerwca 1981 roku. Zrobili to wspólnie Stanisław Matyja, uważany za nieformalnego przywódcę buntu z 1956 roku, i Anna Strzałkowska, matka Romka Strzałkowskiego, 13-latka zabitego w Czerwcu. Na uroczystość przyszło szacunkowo 200 tysięcy osób, wśród nich Lech Wałęsa i Anna Walentynowicz, a podczas mszy odczytano telegram od Jana Pawła II.",
                 "Po wprowadzeniu stanu wojennego 13 grudnia 1981 roku pomnik stał się symbolem walki o wolność. Po pacyfikacji kopalni „Wujek” domalowano na nim datę 1981, którą dziesięć lat później, podczas renowacji, umieszczono na stałe.",
             ]),
             ("Symbolika", [
-                "Na pomniku widnieje hasło niesione przez demonstrantów na transparentach: „O wolność, prawo i chleb”. Dopisek „o Boga” dodano dopiero w 2005 roku.",
-                "Według Marii Skrzypczak z Muzeum Powstania Poznańskiego – Czerwiec 1956 dwa krzyże, z których jeden jest wysunięty do przodu, przedstawiają marsz robotników w pochodzie, a wspólna belka oznacza jedność robotniczą. Więzy łączące krzyże symbolizują ucisk władzy socjalistycznej, a mniejszy element, orzeł, godło i Polskę budzącą się ku wolności.",
+                "Na pomniku widnieje napis „Za wolność, prawo i chleb”. Przed 50. rocznicą Czerwca, obchodzoną w 2006 roku, dodano do niego wezwanie „O Boga”.",
+                "Projekt „Jedność” to dwa kroczące krzyże spięte jednym ramieniem, z więzami na nim, a u boku krzyży stoi strzegący ich orzeł.",
             ]),
             ("Warto wiedzieć", [
                 "W Zamku Cesarskim działa Muzeum Powstania Poznańskiego – Czerwiec 1956.",
@@ -817,7 +816,11 @@ MORE = [
         credit="pomnik-czerwca-1956",
         sources=[("Poznan.pl: Poznański Czerwiec 1956, pomnik", "https://www.poznan.pl/mim/wortals/czerwiec56/-,p,58421,58426.html"),
                  ("Visit Poznań: Muzeum Powstania Poznańskiego – Czerwiec 1956", "https://visitpoznan.pl/muzeum-powstania-poznanskiego-czerwiec-1956"),
-                 ("Dzieje.pl (PAP): Pomnik Poznańskiego Czerwca 1956 – miejsce pamięci i symbol Poznania", "https://dzieje.pl/aktualnosci/pomnik-poznanskiego-czerwca-1956-miejsce-pamieci-i-symbol-poznania")],
+                 ("poznan.pl: Poznański Czerwiec '56, pomnik (projekt i odsłonięcie)", "https://www.poznan.pl/mim/main/-,p,3043,3744,3746.html"),
+                 ("poznan.pl: pokojowa demonstracja 28 czerwca", "https://www.poznan.pl/mim/public/wortals/czerwiec56/pokojowe-demonstracje,p,58402,58403.html"),
+                 ("poznan.pl: ofiary i ranni", "https://www.poznan.pl/mim/public/wortals/czerwiec56/ofiary-i-ranni,p,58407,58408.html"),
+                 ("poznan.pl: obchody 50. rocznicy (napis „O Boga”)", "https://www.poznan.pl/mim/main/inauguracja-obchodow-czerwca-wydarzenia-przed-28-czerwca-2006r,p,3043,6076,6080.html"),
+                 ("IPN: odsłonięcie pomnika, galeria zdjęć", "https://polskiemiesiace.ipn.gov.pl/mie/wszystkie-wydarzenia/czerwiec-1956/galeria/budowa-i-odsloniecie-po/113663,Odsloniecie-pomnika.html")],
     ),
     dict(
         slug="genius-loci", cat="zabytki", name="Rezerwat Archeologiczny Genius Loci",
@@ -828,7 +831,7 @@ MORE = [
         lead="Rezerwat Genius Loci na Ostrowie Tumskim pokazuje doskonale zachowane konstrukcje wału obronnego grodu poznańskiego z X wieku. Prowadzi go Muzeum Archeologiczne, a otwarto go w 2012 roku.",
         sections=[
             ("Co zobaczyć", [
-                "Drewniano-ziemne konstrukcje wału obronnego grodu z drugiej połowy X wieku, zachowane w ziemi przez ponad tysiąc lat. Wał miał ok. 12 m wysokości i do 30 m szerokości u podstawy, a otaczał północną część grodu.",
+                "Drewniano-ziemne konstrukcje wału obronnego grodu z X wieku, zachowane w ziemi przez ponad tysiąc lat. Wał miał około 10–12 m wysokości, a u podstawy 20–25 m szerokości.",
                 "W podziemiach salę z reliktami wału i korytarz z fundamentami muru biskupa Lubrańskiego.",
                 "Multimedia: film 3D w sali kinowej, infokioski i hologram grodu.",
                 "Wystawy stałe „Pokolenie 966”, „Zabytki Ostrowa Tumskiego” i „Przekrój (P)poznania” oraz wystawy czasowe.",
@@ -851,7 +854,10 @@ MORE = [
                  ("Genius Loci: godziny otwarcia", "https://rezerwat.muzarp.poznan.pl/pl/godziny-otwarcia"),
                  ("Genius Loci: bilety", "https://rezerwat.muzarp.poznan.pl/pl/bilety"),
                  ("Genius Loci: dla zwiedzających", "https://rezerwat.muzarp.poznan.pl/pl/dla-zwiedzajacych"),
-                 ("dzieje.pl: Rezerwat archeologiczny na Ostrowie Tumskim (otwarcie, 29.06.2012)", "https://dzieje.pl/rozmaitosci/rezerwat-archeologiczny-na-ostrowie-tumskim-w-poznaniu")],
+                 ("Genius Loci: o rezerwacie", "https://rezerwat.muzarp.poznan.pl/pl/o-rezerwacie-genius-loci"),
+                 ("poznan.pl: Duch opiekuńczy Poznania na Ostrowie Tumskim (otwarcie, 29.06.2012)", "https://www.poznan.pl/mim/bm/news/duch-opiekunczy-poznania-na-ostrowie-tumskim,53412.html"),
+                 ("poznan.pl: Śladami fortyfikacji miejskich (wymiary wału)", "https://www.poznan.pl/mim/main/-,p,661,22074,22078.html"),
+                 ("regionwielkopolska.pl: Ostrów Tumski (wał grodu)", "https://regionwielkopolska.pl/katalog-obiektow/ostrow-tumski-w-poznaniu/")],
     ),
     dict(
         slug="wzgorze-sw-wojciecha", cat="zabytki", name="Wzgórze św. Wojciecha",
@@ -1795,3 +1801,9 @@ for _a in ATTRACTIONS:
     if _source[1] not in [_u for _, _u in _a["sources"]]:
         _a["sources"] = list(_a["sources"]) + [_source]
     _a["checked"] = "02.01.2027"
+
+
+# Media w źródłach zastąpione oficjalnymi (lasek, Okrąglak, taras, Stary Rynek, pomnik Czerwca, Genius Loci, parowozownia), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("lasek-katynski", "okraglak", "taras-widokowy-collegium-altum", "stary-rynek", "pomnik-czerwca-1956", "genius-loci", "parowozownia-wolsztyn"):
+        _a["checked"] = "02.01.2027"

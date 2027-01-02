@@ -438,7 +438,7 @@ EN_BATCH13 = {
             ]),
             ("Plaques", [
                 "By the road to Fort VII stands an information board funded by the Poznań Branch of the Institute of National Remembrance.",
-                "On 18 September 2026 granite slabs appeared next to the oaks, bearing the victim's first name and surname, date of birth and place of death, and where the documentation allowed also military rank. QR codes lead to the “Katyń 1940” service with biographies.",
+                "On 18 September 2026, 116 name plaques were unveiled and blessed next to the oaks. The QR codes on them lead to biographies of the victims.",
             ]),
             ("Good to know", [
                 "The grove lies right next to Fort VII, a former German camp that is today the Museum of the Martyrdom of Greater Poland People. The two places are easy to combine in one visit.",

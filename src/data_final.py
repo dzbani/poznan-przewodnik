@@ -309,7 +309,7 @@ FINAL = [
         credit="okraglak",
         sources=[("poznan.pl: Dom Towarowy „Okrąglak”", P + "inne-atrakcje,poi,3391/dom-towarowy-okraglak,51457.html"),
                  ("zabytek.pl: Powszechny Dom Towarowy „Okrąglak” (data otwarcia)", "https://zabytek.pl/en/obiekty/poznan-powszechny-dom-towarowy-okraglak-2"),
-                 ("TVN24: „Okrąglak kończy 60 lat”", "https://tvn24.pl/poznan/60-lat-okraglaka-ra509988-3291309")],
+                 ("poznan.pl: Okrągłe urodziny Okrąglaka (otwarcie w styczniu 1955)", "https://www.poznan.pl/mim/bm/news/wydarzenia-poznanskie,c,10/okragle-urodziny-okraglaka,88933.html")],
     ),
     dict(
         slug="linie-turystyczne", cat="rodzina", name="Zabytkowe tramwaje i autobusy (linie turystyczne)",

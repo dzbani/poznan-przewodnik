@@ -162,7 +162,7 @@ TRIPS2 = [
             ("Co zobaczyć", [
                 "W zbiorach jest 30 parowozów i 19 historycznych wagonów (wg strony parowozowni), w tym słynny Pm36-2 „Piękna Helena” z 1937 roku. W 2026 roku pociągi planowe prowadził głównie parowóz Pt47-65.",
                 "Zabytkową obrotnicę z 1907 roku, wieżę wodną oraz działające warsztaty naprawcze, w których maszyny i urządzenia utrzymywane są w stylu lat pięćdziesiątych XX wieku.",
-                "Co roku na przełomie kwietnia i maja odbywa się Parada Parowozów (jubileuszowa, 30. edycja miała miejsce 2 maja 2026 roku).",
+                "Parowozownia organizuje Paradę Parowozów; jej jubileuszowa, 30. edycja odbyła się 2 maja 2026 roku.",
             ]),
             ("Warto wiedzieć", [
                 "Strona parowozowni radzi przyjść krótko przed odjazdem lokomotywy, żeby zobaczyć tradycyjne przygotowanie parowozu do drogi.",
@@ -192,8 +192,7 @@ TRIPS2 = [
                  ("Parowozownia Wolsztyn: o parowozowni (zbiory, charakter obiektu)", "https://parowozowniawolsztyn.pl/?page_id=2233"),
                  ("Parowozownia Wolsztyn: historia (1907, 1991, od 2016)", "https://parowozowniawolsztyn.pl/?page_id=2201"),
                  ("Parowozownia Wolsztyn: podsumowanie 2026 roku", "https://parowozowniawolsztyn.pl/?p=3754"),
-                 ("PKP Cargo: komunikat o certyfikacie dla Parowozowni Wolsztyn (2.01.2017)", "https://pkpcargo.com/wp-content/uploads/2023/10/komunikatprasowycertyfikatdlaparowozwniwolsztyn.pdf"),
-                 ("PAP/dzieje.pl: jubileuszowa 30. Parada Parowozów (19.04.2026)", "https://dzieje.pl/wiadomosci/10-lokomotyw-z-polski-i-europy-na-jubileuszowej-paradzie-w-wolsztynie")],
+                 ("PKP Cargo: komunikat o certyfikacie dla Parowozowni Wolsztyn (2.01.2017)", "https://pkpcargo.com/wp-content/uploads/2023/10/komunikatprasowycertyfikatdlaparowozwniwolsztyn.pdf")],
     ),
     dict(
         slug="giecz", cat="wycieczki", name="Gród w Gieczu (rezerwat archeologiczny)",

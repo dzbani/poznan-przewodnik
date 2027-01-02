@@ -31,7 +31,7 @@ EN = {
         img_alt="Colourful townhouses and the town hall on the Old Market Square in Poznań",
         short="The heart of the city since the 13th century. A Renaissance town hall and two goats butting heads at 12:00 and 15:00.",
         badge="Free",
-        status="The museum in the Town Hall is closed to visitors because of conservation and renovation works. Reopening of all the spaces is planned for 2028. The date may change, so check the museum's current notice. The goats are shown daily at 12:00 and 15:00.",
+        status="The museum in the Town Hall is closed to visitors because of conservation and renovation works. Reopening of all the spaces is planned for the turn of 2027 and 2028. The date may change, so check the museum's current notice. The goats are shown daily at 12:00 and 15:00.",
         lead="Stary Rynek (Old Market Square) is the main square of Poznań's Old Town. In its middle stands the town hall, first mentioned in 1310.",
         sections=[
             ("About the place", [
@@ -56,7 +56,7 @@ EN = {
                 "Within a few hundred metres are: the Rogal Museum of Poznań (Rogalowe Muzeum), the Poznań Parish Church, the Archaeological Museum and the Museum of the Greater Poland Uprising.",
             ]),
         ],
-        hours=[("Square", "open 24 hours"), ("Poznań Goats", "daily at 12:00 and 15:00"), ("Museum in the Town Hall", "closed; reopening planned for 2028")],
+        hours=[("Square", "open 24 hours"), ("Poznań Goats", "daily at 12:00 and 15:00"), ("Museum in the Town Hall", "closed; reopening planned for late 2027/early 2028")],
         tickets=[("Square and goats", "free")],
     ),
     "ostrow-tumski": dict(
