@@ -19,7 +19,7 @@ EXTRA = [
             ("Jak zwiedzać", [
                 "Bilety kupuje się na konkretną godzinę. Na wystawę wchodzi się co 15 minut, w grupach do 15 osób. Ostatnie wejście jest godzinę przed zamknięciem.",
                 "Na zwiedzanie warto zarezerwować około 2 godzin.",
-                "W 2027 roku Centrum jest zamknięte także 1 stycznia, 27–29 marca, 4 maja, 6–10 września, 1 listopada, 24–26 grudnia i 31 grudnia. W 2026 roku w pierwsze czwartki miesiąca w godzinach 16:00–18:00 obowiązywały ciche godziny; harmonogramu na 2027 rok strona jeszcze nie podaje.",
+                "W 2027 roku Centrum jest zamknięte także 1 stycznia, 27–29 marca, 4 maja, 6–10 września, 1 listopada, 24–26 grudnia i 31 grudnia. Otwarte będzie za to w poniedziałki 3 maja i 27 grudnia. W 2026 roku w pierwsze czwartki miesiąca w godzinach 16:00–18:00 obowiązywały ciche godziny; harmonogramu na 2027 rok strona jeszcze nie podaje.",
                 "Audioprzewodnik jest w cenie biletu, w pięciu językach. Są też wersje z tłumaczeniem na polski język migowy, z audiodeskrypcją i w tekście łatwym do czytania.",
             ]),
         ],

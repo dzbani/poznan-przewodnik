@@ -37,7 +37,7 @@ TRIPS = [
         hours=[("Wt–nd, 14.02–30.04 i 1.10–13.12", "10:00–15:15, ostatnie wejście 14:30"),
                ("Wt–nd, 1.05–30.09", "10:00–17:00, ostatnie wejście 16:15"),
                ("Czwartki w maju i czerwcu", "10:00–20:00, ostatnie wejście 19:00"),
-               ("Poniedziałek", "nieczynne"), ("11.11", "10:00–15:00, ostatnie wejście 14:15"),
+               ("Poniedziałek", "nieczynne"),
                ("Od 14.12", "sezon 2026 zakończony; godzin na zimę i na 2027 rok strona zamku nie podaje")],
         tickets=[("Normalny", "40 zł"), ("Ulgowy (m.in. dzieci, młodzież, emeryci)", "20 zł"),
                  ("Audioprzewodnik", "15 zł"), ("Przewodnik po polsku (grupa)", "150 zł"), ("Przewodnik po angielsku lub niemiecku (grupa)", "200 zł")],

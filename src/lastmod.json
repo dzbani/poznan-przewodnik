@@ -33,7 +33,7 @@
 },
 "atrakcje/centrum-szyfrow-enigma.html": {
 "date": "2027-01-02",
-"hash": "9a175e9ca308b13a8479836bc675143b"
+"hash": "bae573c4fb983828cd2cea4f8d72351a"
 },
 "atrakcje/cmentarz-zasluzonych-wielkopolan.html": {
 "date": "2027-01-01",
@@ -680,8 +680,8 @@
 "hash": "6b6176f90189f3c8273006473fec7cf0"
 },
 "atrakcje/zamek-kornik.html": {
-"date": "2027-01-01",
-"hash": "1bc2cdcf32ab2fd9ff983cc63d6482fd"
+"date": "2027-01-02",
+"hash": "6329fbd69641b305dd5bae189bd5e922"
 },
 "atrakcje/zamek-krolewski.html": {
 "date": "2027-01-01",
@@ -725,7 +725,7 @@
 },
 "en/attractions/centrum-szyfrow-enigma.html": {
 "date": "2027-01-02",
-"hash": "efc28f8809adb4190df693959dc97e55"
+"hash": "e6df22d2589fc012c3198e431940852b"
 },
 "en/attractions/cmentarz-zasluzonych-wielkopolan.html": {
 "date": "2027-01-01",
@@ -1372,8 +1372,8 @@
 "hash": "25b45e523ecaa6f8696f7bca9c3b49ed"
 },
 "en/attractions/zamek-kornik.html": {
-"date": "2027-01-01",
-"hash": "1966b1af84d2be37aad87af917fd300f"
+"date": "2027-01-02",
+"hash": "035ca64affef1c5890807345d6577bd6"
 },
 "en/attractions/zamek-krolewski.html": {
 "date": "2027-01-01",
@@ -1385,7 +1385,7 @@
 },
 "en/changes.html": {
 "date": "2027-01-02",
-"hash": "d68a27d313e4243af1252c3f53852f7f"
+"hash": "fd0934955e6169202d9b888921b23e68"
 },
 "en/christmas-markets.html": {
 "date": "2027-01-02",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-02",
-"hash": "57f59b971c08721219ebb9d0cc44e397"
+"hash": "a542a27014fe035b88cde06e20be62ee"
 }
 }

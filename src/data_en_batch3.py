@@ -185,7 +185,7 @@ EN_BATCH3 = {
         hours=[("Tue–Sun, 14 Feb–30 Apr and 1 Oct–13 Dec", "10:00–15:15, last entry 14:30"),
                ("Tue–Sun, 1 May–30 Sep", "10:00–17:00, last entry 16:15"),
                ("Thursdays in May and June", "10:00–20:00, last entry 19:00"),
-               ("Monday", "closed"), ("11 Nov", "10:00–15:00, last entry 14:15"),
+               ("Monday", "closed"),
                ("From 14 Dec", "the 2026 season has ended; the castle's website gives no hours for winter or for 2027")],
         tickets=[("Standard", "PLN 40"), ("Reduced (including children, young people and pensioners)", "PLN 20"),
                  ("Audio guide", "PLN 15"), ("Guide in Polish (group)", "PLN 150"), ("Guide in English or German (group)", "PLN 200")],

@@ -1,7 +1,7 @@
 {
  "_about": "06ffcc391550",
  "_calendar": "a6f284997e32",
- "_changes": "e7a4f22c8b46",
+ "_changes": "80cd500d65b4",
  "_markets": "89cec69ed87d",
  "_method": "40338aaac06f",
  "_museums": "7284b6fcdc05",
@@ -17,7 +17,7 @@
  "biskupin": "3fd203b38e6d",
  "brama-poznania": "4768f101f32c",
  "bulwary-warta": "53a95bb8f402",
- "centrum-szyfrow-enigma": "9792baaf1579",
+ "centrum-szyfrow-enigma": "6eb7c18efa65",
  "cmentarz-zasluzonych-wielkopolan": "4d198988639a",
  "collegium-minus": "a223eb478603",
  "cytadela": "00998a56355a",
@@ -179,6 +179,6 @@
  "zagroda-zwierzat-goluchow": "3c01d7af5248",
  "zamek-cesarski": "7c8b35b839b0",
  "zamek-goluchow": "c4dcc2342d4f",
- "zamek-kornik": "0c6683c73dcf",
+ "zamek-kornik": "ccd5187bd835",
  "zamek-krolewski": "fc88688feb55"
 }
