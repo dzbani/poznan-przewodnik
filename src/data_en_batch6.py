@@ -184,9 +184,9 @@ EN_BATCH6 = {
     "parowozownia-wolsztyn": dict(
         name="Wolsztyn Steam Locomotive Depot",
         img_alt="A row of steam locomotives in front of the depot doors in Wolsztyn",
-        short="A working locomotive depot from 1907, from which steam locomotives leave with passenger trains. Visits daily 7:00–16:00.",
+        short="A working locomotive depot from 1907; outside the winter break, steam locomotives leave from here with passenger trains. Visits daily 7:00–16:00.",
         badge="Daily",
-        status=None,
+        status="From 1 December 2026 until mid-March 2027 no steam locomotive runs the scheduled trains – railbuses replace it.",
         lead="The depot in Wolsztyn is a working steam locomotive station from which trains with a steam locomotive still leave today. The hall with its water tower was built in 1907.",
         sections=[
             ("History", [
@@ -194,19 +194,19 @@ EN_BATCH6 = {
                 "In June 2016 a cultural institution was established here, and at the beginning of 2017 it received a railway carrier certificate.",
             ]),
             ("What to see", [
-                "The collection includes 30 steam locomotives and 19 historic carriages (according to the depot's website), among them the famous Pm36-2 “Beautiful Helen” of 1937. In scheduled service the locomotives are most often of the Ol49 or Pt47 class.",
+                "The collection includes 30 steam locomotives and 19 historic carriages (according to the depot's website), among them the famous Pm36-2 “Beautiful Helen” of 1937. In 2026 the scheduled trains were hauled mainly by the Pt47-65 locomotive.",
                 "A historic turntable from 1907, the water tower and working repair workshops, where the machines and equipment are kept in the style of the 1950s.",
                 "Every year at the turn of April and May the Steam Locomotive Parade takes place (the jubilee 30th edition was held on 2 May 2026).",
             ]),
             ("Good to know", [
                 "The depot's website advises coming shortly before a locomotive departs, to see the traditional preparation of a steam engine for the road.",
-                "On Saturdays the steam train runs from Wolsztyn to Poznań Główny (according to the timetable valid from 7 March 2026: departure from Wolsztyn 10:46, arrival 12:50, return from Poznań Główny 15:21). On weekdays it runs on the Wolsztyn–Zbąszynek route, and on Sundays and public holidays it does not run in scheduled service. You can buy tickets on the Koleje Wielkopolskie website, at the ticket office at the station or from the train manager. Before you travel, check the current timetable on the depot's website.",
+                "Outside the winter break, the steam train runs from Monday to Friday between Wolsztyn and Zbąszynek and on Saturdays to Poznań Główny. It does not run in scheduled service on Sundays and public holidays. You can buy tickets on the Koleje Wielkopolskie website, at the ticket office at the station or from the train manager. Before you travel, check the current timetable on the depot's website.",
                 "The price list on the depot's website has applied since 1 January 2025. Guided visits require advance booking.",
             ]),
         ],
         hours=[("Daily, including Sundays and public holidays (autumn–winter hours, 1 Oct 2026 – 31 Mar 2027)", "7:00–16:00"), ("Last entry", "15:00")],
         tickets=[("Standard", "PLN 20"), ("Reduced", "PLN 15"), ("Guide (booking)", "PLN 80"), ("Children under 7", "free"), ("Leaders of organised groups (1 per 15 people)", "free")],
-        getting=[("Train", "Koleje Wielkopolskie trains run from Poznań Główny to Wolsztyn. On Saturdays one run is operated by a steam locomotive, but the one from Poznań (departure 15:21) reaches Wolsztyn at 17:46, after the depot has closed. For a visit, therefore, choose an earlier, ordinary train."),
+        getting=[("Train", "Koleje Wielkopolskie trains run from Poznań Główny to Wolsztyn. Outside the winter break, one run on Saturdays is operated by a steam locomotive. Before you travel, check in the timetable when it reaches Wolsztyn and whether you will still be in time to visit."),
                  ("Public transport", "Check the connection from Poznań in the route planner (link above).")],
     ),
     "puszcza-zielonka": dict(
@@ -293,18 +293,18 @@ EN_BATCH6 = {
         short="A neoclassical palace from the end of the 18th century, where Mickiewicz lived in 1831. A museum and park. Free admission on Tuesdays.",
         badge="Tue–Sun",
         status="The National Museum in Poznań announces that on Tuesday 12 January 2027 it and all its branches will be closed to visitors.",
-        lead="Śmiełów Palace is a neoclassical residence from the end of the 18th century, designed by Stanisław Zawadzki. In August 1831 Adam Mickiewicz stayed in it. Since 1970 the palace has belonged to the National Museum in Poznań and is a museum of the poet.",
+        lead="Śmiełów Palace is a neoclassical residence from the end of the 18th century, designed by Stanisław Zawadzki. In August 1831 Adam Mickiewicz stayed in it. In 1970 the National Museum in Poznań took over the palace and, after renovation, turned it into a museum of the poet.",
         sections=[
             ("Palace and park", [
-                "The building has a monumental Ionic portico and neo-Palladian arcaded galleries. Characteristic outbuildings with mansard roofs adjoin the palace.",
-                "Around it stretches about 14 hectares of park in the English style. Mickiewicz is said to have planted an oak here in 1831, a symbol of Poland's rebirth.",
+                "The palace was built on a horseshoe plan. It has a monumental Ionic portico, neo-Palladian arcaded galleries and distinctive outbuildings with broken roofs of the so-called Cracow type.",
+                "A landscape park in the English style, of almost 14 hectares, lies to the north and east of the palace. According to a story, on hearing in 1831 that the defence of Warsaw had fallen, Mickiewicz planted a young oak there and spoke of Poland's rebirth. The tree grew until the 1920s.",
             ]),
             ("Museum", [
                 "The museum combines mementoes connected with Mickiewicz with the history of the palace itself and its former owners.",
             ]),
             ("Good to know", [
                 "The ticket office closes 30 minutes before the museum closes. The building has no lift, there are steps at the main entrance, and the toilet is not adapted for people with disabilities.",
-                "The museum is closed on, among other days, 1 January, at Easter, on Corpus Christi, on 1 November and on 24–26 and 31 December. On 6 January, 1 May, 3 May, 15 August and 11 November Sunday hours apply.",
+                "The museum is closed on 1 January, from Good Friday to Easter Monday, on Corpus Christi, on 1 November and on 24–26 and 31 December. On 6 January, 1 May, 3 May, 15 August and 11 November Sunday hours apply.",
             ]),
         ],
         hours=[("Tue–Fri", "9:00–16:00"), ("Sat–Sun", "10:00–16:00"), ("Monday", "closed")],

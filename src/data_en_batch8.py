@@ -108,9 +108,9 @@ EN_BATCH8 = {
         sections=[
             ("What to see", [
                 "Mementoes of Fiedler's expeditions: masks and ritual sculptures, bows and blowpipes, tropical butterflies, spiders and scorpions, as well as souvenirs of the Second World War and Squadron 303.",
-                "The exhibition “The Mysterious World of the Indians”, opened in 2003 in a separate building.",
-                "The Garden of Tolerance around the villa, with models of sculptures and buildings important to various civilisations, among them a 6.5-metre statue of the Bamiyan Buddha, the Gate of the Sun from Tiahuanaco and an Olmec head from Mexico.",
-                "A copy of the caravel Santa Maria in the garden.",
+                "The exhibition “The Mysterious World of the Indians”, opened in 2003 in new rooms.",
+                "The Garden of Cultures and Tolerance around the villa, with copies of sculptures and models of buildings from various civilisations, among them a 6.5-metre statue from Easter Island, the Gate of the Sun from Tiahuanaco, an Olmec head from Mexico and a 1:9 copy of the Bamiyan Buddha.",
+                "Full-size replicas of the caravel Santa Maria and of a Hawker Hurricane fighter.",
             ]),
             ("Good to know", [
                 "Since 1991 the museum has supported itself, without city subsidies.",
@@ -235,12 +235,12 @@ EN_BATCH8 = {
         short="Four historic manor buildings with exhibitions on the forest, forestry and its technology. Tue–Sun 10:00–16:00.",
         badge="Tue–Sun",
         status=None,
-        lead="The Forestry Museum operates in the Forest Culture Centre in Gołuchów, in 19th-century manor buildings of the Działyński family's castle and park complex. It opened in October 1986 and since 1987 has been an independent unit of the State Forests. Next door are the castle, the park-arboretum and the Animal Show Enclosure.",
+        lead="The Forestry Museum operates in the Forest Culture Centre in Gołuchów, in 19th-century manor buildings of the Działyński family's castle and park complex. It opened in October 1986, and the Centre itself has been an independent unit of the State Forests since 1987. Next door are the castle, the park-arboretum and the Animal Show Enclosure.",
         sections=[
             ("Exhibitions", [
-                "The Outbuilding (Oficyna): the exhibitions “The Culture-Forming Role of the Forest” (paintings, prints, sculptures, ceramics and glass inspired by the forest) and “The History of Forestry in Poland”, from the time of the partitions to communist Poland, with models of old charcoal kilns, tar works and forest beehives, among other things. The building arose from a distillery of 1852–1853 and owes its look to Izabella and Jan Działyński: later stages of extension (1872–1874 and 1890–1895) gave it the form that some call a palace. The museum was opened here on 4 October 1986.",
-                "The Coach House of 1854: “Meeting the Forest”, on the geography, ecology and botany of the forest. It shows, among other things, 256 species of forest plants, fungi and animals from the Polish Red Data Book, and the 19th-century “tree books” of Prof. Carl von Hinterlang. There is also a multimedia model of the centre.",
-                "The Sheepfold of 1849 (1,039 m²): “Forest Technology”, with machines for producing charcoal, tar, pitch, potash, turpentine and soot, and old measuring instruments. A glazed passage links it with the Coach House. It was built by Wincent Kalkstein, then owner of the Gołuchów estate, and thoroughly restored in 2003–2005.",
+                "The Outbuilding (Oficyna): the exhibitions “The Culture-Forming Role of the Forest” (paintings, prints, sculptures, ceramics and glass inspired by the forest) and “The History of Forestry in Poland”, from the earliest ways of using the forest to communist Poland, with models of old charcoal kilns, tar works and forest beehives, among other things. The building arose from a distillery of 1852–1853 and owes its look to Izabella and Jan Działyński: later stages of extension (1872–1874 and 1890–1895) gave it the form that some call a palace. The museum was opened here on 4 October 1986.",
+                "The Coach House of 1854: “Meeting the Forest”, on the geography, ecology and botany of the forest. It shows, among other things, threatened species of plants, fungi and animals from the Polish Red Data Book, and the 19th-century “tree books” of Prof. Carl von Hinterlang. There is also a multimedia model of the centre.",
+                "The Sheepfold of 1849 (1,039 m²): “Forest Technology”, with foresters' tools and machines, models showing how charcoal, tar, pitch, potash, turpentine and soot were once made, and measuring and surveying instruments. A glazed passage links it with the Coach House. It was built by Wincent Kalkstein, then owner of the Gołuchów estate, and thoroughly restored in 2003–2005.",
                 "The Dybul, a former cowshed: “Forest Protection”, on the natural and man-made threats to the forest. The name comes from the miller Dybuł, who lived at this spot in the park in the 17th century.",
             ]),
             ("Good to know", [
@@ -252,6 +252,7 @@ EN_BATCH8 = {
         hours=[("Tue–Sun", "10:00–16:00"), ("Last entry", "15:15"), ("Monday", "closed")],
         tickets=[("Full (all buildings)", "PLN 25"), ("Reduced", "PLN 18"), ("Family (2 adults + up to 3 children)", "PLN 40"),
                  ("Single building (Outbuilding, Coach House, Sheepfold)", "PLN 15, reduced PLN 10"),
+                 ("Dybul or the forester's lodge (Chałupa)", "PLN 5"),
                  ("Large Family Card", "50% of the standard ticket")],
         getting=[TRIP_ROUTE],
     ),

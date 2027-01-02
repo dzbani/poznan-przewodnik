@@ -1744,3 +1744,8 @@ for _a in ATTRACTIONS:
 for _a in ATTRACTIONS:
     if _a["slug"] in ("jezyce", "rynek-srodecki", "plac-wolnosci", "centrum-szyfrow-enigma", "muzeum-bambrow"):
         _a["checked"] = "02.01.2027"
+
+# Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 4: Gołuchów, Śmiełów, Fiedler, Szreniawa, Wolsztyn), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("muzeum-lesnictwa-goluchow", "palac-smielow", "fiedler", "szreniawa", "parowozownia-wolsztyn"):
+        _a["checked"] = "02.01.2027"

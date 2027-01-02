@@ -61,18 +61,18 @@ TRIPS2 = [
         short="Klasycystyczny pałac z końca XVIII wieku, w którym w 1831 roku mieszkał Mickiewicz. Muzeum i park. We wtorki wstęp wolny.",
         badge="Wt–nd",
         status=("warning", "Muzeum Narodowe w Poznaniu informuje, że we wtorek 12 stycznia 2027 roku ono i wszystkie jego oddziały będą nieczynne dla zwiedzających."),
-        lead="Pałac w Śmiełowie to klasycystyczna rezydencja z końca XVIII wieku, zaprojektowana przez Stanisława Zawadzkiego. W sierpniu 1831 roku zatrzymał się w niej Adam Mickiewicz. Od 1970 roku pałac należy do Muzeum Narodowego w Poznaniu i jest muzeum poety.",
+        lead="Pałac w Śmiełowie to klasycystyczna rezydencja z końca XVIII wieku, zaprojektowana przez Stanisława Zawadzkiego. W sierpniu 1831 roku zatrzymał się w niej Adam Mickiewicz. W 1970 roku pałac przejęło Muzeum Narodowe w Poznaniu i po remoncie urządziło w nim muzeum poety.",
         sections=[
             ("Pałac i park", [
-                "Budynek ma monumentalny portyk joński i neopalladiańskie galerie arkadowe. Do pałacu dochodzą charakterystyczne oficyny z dachami mansardowymi.",
-                "Wokół rozciąga się około 14 hektarów parku w stylu angielskim. Podobno Mickiewicz posadził tu w 1831 roku dąb, symbol odrodzenia Polski.",
+                "Pałac zbudowano na planie podkowy. Ma monumentalny portyk joński, neopalladiańskie galerie arkadowe i charakterystyczne oficyny z łamanymi dachami, tzw. krakowskimi.",
+                "Od północy i wschodu pałac otacza prawie 14-hektarowy park krajobrazowy w stylu angielskim. Według opowieści Mickiewicz na wieść o upadku obrony Warszawy w 1831 roku posadził w nim dąbek i mówił o odrodzeniu Polski. Drzewo rosło do lat 20. XX wieku.",
             ]),
             ("Muzeum", [
                 "Muzeum łączy pamiątki związane z Mickiewiczem z historią samego pałacu i jego dawnych właścicieli.",
             ]),
             ("Warto wiedzieć", [
                 "Kasa zamyka się 30 minut przed zamknięciem muzeum. Budynek nie ma windy, przy wejściu głównym są schody, a toaleta nie jest dostosowana do osób z niepełnosprawnościami.",
-                "Muzeum jest nieczynne m.in. 1 stycznia, w Wielkanoc, w Boże Ciało, 1 listopada oraz 24–26 i 31 grudnia. W dni 6 stycznia, 1 maja, 3 maja, 15 sierpnia i 11 listopada obowiązują godziny niedzielne.",
+                "Muzeum jest nieczynne 1 stycznia, od Wielkiego Piątku do Poniedziałku Wielkanocnego, w Boże Ciało, 1 listopada, 24–26 i 31 grudnia. W dni 6 stycznia, 1 maja, 3 maja, 15 sierpnia i 11 listopada obowiązują godziny niedzielne.",
             ]),
         ],
         address="Śmiełów 1, 63-210 Żerków",
@@ -88,8 +88,7 @@ TRIPS2 = [
             ("Komunikacja", "Połączenie z Poznania sprawdź w wyszukiwarce tras (link powyżej)."),
         ]),
         sources=[("Muzeum Narodowe w Poznaniu: wizyta w Muzeum Mickiewicza w Śmiełowie (godziny, ceny 2026)", "https://mnp.art.pl/profile/wizyta-muzeum-mickiewicza-w-smielowie"),
-                 ("Muzeum Narodowe w Poznaniu: Muzeum A. Mickiewicza w Śmiełowie", "https://mnp.art.pl/muzeum-a-mickiewicza-w-smielowie"),
-                 ("Wikipedia: Pałac w Śmiełowie", "https://pl.wikipedia.org/wiki/Pałac_w_Śmiełowie")],
+                 ("Muzeum Narodowe w Poznaniu: Muzeum A. Mickiewicza w Śmiełowie", "https://mnp.art.pl/muzeum-a-mickiewicza-w-smielowie")],
     ),
     dict(
         slug="wpe-dziekanowice", cat="wycieczki", name="Wielkopolski Park Etnograficzny w Dziekanowicach",
@@ -144,9 +143,9 @@ TRIPS2 = [
     dict(
         slug="parowozownia-wolsztyn", cat="wycieczki", name="Parowozownia Wolsztyn",
         img="parowozownia-wolsztyn", img_alt="Rząd parowozów przed wrotami lokomotywowni w Wolsztynie",
-        short="Czynna parowozownia z 1907 roku, skąd wyjeżdżają parowozy z pociągami pasażerskimi. Zwiedzanie codziennie 7:00–16:00.",
+        short="Czynna parowozownia z 1907 roku; poza zimową przerwą wyjeżdżają stąd parowozy z pociągami pasażerskimi. Zwiedzanie codziennie 7:00–16:00.",
         badge="Codziennie",
-        status=None,
+        status=("warning", "Od 1 grudnia 2026 do połowy marca 2027 roku parowóz nie prowadzi pociągów planowych – zastępują go szynobusy."),
         lead="Parowozownia w Wolsztynie to czynna stacja parowozów, z której do dziś wyjeżdżają pociągi z lokomotywą parową. Halę z wieżą wodną zbudowano w 1907 roku.",
         sections=[
             ("Historia", [
@@ -154,13 +153,13 @@ TRIPS2 = [
                 "W czerwcu 2016 roku powołano tu instytucję kultury, a na początku 2017 roku otrzymała ona certyfikat przewoźnika kolejowego.",
             ]),
             ("Co zobaczyć", [
-                "W zbiorach jest 30 parowozów i 19 historycznych wagonów (wg strony parowozowni), w tym słynny Pm36-2 „Piękna Helena” z 1937 roku. W ruchu planowym najczęściej jeżdżą parowozy serii Ol49 lub Pt47.",
+                "W zbiorach jest 30 parowozów i 19 historycznych wagonów (wg strony parowozowni), w tym słynny Pm36-2 „Piękna Helena” z 1937 roku. W 2026 roku pociągi planowe prowadził głównie parowóz Pt47-65.",
                 "Zabytkową obrotnicę z 1907 roku, wieżę wodną oraz działające warsztaty naprawcze, w których maszyny i urządzenia utrzymywane są w stylu lat pięćdziesiątych XX wieku.",
                 "Co roku na przełomie kwietnia i maja odbywa się Parada Parowozów (jubileuszowa, 30. edycja miała miejsce 2 maja 2026 roku).",
             ]),
             ("Warto wiedzieć", [
                 "Strona parowozowni radzi przyjść krótko przed odjazdem lokomotywy, żeby zobaczyć tradycyjne przygotowanie parowozu do drogi.",
-                "Pociąg z parowozem w soboty jedzie z Wolsztyna do Poznania Głównego (według rozkładu obowiązującego od 7.03.2026: odjazd z Wolsztyna 10:46, przyjazd 12:50, powrót z Poznania Głównego 15:21). W dni robocze kursuje na trasie Wolsztyn–Zbąszynek, a w niedziele i święta w ruchu planowym nie jeździ. Bilety kupisz na stronie Kolei Wielkopolskich, w kasie na dworcu lub u kierownika pociągu. Przed wyjazdem sprawdź aktualny rozkład na stronie parowozowni.",
+                "Poza zimową przerwą pociąg z parowozem jeździ od poniedziałku do piątku na trasie Wolsztyn–Zbąszynek, a w soboty do Poznania Głównego. W niedziele i święta nie kursuje w ruchu planowym. Bilety kupisz na stronie Kolei Wielkopolskich, w kasie na dworcu lub u kierownika pociągu. Przed wyjazdem sprawdź aktualny rozkład na stronie parowozowni.",
                 "Cennik na stronie parowozowni obowiązuje od 1 stycznia 2025 roku. Zwiedzanie z przewodnikiem wymaga wcześniejszej rezerwacji.",
             ]),
         ],
@@ -176,18 +175,18 @@ TRIPS2 = [
         phone="+48 506 985 166", www=("parowozowniawolsztyn.pl", "https://parowozowniawolsztyn.pl/"),
         credit="parowozownia-wolsztyn",
         trip=dict(lat=52.106184, lon=16.112819, getting=[
-            ("Pociąg", "Z Poznania Głównego do Wolsztyna jeżdżą pociągi Kolei Wielkopolskich. W soboty jeden kurs obsługuje parowóz, ale ten z Poznania (odjazd 15:21) dojeżdża do Wolsztyna o 17:46, czyli po zamknięciu parowozowni. Na zwiedzanie wybierz więc wcześniejszy, zwykły pociąg."),
+            ("Pociąg", "Z Poznania Głównego do Wolsztyna jeżdżą pociągi Kolei Wielkopolskich. Poza zimową przerwą w soboty jeden kurs obsługuje parowóz. Przed wyjazdem sprawdź w rozkładzie, o której dojeżdża do Wolsztyna i czy zdążysz jeszcze na zwiedzanie."),
             ("Komunikacja", "Połączenie z Poznania sprawdź w wyszukiwarce tras (link powyżej)."),
         ]),
-        sources=[("Parowozownia Wolsztyn: strona główna (godziny od 1.10.2026)", "https://parowozowniawolsztyn.pl/"),
+        sources=[("Parowozownia Wolsztyn: rozkład jazdy parowozów (zimowa przerwa 2026/2027)", "https://parowozowniawolsztyn.pl/?page_id=2141"),
+                 ("Parowozownia Wolsztyn: strona główna (godziny od 1.10.2026)", "https://parowozowniawolsztyn.pl/"),
                  ("Parowozownia Wolsztyn: godziny otwarcia", "https://parowozowniawolsztyn.pl/?page_id=2131"),
                  ("Parowozownia Wolsztyn: ceny biletów (cennik od 1.01.2025)", "https://parowozowniawolsztyn.pl/?page_id=2136"),
-                 ("Parowozownia Wolsztyn: rozkład jazdy parowozów", "https://parowozowniawolsztyn.pl/?page_id=2141"),
                  ("Parowozownia Wolsztyn: o parowozowni (zbiory, charakter obiektu)", "https://parowozowniawolsztyn.pl/?page_id=2233"),
                  ("Parowozownia Wolsztyn: historia (1907, 1991, od 2016)", "https://parowozowniawolsztyn.pl/?page_id=2201"),
+                 ("Parowozownia Wolsztyn: podsumowanie 2026 roku", "https://parowozowniawolsztyn.pl/?p=3754"),
                  ("PKP Cargo: komunikat o certyfikacie dla Parowozowni Wolsztyn (2.01.2017)", "https://pkpcargo.com/wp-content/uploads/2023/10/komunikatprasowycertyfikatdlaparowozwniwolsztyn.pdf"),
-                 ("PAP/dzieje.pl: jubileuszowa 30. Parada Parowozów (19.04.2026)", "https://dzieje.pl/wiadomosci/10-lokomotyw-z-polski-i-europy-na-jubileuszowej-paradzie-w-wolsztynie"),
-                 ("Wikipedia: Parowozownia Wolsztyn", "https://pl.wikipedia.org/wiki/Parowozownia_Wolsztyn")],
+                 ("PAP/dzieje.pl: jubileuszowa 30. Parada Parowozów (19.04.2026)", "https://dzieje.pl/wiadomosci/10-lokomotyw-z-polski-i-europy-na-jubileuszowej-paradzie-w-wolsztynie")],
     ),
     dict(
         slug="giecz", cat="wycieczki", name="Gród w Gieczu (rezerwat archeologiczny)",
@@ -284,12 +283,12 @@ TRIPS2 = [
         short="Cztery zabytkowe budynki podworskie z wystawami o lesie, leśnictwie i jego technice. Wt–nd 10:00–16:00.",
         badge="Wt–nd",
         status=None,
-        lead="Muzeum Leśnictwa działa w Ośrodku Kultury Leśnej w Gołuchowie, w XIX-wiecznych budynkach podworskich zespołu zamkowo-parkowego Działyńskich. Otwarto je w październiku 1986 roku, a od 1987 roku jest samodzielną jednostką Lasów Państwowych. Obok są zamek, park-arboretum i Pokazowa Zagroda Zwierząt.",
+        lead="Muzeum Leśnictwa działa w Ośrodku Kultury Leśnej w Gołuchowie, w XIX-wiecznych budynkach podworskich zespołu zamkowo-parkowego Działyńskich. Otwarto je w październiku 1986 roku, a sam ośrodek od 1987 roku jest samodzielną jednostką Lasów Państwowych. Obok są zamek, park-arboretum i Pokazowa Zagroda Zwierząt.",
         sections=[
             ("Wystawy", [
-                "Oficyna: wystawy „Kulturotwórcza rola lasu” (obrazy, grafiki, rzeźby, ceramika i szkło inspirowane lasem) oraz „Dzieje leśnictwa w Polsce”, od czasów zaborów po PRL, m.in. z modelami dawnych mielerzy, dziegciarni i barci leśnej. Budynek powstał na bazie gorzelni z lat 1852–1853, a swój wygląd zawdzięcza Izabelli i Janowi Działyńskim: kolejne etapy rozbudowy (1872–1874 i 1890–1895) dały formę, którą niektórzy nazywają pałacem. Muzeum otwarto tu 4 października 1986 roku.",
-                "Powozownia z 1854 roku: „Spotkanie z lasem”, o geografii, ekologii i botanice lasu. Pokazuje m.in. 256 gatunków roślin, grzybów i zwierząt leśnych z Polskiej Czerwonej Księgi oraz XIX-wieczne „księgi drzewne” prof. Carla von Hinterlanga. Jest tu też multimedialna makieta ośrodka.",
-                "Owczarnia z 1849 roku (1039 m²): „Technika leśna” z maszynami do produkcji węgla drzewnego, smoły, dziegciu, potażu, terpentyny i sadzy oraz dawnymi przyrządami pomiarowymi. Przeszklony pasaż łączy ją z Powozownią. Zbudował ją Wincent Kalkstein, ówczesny właściciel majątku gołuchowskiego, a w latach 2003–2005 gruntownie ją odrestaurowano.",
+                "Oficyna: wystawy „Kulturotwórcza rola lasu” (obrazy, grafiki, rzeźby, ceramika i szkło inspirowane lasem) oraz „Dzieje leśnictwa w Polsce”, od pierwotnych form korzystania z lasu po czasy PRL, m.in. z modelami dawnych mielerzy, dziegciarni i barci leśnej. Budynek powstał na bazie gorzelni z lat 1852–1853, a swój wygląd zawdzięcza Izabelli i Janowi Działyńskim: kolejne etapy rozbudowy (1872–1874 i 1890–1895) dały formę, którą niektórzy nazywają pałacem. Muzeum otwarto tu 4 października 1986 roku.",
+                "Powozownia z 1854 roku: „Spotkanie z lasem”, o geografii, ekologii i botanice lasu. Pokazuje m.in. zagrożone gatunki roślin, grzybów i zwierząt z Polskiej Czerwonej Księgi oraz XIX-wieczne „księgi drzewne” prof. Carla von Hinterlanga. Jest tu też multimedialna makieta ośrodka.",
+                "Owczarnia z 1849 roku (1039 m²): „Technika leśna” z narzędziami i maszynami leśników, makietami pokazującymi, jak dawniej wytwarzano węgiel drzewny, smołę, dziegieć, potaż, terpentynę i sadzę, oraz przyrządami pomiarowymi i geodezyjnymi. Przeszklony pasaż łączy ją z Powozownią. Zbudował ją Wincent Kalkstein, ówczesny właściciel majątku gołuchowskiego, a w latach 2003–2005 gruntownie ją odrestaurowano.",
                 "Dybul, dawna obora: „Ochrona lasu”, o zagrożeniach naturalnych i cywilizacyjnych dla lasu. Nazwa pochodzi od młynarza Dybuła, który w XVII wieku mieszkał w tym miejscu parku.",
             ]),
             ("Warto wiedzieć", [
@@ -309,6 +308,7 @@ TRIPS2 = [
             ("Ulgowy", "18 zł"),
             ("Rodzinny (2 dorosłych + do 3 dzieci)", "40 zł"),
             ("Pojedynczy obiekt (Oficyna, Powozownia, Owczarnia)", "15 zł, ulgowy 10 zł"),
+            ("Dybul lub Chałupa – leśniczówka", "5 zł"),
             ("Karta Dużej Rodziny", "50% biletu normalnego"),
         ],
         phone="+48 539 330 611", www=("okl.lasy.gov.pl", "https://www.okl.lasy.gov.pl/muzeum-lesnictwa"),
@@ -319,10 +319,10 @@ TRIPS2 = [
         sources=[("Ośrodek Kultury Leśnej w Gołuchowie: informacja turystyczna (godziny, ceny)", "https://www.okl.lasy.gov.pl/informacja-turystyczna"),
                  ("Ośrodek Kultury Leśnej w Gołuchowie: Muzeum Leśnictwa", "https://www.okl.lasy.gov.pl/muzeum-lesnictwa"),
                  ("Ośrodek Kultury Leśnej w Gołuchowie: Oficyna", "https://www.okl.lasy.gov.pl/oficyna"),
+                 ("Ośrodek Kultury Leśnej w Gołuchowie: Powozownia", "https://www.okl.lasy.gov.pl/powozownia"),
                  ("Ośrodek Kultury Leśnej w Gołuchowie: Owczarnia", "https://www.okl.lasy.gov.pl/owczarnia"),
                  ("Ośrodek Kultury Leśnej w Gołuchowie: Dybul", "https://www.okl.lasy.gov.pl/dybul"),
-                 ("Ośrodek Kultury Leśnej w Gołuchowie: historia", "https://www.okl.lasy.gov.pl/historia"),
-                 ("Wikipedia: Muzeum Leśnictwa w Gołuchowie", "https://pl.wikipedia.org/wiki/Muzeum_Leśnictwa_w_Gołuchowie")],
+                 ("Ośrodek Kultury Leśnej w Gołuchowie: historia", "https://www.okl.lasy.gov.pl/historia")],
     ),
     dict(
         slug="skansen-miniatur-pobiedziska", cat="wycieczki", name="Skansen Miniatur Szlaku Piastowskiego w Pobiedziskach",

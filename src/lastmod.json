@@ -1,7 +1,7 @@
 {
 "atrakcje.html": {
 "date": "2027-01-02",
-"hash": "ce5e02e80d86db021327bef8b16a19c1"
+"hash": "74f9f6a40e39f0fecea4407de6a642dd"
 },
 "atrakcje/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -60,8 +60,8 @@
 "hash": "f0f99518f4853b62c76dc61e99d0a99a"
 },
 "atrakcje/fiedler.html": {
-"date": "2027-01-01",
-"hash": "03a2718613d2f2ded2bda7f31d1dfe9f"
+"date": "2027-01-02",
+"hash": "7d1f2eced261c7128bfd3871db2e6dfc"
 },
 "atrakcje/fontanna-apolla.html": {
 "date": "2027-01-01",
@@ -340,8 +340,8 @@
 "hash": "60d1514778026ac15766d30372e3dbba"
 },
 "atrakcje/muzeum-lesnictwa-goluchow.html": {
-"date": "2027-01-01",
-"hash": "e9b17428e47aca1b63d1eb52accfe247"
+"date": "2027-01-02",
+"hash": "40c57758470f063ca0bc24ac0f4be7da"
 },
 "atrakcje/muzeum-narodowe.html": {
 "date": "2027-01-01",
@@ -416,8 +416,8 @@
 "hash": "54220373fc100ca384aa98574b631c74"
 },
 "atrakcje/palac-smielow.html": {
-"date": "2027-01-01",
-"hash": "3592c3177f5b31664c71023459b1d85a"
+"date": "2027-01-02",
+"hash": "f3cae2845450a42a2f1cf07d4cba5264"
 },
 "atrakcje/palmiarnia.html": {
 "date": "2027-01-02",
@@ -472,8 +472,8 @@
 "hash": "3996d34aa03f6a12adc19595401d9aaa"
 },
 "atrakcje/parowozownia-wolsztyn.html": {
-"date": "2027-01-01",
-"hash": "a1c5b3beaeda7e2595a088b809a2eb63"
+"date": "2027-01-02",
+"hash": "48bd73dc0d8278a20f101152df816e71"
 },
 "atrakcje/plac-wolnosci.html": {
 "date": "2027-01-02",
@@ -632,8 +632,8 @@
 "hash": "5f5390c06dab940bd646833b849d57d2"
 },
 "atrakcje/szreniawa.html": {
-"date": "2027-01-01",
-"hash": "47e5f252dc21cf6419efc04f7031962b"
+"date": "2027-01-02",
+"hash": "00a4bb8b03f3ae770c65f718e1155b8b"
 },
 "atrakcje/taras-widokowy-collegium-altum.html": {
 "date": "2027-01-01",
@@ -693,7 +693,7 @@
 },
 "en/attractions.html": {
 "date": "2027-01-02",
-"hash": "e371943eab48c16ade5f0dc591e00924"
+"hash": "492a6325ccec14ff892344988d32a4a7"
 },
 "en/attractions/akademia-lubranskiego.html": {
 "date": "2027-01-01",
@@ -752,8 +752,8 @@
 "hash": "cba5ef6dc837a8bd79ad0147e6af27fa"
 },
 "en/attractions/fiedler.html": {
-"date": "2027-01-01",
-"hash": "82b6ef24929dc46b89c53abd71f2a21d"
+"date": "2027-01-02",
+"hash": "bebd5ec318b61f6b6187fc17816ad5b0"
 },
 "en/attractions/fontanna-apolla.html": {
 "date": "2027-01-01",
@@ -1032,8 +1032,8 @@
 "hash": "df8663752e5f0ee75a151f8647b2f3a8"
 },
 "en/attractions/muzeum-lesnictwa-goluchow.html": {
-"date": "2027-01-01",
-"hash": "5806e408d4612092b164da3c5cfaf0a7"
+"date": "2027-01-02",
+"hash": "de88bc7c1b7022b7af13ed7c7edb084d"
 },
 "en/attractions/muzeum-narodowe.html": {
 "date": "2027-01-01",
@@ -1108,8 +1108,8 @@
 "hash": "80cff51fd63291e2942817a1dbfeec9e"
 },
 "en/attractions/palac-smielow.html": {
-"date": "2027-01-01",
-"hash": "c0e9de174aa0da3bb040e4a66a040995"
+"date": "2027-01-02",
+"hash": "0cce2e373eebdc7fff5141e1ddfeb9c0"
 },
 "en/attractions/palmiarnia.html": {
 "date": "2027-01-02",
@@ -1164,8 +1164,8 @@
 "hash": "020eafc33c4a7a0749b8e416ad2403de"
 },
 "en/attractions/parowozownia-wolsztyn.html": {
-"date": "2027-01-01",
-"hash": "cefa97805f613dbe5a9acb3c640efc01"
+"date": "2027-01-02",
+"hash": "686fb39c0d7610711e19ef6ca704257c"
 },
 "en/attractions/plac-wolnosci.html": {
 "date": "2027-01-02",
@@ -1324,8 +1324,8 @@
 "hash": "76b6d5b89fa746ce54f3e8b7b2d5f6f7"
 },
 "en/attractions/szreniawa.html": {
-"date": "2027-01-01",
-"hash": "20ab973f957567e66f9eaf035f7a487c"
+"date": "2027-01-02",
+"hash": "5cf4f0259196f72e5c4d1348cd8bda77"
 },
 "en/attractions/taras-widokowy-collegium-altum.html": {
 "date": "2027-01-01",
@@ -1385,7 +1385,7 @@
 },
 "en/changes.html": {
 "date": "2027-01-02",
-"hash": "4caf05de71e3476aa833a0144e832950"
+"hash": "d47ba9b5a4950f88a1fdcb2c2db05613"
 },
 "en/christmas-markets.html": {
 "date": "2026-12-21",
@@ -1397,11 +1397,11 @@
 },
 "en/index.html": {
 "date": "2027-01-02",
-"hash": "1fb504124ac7a720795dad7a00315bc2"
+"hash": "295b9fb379f424cf93a90c4ae04647b4"
 },
 "en/map.html": {
 "date": "2027-01-02",
-"hash": "1c764608bc0f630bab0747d1f9ec7f3d"
+"hash": "0705f50e88f83bb237065f8fe66c96ce"
 },
 "en/museums.html": {
 "date": "2027-01-02",
@@ -1433,7 +1433,7 @@
 },
 "index.html": {
 "date": "2027-01-02",
-"hash": "f220d6a1d3e0648fc800b8fb0ea98e56"
+"hash": "8a28fbf87d259c15fef21f857cc06796"
 },
 "informacje.html": {
 "date": "2027-01-02",
@@ -1453,7 +1453,7 @@
 },
 "mapa.html": {
 "date": "2027-01-02",
-"hash": "e86eeccb2e2bdaecb6ef2255f4975528"
+"hash": "b7126ddf031eacb8e7de1e99c7611bce"
 },
 "muzea.html": {
 "date": "2027-01-02",
@@ -1485,6 +1485,6 @@
 },
 "zmiany.html": {
 "date": "2027-01-02",
-"hash": "5685b87ca86c6b02767b4cc9f129e469"
+"hash": "656f4a39880b1e79183b058f530d2f1a"
 }
 }

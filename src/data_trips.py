@@ -402,7 +402,10 @@ TRIPS = [
         sources=[("Muzeum w Szreniawie: godziny otwarcia", "https://muzeum-szreniawa.pl/godziny-otwarcia/"),
                  ("Muzeum w Szreniawie: bilety", "https://muzeum-szreniawa.pl/bilety/"),
                  ("Muzeum w Szreniawie: kontakt", "https://muzeum-szreniawa.pl/kontakt/"),
-                 ("Wikipedia: Muzeum Narodowe Rolnictwa w Szreniawie", "https://pl.wikipedia.org/wiki/Muzeum_Narodowe_Rolnictwa_i_Przemys%C5%82u_Rolno-Spo%C5%BCywczego_w_Szreniawie")],
+                 ("Muzeum w Szreniawie: historia muzeum", "https://muzeum-szreniawa.pl/historia-muzeum/"),
+                 ("Muzeum w Szreniawie: wystawy stałe", "https://muzeum-szreniawa.pl/wystawy/wystawy-stale/"),
+                 ("Powiat Poznański: Muzeum w Szreniawie", "https://powiat.poznan.pl/perly-muzeum-w-szreniawie/"),
+                 ("Wielkopolski Urząd Wojewódzki: 45-lecie Muzeum w Szreniawie", "https://poznan.uw.gov.pl/wydarzenia-archiwalne/45-lecie-muzeum-w-szreniawie")],
     ),
     dict(
         slug="fiedler", cat="wycieczki", name="Muzeum Arkadego Fiedlera w Puszczykowie",
@@ -414,9 +417,9 @@ TRIPS = [
         sections=[
             ("Co zobaczyć", [
                 "Pamiątki z wypraw Fiedlera: maski i rzeźby obrzędowe, łuki i dmuchawki, tropikalne motyle, pająki i skorpiony, a także pamiątki z II wojny światowej i Dywizjonu 303.",
-                "Ekspozycję „Tajemniczy Świat Indian”, otwartą w 2003 roku w osobnym budynku.",
-                "Ogród Tolerancji wokół willi z modelami rzeźb i budowli ważnych dla różnych cywilizacji, m.in. 6,5-metrowym posągiem Buddy z Bamian, Bramą Słońca z Tiahuanaco i głową olmecką z Meksyku.",
-                "Kopię karaweli Santa Maria w ogrodzie.",
+                "Ekspozycję „Tajemniczy Świat Indian”, otwartą w 2003 roku w nowych salach.",
+                "Ogród Kultur i Tolerancji wokół willi z kopiami rzeźb i modelami budowli różnych cywilizacji, m.in. 6,5-metrowym posągiem z Wyspy Wielkanocnej, Bramą Słońca z Tiahuanaco, głową olmecką z Meksyku i kopią Buddy z Bamian w skali 1:9.",
+                "Repliki w skali 1:1 karaweli Santa Maria i myśliwca Hawker Hurricane.",
             ]),
             ("Warto wiedzieć", [
                 "Od 1991 roku muzeum utrzymuje się samo, bez dotacji miasta.",
@@ -433,6 +436,14 @@ TRIPS = [
         ]),
         sources=[("Muzeum Arkadego Fiedlera: ceny biletów", "http://www.fiedler.pl/sub,pl,ceny-biletow.html"),
                  ("Muzeum Arkadego Fiedlera: godziny otwarcia", "http://www.fiedler.pl/sub,pl,godziny-otwarcia.html"),
-                 ("Wikipedia: Muzeum – Pracownia Literacka Arkadego Fiedlera", "https://pl.wikipedia.org/wiki/Muzeum_%E2%80%93_Pracownia_Literacka_Arkadego_Fiedlera_w_Puszczykowie")],
+                 ("Muzeum Arkadego Fiedlera: o muzeum", "http://www.fiedler.pl/sub,pl,muzeum.html"),
+                 ("Muzeum Arkadego Fiedlera: biografia pisarza", "http://www.fiedler.pl/sub,pl,arkady-fiedler.html"),
+                 ("Muzeum Arkadego Fiedlera: ekspozycja stała", "http://www.fiedler.pl/sub,pl,ekspozycja-stala.html"),
+                 ("Muzeum Arkadego Fiedlera: Tajemniczy Świat Indian", "http://www.fiedler.pl/sub,pl,tajemniczy-swiat-indian.html"),
+                 ("Muzeum Arkadego Fiedlera: kopia Buddy z Bamian", "http://www.fiedler.pl/sub,pl,budda.html"),
+                 ("Muzeum Arkadego Fiedlera: Santa Maria", "http://www.fiedler.pl/sub,pl,santa-maria.html"),
+                 ("Muzeum Arkadego Fiedlera: Hawker Hurricane", "http://www.fiedler.pl/sub,pl,budowa-hurricanea.html"),
+                 ("Muzeum Arkadego Fiedlera: pamiątki po Dywizjonie 303", "http://www.fiedler.pl/sub,pl,pomoz-muzeum.html"),
+                 ("Powiat Poznański: Puszczykowo", "https://powiat.poznan.pl/puszczykowo/")],
     ),
 ]
