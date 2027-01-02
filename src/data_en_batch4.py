@@ -65,25 +65,25 @@ EN_BATCH4 = {
         short="Art Nouveau townhouses, a market on Rynek Jeżycki and the Jeżycjada trail of Małgorzata Musierowicz.",
         badge="Free",
         status=None,
-        lead="Jeżyce is one of the best-loved districts of Poznań. A former village, already mentioned in 1253, it was incorporated into the city in 1900 and quickly filled with townhouses, many with Art Nouveau decoration.",
+        lead="Jeżyce is today one of the trendiest parts of Poznań. A former village, already mentioned in 1253, it was incorporated into the city in 1900 and quickly filled with townhouses, many with Art Nouveau decoration.",
         sections=[
             ("About the district", [
                 "The first written mention of Jeżyce appears in the charter of Poznań of 1253. For centuries it was an agricultural village. In the 18th century the Bambers, settlers from around Bamberg, settled here.",
-                "In 1848 Poznań's first railway station was opened in Jeżyce. After the district was incorporated into the city in 1900, village buildings were replaced by multi-storey rental townhouses. The old village layout survives in the oval shape of ul. Kościelna.",
+                "In 1848 Poznań's first railway station was opened in Jeżyce. After the district was incorporated into the city in 1900, village buildings were replaced by multi-storey rental townhouses. The medieval village was oval and lay on both sides of today's ul. Kościelna.",
             ]),
             ("What to see", [
                 "Rynek Jeżycki, the heart of the district. One of the oldest markets in Poznań operates on it: vegetables, fruit, flowers, bread, cheese, honey and second-hand books.",
-                "Art Nouveau townhouses on ul. Dąbrowskiego, ul. Mickiewicza, ul. Słowackiego and ul. Prusa, as well as villas on ul. Roosevelta and ul. Zacisze.",
-                "The Teatr Nowy on ul. Dąbrowskiego and the church of the Sacred Heart of Jesus and St Florian from 1906.",
+                "Art Nouveau townhouses on ul. Dąbrowskiego, ul. Mickiewicza, ul. Słowackiego and ul. Prusa, as well as former officials' villas on ul. Krasińskiego and ul. Zacisze.",
+                "The Teatr Nowy on ul. Dąbrowskiego and the Neo-Romanesque Church of the Sacred Heart of Jesus and St Florian on ul. Kościelna, built in 1897–1899.",
             ]),
             ("The Jeżycjada trail", [
-                "Jeżyce is the setting of the “Jeżycjada”, a series of novels by Małgorzata Musierowicz. The Poznań Local Tourist Organisation created the Poznań Jeżycjada Trail together with the author: about 7 km (a shortened 3 km variant) through Jeżyce and the Imperial Quarter, with quotations and recordings read by the writer.",
+                "Jeżyce is the setting of the “Jeżycjada”, a series of novels by Małgorzata Musierowicz. The Poznań Jeżycjada Trail was created in 2025, for the 50th anniversary of the series, with the author's kind support. The main route is about 7 km long (a shortened one about 3 km) and leads through the Imperial Quarter and Jeżyce. The trail's website has quotations and recordings read by the writer. The route itself is not marked on the ground.",
             ]),
             ("Good to know", [
                 "Jeżyce is also home to the Old Zoo and the Botanical Garden of Adam Mickiewicz University. Both are described on separate pages.",
             ]),
         ],
-        hours=[("District", "open around the clock"), ("Market on Rynek Jeżycki", "Mon–Sat 6:00–20:00, Sunday closed")],
+        hours=[("District", "open around the clock"), ("Market on Rynek Jeżycki", "Mon–Sat 6:00–20:00, only florists open on Sundays")],
         tickets=[("Walk", "free")],
     ),
     "makiety-dawnego-poznania": dict(

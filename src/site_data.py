@@ -1038,8 +1038,8 @@ MORE = [
         sections=[
             ("Kim byli Bambrzy", [
                 "Pierwsi osadnicy przybyli do Lubonia w 1719 roku. Kolejni osiedlali się na Dębcu i Boninie (1730), na Ratajach i Wildzie (1746–1747) oraz na Jeżycach i Górczynie (1750–1753).",
-                "Byli rolnikami i zaopatrywali miasto w żywność. Dostali korzystne warunki: dzierżawę ziemi, materiały budowlane, ziarno siewne i kilka lat zwolnienia z podatków.",
-                "W XIX wieku ukształtował się charakterystyczny strój kobiecy z kwiatowym kornetem, który ważył nawet 3 kg. Pod koniec XIX wieku Bambrzy w większości się spolszczyli.",
+                "Byli rolnikami. Sprowadzono ich, bo wyludnienie wsi zagroziło zaopatrzeniu Poznania w żywność. Dostali od miasta drewno na budowę domów, ziarno na zasiewy i czasowe zwolnienie z podatków, a zamiast odrabiać pańszczyznę płacili czynsz.",
+                "W XIX wieku w podpoznańskich wsiach ukształtował się strój kobiecy zwany bamberskim, z kornetem zdobionym sztucznymi kwiatami. W muzeum można zobaczyć kornet z połowy XIX wieku, jeden z najstarszych zachowanych. Pod koniec XIX wieku Bambrzy w większości się spolszczyli.",
             ]),
             ("Warto wiedzieć", [
                 "Oprowadzanie po muzeum jest bezpłatne. Grupy zorganizowane powinny wcześniej zgłosić wizytę.",
@@ -1053,7 +1053,10 @@ MORE = [
         credit="muzeum-bambrow",
         sources=[("Towarzystwo Bambrów Poznańskich: informacje dla zwiedzających", "https://www.bambrzy.poznan.pl/node/7"),
                  ("Towarzystwo Bambrów Poznańskich: historia (lata osiedlania)", "https://www.bambrzy.poznan.pl/node/2"),
-                 ("Wikipedia: Bambrzy", "https://pl.wikipedia.org/wiki/Bambrzy")],
+                 ("kultura.poznan.pl: Muzeum Bambrów Poznańskich", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/muzeum-bambrow-poznanskich,28118.html"),
+                 ("poznan.pl: Muzeum Bambrów Poznańskich", "https://www.poznan.pl/mim/turystyka/-,p,4791,4833.html"),
+                 ("poznan.pl: Strój bamberski", "https://www.poznan.pl/mim/turystyka/-,p,4791,4793.html"),
+                 ("Region Wielkopolska: Skąd przybyli Bambrzy?", "https://regionwielkopolska.pl/artykuly-dzieje-wielkopolski/skad-przybyli-bambrzy/")],
     ),
     dict(
         slug="rusalka", cat="przyroda", name="Jezioro Rusałka",
@@ -1123,32 +1126,35 @@ MORE = [
         short="Secesyjne kamienice, targ na Rynku Jeżyckim i szlak Jeżycjady Małgorzaty Musierowicz.",
         badge="Bezpłatnie",
         status=None,
-        lead="Jeżyce to jedna z najbardziej lubianych dzielnic Poznania. Dawna wieś, wspomniana już w 1253 roku, w 1900 roku została włączona do miasta i szybko zabudowała się kamienicami, wiele z nich z secesyjnymi zdobieniami.",
+        lead="Jeżyce to dziś jedna z najmodniejszych części Poznania. Dawna wieś, wspomniana już w 1253 roku, w 1900 roku została włączona do miasta i szybko zabudowała się kamienicami, wiele z nich z secesyjnymi zdobieniami.",
         sections=[
             ("O dzielnicy", [
                 "Pierwsza pisemna wzmianka o Jeżycach pojawia się w przywileju lokacyjnym Poznania z 1253 roku. Przez wieki była to wieś rolnicza. W XVIII wieku osiedlili się tu Bambrzy, osadnicy spod Bambergu.",
-                "W 1848 roku na Jeżycach otwarto pierwszy dworzec kolejowy w Poznaniu. Po włączeniu do miasta w 1900 roku wiejską zabudowę zastąpiły wielopiętrowe kamienice czynszowe. Dawny wiejski układ przetrwał w owalnym kształcie ulicy Kościelnej.",
+                "W 1848 roku na Jeżycach otwarto pierwszy dworzec kolejowy w Poznaniu. Po włączeniu do miasta w 1900 roku wiejską zabudowę zastąpiły wielopiętrowe kamienice czynszowe. Średniowieczna wieś miała owalny kształt i leżała po obu stronach dzisiejszej ulicy Kościelnej.",
             ]),
             ("Co zobaczyć", [
                 "Rynek Jeżycki, serce dzielnicy. Działa na nim jedno z najstarszych targowisk w Poznaniu: warzywa, owoce, kwiaty, pieczywo, sery, miód i używane książki.",
-                "Secesyjne kamienice przy ulicach Dąbrowskiego, Mickiewicza, Słowackiego i Prusa, a także wille przy ulicach Roosevelta i Zacisze.",
-                "Teatr Nowy przy ulicy Dąbrowskiego i kościół Najświętszego Serca Pana Jezusa i św. Floriana z 1906 roku.",
+                "Secesyjne kamienice przy ulicach Dąbrowskiego, Mickiewicza, Słowackiego i Prusa oraz dawne wille urzędników przy ulicach Krasińskiego i Zacisze.",
+                "Teatr Nowy przy ulicy Dąbrowskiego i neoromański kościół Najświętszego Serca Pana Jezusa i św. Floriana przy ulicy Kościelnej, zbudowany w latach 1897–1899.",
             ]),
             ("Szlak Jeżycjady", [
-                "Na Jeżycach toczy się akcja „Jeżycjady”, cyklu powieści Małgorzaty Musierowicz. Poznańska Lokalna Organizacja Turystyczna przygotowała razem z autorką Poznański Szlak Jeżycjady: około 7 km (skrócony wariant 3 km) przez Jeżyce i Dzielnicę Cesarską, z cytatami i nagraniami czytanymi przez pisarkę.",
+                "Na Jeżycach toczy się akcja „Jeżycjady”, cyklu powieści Małgorzaty Musierowicz. Poznański Szlak Jeżycjady powstał w 2025 roku, na 50-lecie cyklu, przy życzliwym wsparciu autorki. Trasa podstawowa ma około 7 km (skrócona około 3 km) i prowadzi przez Dzielnicę Cesarską i Jeżyce. Na stronie szlaku są cytaty i nagrania czytane przez pisarkę. W terenie szlak nie jest oznakowany.",
             ]),
             ("Warto wiedzieć", [
                 "Na Jeżycach są też Stare Zoo i Ogród Botaniczny UAM. Oba miejsca opisujemy na osobnych stronach.",
             ]),
         ],
         address="Rynek Jeżycki, 60-847 Poznań",
-        hours=[("Dzielnica", "dostępna całą dobę"), ("Targowisko na Rynku Jeżyckim", "pn–sb 6:00–20:00, nd nieczynne")],
+        hours=[("Dzielnica", "dostępna całą dobę"), ("Targowisko na Rynku Jeżyckim", "pn–sb 6:00–20:00, w niedziele czynne tylko kwiaciarnie")],
         tickets=[("Spacer", "bezpłatnie")],
         phone=None, www=("visitpoznan.pl", "https://visitpoznan.pl/rynek-jezycki-poznanski-szlak-jezycjady"),
         credit="jezyce",
         sources=[("poznan.pl: Jeżyce – historia", "https://www.poznan.pl/mim/wortals/odnowa/-,p,38552,38561,42846.html"),
-                 ("Wikipedia: Jeżyce", "https://pl.wikipedia.org/wiki/Jeżyce"),
+                 ("Visit Poznań: Poznański Szlak Jeżycjady", "https://visitpoznan.pl/poznanskiszlakjezycjady"),
                  ("Visit Poznań: Rynek Jeżycki (Poznański Szlak Jeżycjady)", "https://visitpoznan.pl/rynek-jezycki-poznanski-szlak-jezycjady"),
+                 ("Visit Poznań: Willa Strybów (wille przy Krasińskiego i Zacisze)", "https://visitpoznan.pl/willa-strybow-poznanski-szlak-jezycjady"),
+                 ("CYRYL: Jeżyce 1900–2010", "https://cyryl.poznan.pl/kolekcja/jezyce-1900-2010-fotografie-ze-zb-mkz/"),
+                 ("Parafia NSPJ i św. Floriana: historia", "http://nsj.archpoznan.pl/historia"),
                  ("Targowiska: Rynek Jeżycki", "https://www.targowiska.com.pl/lokalizacje/rynek-jezycki/")],
     ),
     dict(
@@ -1732,4 +1738,9 @@ for _a in ATTRACTIONS:
 # Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 2: bulwary, palmiarnia, ogrody, stadion, Czmoniec), 2.01.2027.
 for _a in ATTRACTIONS:
     if _a["slug"] in ("bulwary-warta", "palmiarnia", "ogrod-botaniczny", "nowe-zoo", "stadion", "czmoniec-bobrowy-szlak"):
+        _a["checked"] = "02.01.2027"
+
+# Wikipedia usunięta ze źródeł, opisy potwierdzone w źródłach urzędowych (partia 3: Jeżyce, Rynek Śródecki, plac Wolności, Enigma, Muzeum Bambrów), 2.01.2027.
+for _a in ATTRACTIONS:
+    if _a["slug"] in ("jezyce", "rynek-srodecki", "plac-wolnosci", "centrum-szyfrow-enigma", "muzeum-bambrow"):
         _a["checked"] = "02.01.2027"

@@ -85,18 +85,17 @@ EN_BATCH7 = {
         short="A showpiece square with the Freedom Fountain, surrounded by the Bazar, the National Museum and the Raczyński Library.",
         badge="Free",
         status=None,
-        lead="Plac Wolności is a rectangular square measuring 85 by 205 m, west of the medieval centre. Poznań people call it “Plajta” in dialect. Today it is the city's drawing room, and in winter the site of the Poznań Bethlehem Christmas Market.",
+        lead="Plac Wolności is a rectangular square measuring 85 by 205 m, west of the medieval centre. Between the wars, Poznań people nicknamed it “Plajta” (slang for bankruptcy). In winter it hosts the Poznań Bethlehem Christmas Market.",
         sections=[
             ("History", [
-                "In 1798 the city bought the land for 2,500 thalers and levelled a hill called Mucha Góra (Fly Hill) to create the square. It was named Wilhelmsplatz, after the Prussian king Frederick William III.",
-                "On 26 January 1919 Greater Poland soldiers and Gen. Józef Dowbor-Muśnicki took a solemn oath here. In April 1919 German monuments were removed from the square, and in June the square received its present name.",
+                "The square was laid out at the end of the 18th century on the levelled Musza Góra (Fly Hill), to a design by the Prussian town planner David Gilly. Until 1919 it was called Wilhelmsplatz.",
+                "On 26 January 1919 Gen. Józef Dowbor-Muśnicki, followed by Greater Poland soldiers, took a solemn oath here. In April 1919, after a rally, a crowd pulled down the German monuments, among them the statue of Emperor Frederick III that stood on the square.",
             ]),
             ("What to see", [
-                "The Freedom Fountain, switched on in 2012 at the eastern end of the square.",
-                "The Hygieia Fountain on the north side, next to the Raczyński Library.",
-                "Monuments around the square: the National Museum, the Hotel Bazar and the Raczyński Library, as well as historic townhouses and department stores.",
+                "The Freedom Fountain, made of curved glass and switched on in 2012. A footbridge crosses its middle.",
+                "The Hygieia Fountain in front of the Raczyński Library.",
+                "Monuments around the square: the Raczyński Library, the National Museum and the Hotel Bazar.",
                 "Four maple-leaved plane trees, which in 2023 were protected as natural monuments.",
-                "In the townhouse of the Union Insurance Company of 1910–1911 (Plac Wolności 14) operates one of the oldest working lifts in Poland.",
             ]),
             ("Good to know", [
                 "Under the square's surface is a three-level car park for more than 500 cars, opened in 2006.",

@@ -100,8 +100,8 @@ EN = {
         lead="The Enigma Cipher Centre, opened in 2021, tells how three Polish mathematicians, Marian Rejewski, Henryk Zygalski and Jerzy Różycki, broke the ciphers of the German Enigma machine. It is run by the Poznań Heritage Centre.",
         sections=[
             ("What to see", [
-                "A modern, multimedia exhibition about the breaking of Enigma, about the fate of the three mathematicians in exile, and about how their work changed the course of the war and influenced the development of digital technology.",
-                "The exhibition also traces the history of ciphers from antiquity to the present day, and describes the secret cryptology course held in Poznań that the Polish mathematicians attended.",
+                "A modern, multimedia exhibition about the breaking of Enigma and about how the discoveries of the three mathematicians affected the course of the Second World War and the building of the digital world.",
+                "The exhibition also traces the history of ciphers from antiquity to the age of computers. Visitors go through a short course in ciphers, similar to the one the Polish cryptologists took in 1929.",
             ]),
             ("How to visit", [
                 "Tickets are for a specific time slot. Groups of up to 15 people enter every 15 minutes. The last entry is one hour before closing.",

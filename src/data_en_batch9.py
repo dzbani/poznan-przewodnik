@@ -308,19 +308,18 @@ EN_BATCH9 = {
         short="The former main square of Śródka with St Margaret's Church, the Oratorians' monastery and a 3D mural.",
         badge="Free",
         status=None,
-        lead="Śródka Market Square was the central square of Śródka, a former separate town that is now a district of Poznań. Centuries ago it had its own town hall, and until the 1960s the square had a larger area than the Old Market Square.",
+        lead="Śródka Market Square was the central square of Śródka, a former separate town that is now part of Poznań. The square was laid out at the end of the 12th century at the earliest, and centuries ago it had its own town hall.",
         sections=[
             ("History", [
-                "The town hall stood on the site of today's townhouse with the post office. The square shrank when the Chwaliszewska route (ul. Wyszyńskiego) was built and some townhouses were demolished: the southern frontage and one townhouse of the eastern frontage. A large part of the buildings had been destroyed earlier by the war.",
-                "Until 2010 the Malta cinema stood by the square.",
+                "The town hall stood on the site of today's townhouse with the post office. Much of the square was destroyed during the war, and later, in the 1960s and 1970s, when the Chwaliszewska route (ul. Wyszyńskiego) and ul. Podwale were built. The route cut across the southern end of the square.",
+                "The Malta cinema operated in Śródka until May 2010.",
             ]),
             ("What to see", [
-                "St Margaret's Church and the Oratorians' monastery by the square.",
+                "The 16th-century Gothic Church of St Margaret and the 18th-century monastery of the Oratorians stand by the square.",
                 "The three-dimensional mural “A Śródka Tale with a Trumpeter on the Roof and a Cat in the Background”, unveiled on 1 October 2015 on the townhouse at the corner of ul. Śródka and Rynek Śródecki. It was based on a photograph from the 1920s.",
-                "A plaque unveiled on 27 December 1998, on the 80th anniversary of the Greater Poland Uprising, on the building at no. 15.",
             ]),
             ("Good to know", [
-                "The streets Bydgoska, Filipińska, Śródka and Wyszyńskiego lead off the square. From here you can walk to the Bishop Jordan Bridge and Ostrów Tumski.",
+                "The Bishop Jordan Bridge, built where the Śródka Bridge stood before it was destroyed in the Second World War, links Śródka with Ostrów Tumski, so you can walk to the cathedral from here.",
             ]),
         ],
         hours=[("Square", "open 24 hours")],

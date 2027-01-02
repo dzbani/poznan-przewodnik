@@ -130,8 +130,8 @@ EN_BATCH10 = {
         sections=[
             ("Who the Bambers were", [
                 "The first settlers came to Luboń in 1719. Others settled in Dębiec and Bonin (1730), in Rataje and Wilda (1746–1747) and in Jeżyce and Górczyn (1750–1753).",
-                "They were farmers and supplied the city with food. They were given favourable terms: a lease of land, building materials, seed grain and several years' exemption from taxes.",
-                "In the 19th century a characteristic women's costume took shape, with a flowered bonnet that could weigh as much as 3 kg. By the end of the 19th century most of the Bambers had become Polonised.",
+                "They were farmers. They were brought in because the depopulation of the villages threatened Poznań's food supply. The city gave them timber to build houses, seed grain and a temporary tax exemption, and they paid rent instead of owing serf labour.",
+                "In the 19th century a women's costume known as Bamber dress took shape in the villages around Poznań, with a bonnet (kornet) decorated with artificial flowers. The museum displays a bonnet from the mid-19th century, one of the oldest to survive. By the end of the 19th century most of the Bambers had become Polonised.",
             ]),
             ("Good to know", [
                 "The guided tour of the museum is free of charge. Organised groups should register their visit in advance.",

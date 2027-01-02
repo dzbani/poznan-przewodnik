@@ -13,8 +13,8 @@ EXTRA = [
         lead="Centrum Szyfrów Enigma, otwarte w 2021 roku, opowiada o tym, jak trzej polscy matematycy, Marian Rejewski, Henryk Zygalski i Jerzy Różycki, złamali szyfry niemieckiej maszyny Enigma. Prowadzi je Poznańskie Centrum Dziedzictwa.",
         sections=[
             ("Co zobaczyć", [
-                "Nowoczesną, multimedialną wystawę o złamaniu szyfrów Enigmy, o losach trzech matematyków na uchodźstwie i o tym, jak ich dokonania zmieniły przebieg wojny oraz wpłynęły na rozwój technologii cyfrowej.",
-                "Ekspozycja pokazuje też historię szyfrów od starożytności po czasy współczesne oraz opowiada o tajnym kursie szyfrów w Poznaniu, który odbyli polscy matematycy.",
+                "Nowoczesną, multimedialną wystawę o złamaniu szyfrów Enigmy i o tym, jak odkrycia trzech matematyków wpłynęły na losy II wojny światowej i budowę świata cyfrowego.",
+                "Ekspozycja pokazuje też historię szyfrów od starożytności po erę komputerów. Zwiedzający przechodzą krótki kurs szyfrów, podobny do tego, który w 1929 roku odbyli polscy kryptolodzy.",
             ]),
             ("Jak zwiedzać", [
                 "Bilety kupuje się na konkretną godzinę. Na wystawę wchodzi się co 15 minut, w grupach do 15 osób. Ostatnie wejście jest godzinę przed zamknięciem.",
@@ -29,8 +29,10 @@ EXTRA = [
         phone="+48 61 888 45 12", www=("csenigma.pl", "https://csenigma.pl/zaplanuj-wizyte/"),
         credit="centrum-szyfrow-enigma",
         sources=[("Centrum Szyfrów Enigma: zaplanuj wizytę", "https://csenigma.pl/zaplanuj-wizyte/"),
-                 ("Wikipedia: Centrum Szyfrów Enigma w Poznaniu", "https://pl.wikipedia.org/wiki/Centrum_Szyfr%C3%B3w_Enigma_w_Poznaniu"),
-                 ("kultura.poznan.pl: Centrum Szyfrów Enigma", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/centrum-szyfrow-enigma,75354.html")],
+                 ("Centrum Szyfrów Enigma: ekspozycja", "https://csenigma.pl/centrum-szyfrow/ekspozycja/"),
+                 ("Centrum Szyfrów Enigma: 5 lat Centrum", "https://csenigma.pl/enigma/5-lat-centrum-szyfrow-enigma/"),
+                 ("kultura.poznan.pl: Centrum Szyfrów Enigma", "https://kultura.poznan.pl/mim/kultura/muzea-w-poznaniu,poi,202,12/centrum-szyfrow-enigma,75354.html"),
+                 ("Visit Poznań: Centrum Szyfrów Enigma", "https://visitpoznan.pl/centrum-szyfrow-enigma")],
     ),
     dict(
         slug="fort-vii", cat="muzea", name="Fort VII – Muzeum Martyrologii Wielkopolan",
